@@ -82,3 +82,33 @@ Kategorien: **Fakt** (bestätigt) · **Präferenz** (persönlich) · **Ambition*
 - **Beobachtung (Claude):** Das Ziel ist Erinnerung, nicht Technik. 3D war bisher das Mittel, das sie dafür kannte. Für Modul 12 (Website-Strategie) heißt das: Jede Interaktion muss auf Merkbarkeit einzahlen, nicht auf Effekt. Was man nicht nacherzählen kann, bleibt nicht im Gedächtnis.
 - **Offen (nachgefragt):** Was sie an der täglichen Arbeit nie abgeben würde und was sie sofort abgäbe (Frage 1 aus der letzten Runde, unbeantwortet).
 
+### Antwort 6 · Was sie selbst macht (10.12.2026)
+
+- **Fakt (heutige Arbeitsteilung):** Sie macht Strategie mit den Kunden (Kunde und Marke kennenlernen), die Websites, sehr viel Social-Media-Strategie. Die Filmproduktion (Dino) dreht Content und kümmert sich um Social Media (Umsetzung).
+- **Ambition (bei zehn Leuten):** „Wahrscheinlich die Strategie, mit den Kunden." Plus Websites. „So wie jetzt auch schon."
+- **Beobachtung (Claude):** Sie würde die Websites behalten, obwohl sie ein Kollektiv mit Film- und Fotoleuten hat. Websites sind damit kein Nebenprodukt, sondern ihr eigenes Handwerk neben der Strategie. Das ist für Modul 05 (Leistungen) zentral: Strategie + Web sind ihr Kern, Film/Foto/Musik sind das Kollektiv. Social Media liegt dazwischen (Strategie bei ihr, Produktion beim Team).
+
+## Modul 01 · Zusammenfassung (zur Freigabe)
+
+**Gesichert (Fakten)**
+1. Werdegang: Agentur-Praktikum, Hilton (Kundenseite), Führungskraft und Sanierung in einer Kreativagentur, Managerin von Hotels und einem Restaurant.
+2. Dritte Generation Werbung und Film: Großvater Stelzl (internationale Filmproduktion), Vater (Agenturen, Filmproduktion), sie (Bandita). Darf öffentlich erzählt werden; Firmennamen vor Nennung bestätigen.
+3. Heutige Rolle: Strategie mit Kunden, Websites, Social-Media-Strategie. Film und Content beim Team.
+4. Motto, wörtlich: „We don't think outside the box, we redesign the fucking box."
+5. Vorgehen mit Kunden: erst den Menschen kennenlernen, dann die Marke.
+
+**Persönlich (Präferenzen, Selbstbild)**
+6. Zwei Modi: der Blitz (Bild, Film, Satz) und die Prüfung (warum kauft wer). Arbeitstitel „Der Blitz und die Prüfung".
+7. Persönlichkeit: die elegante, dekadente Gräfin und die Rockerin. Frech, schimpft auch mal, stiehlt Aufmerksamkeit.
+8. Sichtbarkeit: Bandita ist sie („die Banditin") und zugleich ein Kollektiv. Gesicht und Haus, nicht Figur.
+9. Antrieb: Rebellion gegen das Langweilige; Ärger über Agenturen, die gleich, teuer und unpersönlich sind.
+10. Ziel für die Website: extrem interaktiv, unvergesslich. Erinnerung, nicht Technik.
+
+**Vertraulich (nicht öffentlich ohne ihr OK)**
+11. Der Satz „Bandita ist ein Nervenzusammenbruch mit Gewerbeschein" und sein Hintergrund.
+
+**Empfehlungen (Claude, nicht entschieden)**
+- „Verrückt. Hip. Aus Wien." passt nicht zu Gräfin und Rockerin; in Phase 3 ersetzen.
+- Drei Generationen als Herkunftsbeleg in Positionierung und Website nutzen.
+- Prüfstein für jede Interaktion: Kann ein Besucher sie am nächsten Tag jemandem nacherzählen?
+
