@@ -295,3 +295,11 @@ Arbeitsname: **„Der erste Tag.“** Ein Tag mit Pia-Alice, vor Ort beim Kunden
 4. Die 35 Katalogpreise verschwinden mit dem Relaunch; Leherb-Konditionen bleiben unberührt.
 5. Preiskommunikation: ruhig, als Hausnummer, nie als Rechtfertigung. „Teuer, außergewöhnlich, und du wirst es merken.“
 
+## Modul 08 · Differenzierung
+
+### Recherche (10.12.2026, Websuche; Verzeichnisdaten sind Selbstangaben, nicht geprüft)
+- **Wiener Markt, grob in vier Gruppen:** (1) Netzwerkagenturen: Jung von Matt (Kreativagentur für WienTourismus), Ogilvy Wien, Wien Nord Serviceplan (ADC*E-Gold 2025), DDB Wien (Austriacus 2025). (2) Designstudios: Seite Zwei (Corporate Identity WienTourismus), identitylab. (3) Hospitality-Spezialisten: Culinarius × House of Viva (Joint Venture: Print, Events, Markenkommunikation für Hospitality). (4) Web/Branding-Shops: FERRAS (Corporate Design, Web, SEO; Plattform für ein Fine-Dining-Erlebnis), Digital Ego (Branding, UX/UI, Web). Ein Vergleich zählt rund 77 Werbeagenturen in und um Wien.
+- **Preise/Awards in Österreich:** CCA Venus (Creativ Club Austria; 2026: 11 Gold, 33 Silber, 86 Bronze), ADC*E (europäisch, österreichische Gewinner über den CCA), Austriacus (WKO, Grafikdesign und PR), Effie Austria (Wirksamkeit). International für Websites: Awwwards (von FERRAS laut Verzeichnis beansprucht, ungeprüft).
+- Quellen: derStandard, Horizont, Leadersnet, WKO, news.at, Clutch, DesignRush, drweb.de (Links im Chat-Protokoll).
+- **Beobachtung (Claude):** Keine der gefundenen Wiener Agenturen verbindet Strategie, Web, Kinofilm und Musik unter einem Dach mit einer Gründerin aus der Hotellerie. Die Hospitality-Spezialisten sind Print- und Event-lastig; die Netzwerkagenturen sind für Ring-1-Kunden unerreichbar teuer und unpersönlich (genau Pia-Alices Gründungsärger). Die Lücke zwischen „Netzwerkagentur“ und „Webshop“ ist der Platz, den F beansprucht.
+
