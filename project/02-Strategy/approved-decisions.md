@@ -51,4 +51,10 @@ Freigabe von Modul 08: 10.12.2026, „ja“.
 | S-031 | 2026-12-10 | M09 | Gefühl beim Gegenüber: gesehen, aufgeregt, sicher, nie belehrt. Nicht: hip, verrückt, laut um der Lautstärke willen, niedlich, Start-up, Jargon, demütig, beliebig. |
 
 Freigabe von Modul 09: 10.12.2026, „freigeben“.
+| S-032 | 2026-12-10 | M10 | Stimmen: Gräfin (Überschriften), Rockerin (Zeile darunter), Editorial (Fließtexte über Arbeiten und Leute), Beraterin nie. |
+| S-033 | 2026-12-10 | M10 | Anrede Du auf der Website; Sie in Angeboten an Gruppen und Konzerne. |
+| S-034 | 2026-12-10 | M10 | Motto „We don't think outside the box, we redesign the fucking box.“ einmal, groß, im Manifest; sonst nicht auf der Seite; auf Englisch im Original. |
+| S-035 | 2026-12-10 | M10 | Englische Seite als eigene Stimme, keine Übersetzung; Deutsch Quellsprache. Regeln: keine Ausrufezeichen, keine Rechtfertigung, keine Adjektiv-Reihen, ein Spruch pro Seite. |
+
+Freigabe von Modul 10: 10.12.2026, „yes“.
 

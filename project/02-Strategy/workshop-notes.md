@@ -365,3 +365,19 @@ Offen: Du oder Sie; Englisch als eigene Stimme oder Übersetzung; englische Ausd
 5. Englische Ausdrücke im Deutschen: sparsam, nur wo das Original stärker ist (Motto, Namen von Leistungen falls gewählt).
 6. Regeln: keine Ausrufezeichen; keine Rechtfertigung; keine Adjektiv-Reihen; ein Spruch pro Seite; Luxus-Vokabular nur, wo Bild und Beleg es tragen.
 
+## Modul 11 · Das Erlebnis
+
+### Vorlage (Claude, aus dem Gründungsärger „gleich, teuer, unpersönlich“ abgeleitet; zur Abstimmung)
+Gegenteil-Prinzip: Jede Station des Erlebnisses ist die Antwort auf einen der drei Ärger.
+1. **Erster Eindruck (Website):** unvergesslich, s. M12.
+2. **Anfrage:** kein Formular mit zehn Feldern; drei Fragen und ein Rückruf-Termin. Antwort innerhalb eines Werktags von Pia-Alice persönlich, nicht von „dem Team“. (Antwort auf „unpersönlich“.)
+3. **Erstgespräch:** 30 Minuten, kostenlos, bei ihr oder beim Kunden; es endet mit einer Empfehlung: Workshop, Projekt, oder „ihr braucht uns nicht“. (Haltungsfilter intern.)
+4. **Der erste Tag (Workshop, 800 €):** s. M07. Ergebnis: das Papier.
+5. **Angebot:** eine Seite, Preis als Hausnummer, Strategieanteil als eigene Position, kein Kleingedrucktes vor dem Gespräch. (Antwort auf „teuer“ ohne Begründung.)
+6. **Onboarding:** ein Kick-off-Tag mit dem ganzen beteiligten Kollektiv; der Kunde lernt die Leute kennen, die Namen hatten (M08).
+7. **Prozess:** ein Ansprechpartner (Pia-Alice), ein wöchentlicher Stand in drei Sätzen, keine Statusmeetings; der Blitz wird gezeigt, bevor er ausgearbeitet ist.
+8. **Präsentation:** eine Richtung, begründet, nicht drei zur Auswahl. (Antwort auf „alles gleich“: Bandita entscheidet, nicht der Kunde zwischen Varianten.)
+9. **Lieferung:** ein Übergabetag; Film, Website, Social gehen zusammen live, als Ereignis.
+10. **Danach:** 30 Tage Nachsorge inklusive; dann Pflege oder Abo; ein Anruf nach drei Monaten, nicht nur eine Mail.
+11. **Signatur-Momente (Kandidaten):** die handgeschriebene Positionierungskarte nach dem Workshop; der Übergabetag als kleine Premiere; eine jährliche „Nacht“ für alle Kunden.
+
