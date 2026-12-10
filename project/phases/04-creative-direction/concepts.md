@@ -247,7 +247,17 @@ Pia-Alice: Honey Lab „was anderes als das Logo vielleicht“; Sculpture Galler
 | Die Kinokamera (`kinokamera.glb`) | Vorhanden, erzählt Film und Bild, dreht sich schön. | Sagt „Filmproduktion“, nicht „Agentur für alles“; schwer, am Ende sinnvoll zu landen. |
 | Ein Cocktailglas aus Glas | Passt zu den dunklen Glaskapiteln, landet natürlich (auf einem Tisch). | Riecht nach Gastro, und die Kundin will nicht nur Hotel und Gastro (S-Workshop M04). Besser im Schaustück aufgehoben. |
 
-Das Medaillon bleibt in Kapitel 01 als Signatur-Moment (zeichnet sich in Licht), aber es fliegt nicht. Es hängt an der Seite, das Band fliegt vorbei und nimmt die Welt dahinter mit.
+Das Medaillon bleibt in Kapitel 01 als Signatur-Moment (zeichnet sich in Licht), aber es fliegt nicht.
+
+**Nachtrag:** Pia-Alice findet das Band „langweilig“. Stimmt, es ist sicher, nicht frech. Drei Kandidaten, die aus dem Versprechen kommen („Bandita stiehlt Aufmerksamkeit“), nicht aus der Dekoration:
+
+| Kandidat | Was passiert | Warum es Bandita ist |
+|---|---|---|
+| **Die Hand der Banditin** (Empfehlung) | Eine Hand aus rosa Glas kommt von rechts ins Bild, greift sich einen Buchstaben aus „Brav“, zieht ihn weg und lässt ihn am Ende auf „gestern“ fallen. Wo der Buchstabe war, bleibt ein Umriss. Die Hand kann aus einem Foto von Pia-Alices eigener Hand entstehen (Tripo), also echt, nicht generisch. | Der Diebstahl ist live. Das Versprechen wird zur Handlung, in der ersten Sekunde. Frech, aber nicht gemein. Die Hand kehrt in anderen Kapiteln wieder: Sie schiebt die Glaskarten weiter, sie stellt den Cocktail ab, sie tippt den Namen in Drei Fragen. |
+| **Der rosa Diamant** | Ein großer Diamant aus Glas fliegt durch die Headline, bricht das Licht, dreht sich, und landet in der Hand des Medaillons (die Banditin hat ihn gestohlen). | Beute statt Deko. Gräfin (Juwel) und Rockerin (Raub) in einem Objekt; bestes Objekt für Brechung und Funkeln; kein Gastro, kein Film, allgemein. |
+| **Die Maske** | Eine schmale schwarze Banditenmaske fliegt durchs Bild und legt sich am Ende dem Medaillon über die Augen. Erst jetzt ist die Banditin die Banditin. | Verbindet das fliegende Objekt mit dem Medaillon: Es fliegt, es landet, das Medaillon ist das Ziel. Augenzwinkern, Pop, sofort verständlich. |
+
+Empfehlung: die Hand. Zweite Wahl: der Diamant. Die Maske ist die lustigste, aber am nächsten am Klischee. Alle drei lassen sich in Tripo erzeugen (Hand aus Foto, Diamant und Maske aus Prompt), und alle drei funktionieren ohne Logo.
 
 Hinweis für Phase 5: Die Referenzen sind Videos (After Effects oder gerenderte Mockups), keine echten Websites. Im Web bauen wir dieselben Bewegungen in Echtzeit: das kostet Rechenleistung, also gibt es pro Kapitel eine volle Fassung (Desktop, starke Geräte) und eine reduzierte (Handy, schwache Geräte, reduzierte Bewegung).
 
