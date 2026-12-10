@@ -164,3 +164,18 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 - **Beobachtung (Claude):** Die Grenze verläuft nicht entlang der Branche, sondern entlang des Vertrauens. Wunschkunde ist, wer Bandita holt, weil er es selbst nicht kann oder will, und dann machen lässt. Der Nenner lautet damit eher: Marken, bei denen Erscheinung über den Kauf entscheidet (das schließt Software mit Markenanspruch ein), geführt von Menschen, die kreative Führung abgeben. Das ist ein Haltungs-Filter, keine Branchenliste.
 - **Empfehlung (Kandidat):** Der Ausschluss ist nicht nur Filter, sondern Positionierung. Eine Agentur, die auf der Website sagt, wen sie nicht will, wirkt teuer und selbstbewusst (Gräfin). Dosierung in M10.
 
+### Antwort 3 (10.12.2026)
+- **Ambition:** Beides: Inhaberinnen, die selbst entscheiden, und Marketingleitungen in Konzernen. „Mit beiden hahaha."
+- **Ambition:** Wien und weltweit.
+- **Claude-Einordnung (Fähigkeit heute vs. Ambition):** Heute: inhabergeführte Betriebe, Österreich und Deutschland, vier Personen plus Netzwerk, Referenzen regional. Konzern- und Auslandskunden sind Ambition, nicht Beleg. Beides zugleich anzusprechen ist möglich, wenn die Seite den Konzernkunden nicht mit Behauptungen („weltweit", „alle Branchen") holt, sondern mit Niveau: Englisch gleichwertig, Fallstudien mit Prozess, Preise, die Konzernlogik aushalten. Für Inhaber bleibt die Nähe (Gesicht, schnelle Entscheidung) das Argument.
+- **Empfehlung:** Drei Ringe statt einer Liste. (1) Realistisch erreichbar heute: inhabergeführte Marken in Wien/Österreich/Deutschland, bei denen Erscheinung den Kauf entscheidet (Hotel, Gastro, Bar, Beauty, Mode, Musik, Produkt, Gründer mit Markenanspruch). (2) Kommerziell attraktiv: mittelständische Marken mit Marketingleitung in DACH, Hotelgruppen, Marken mit mehreren Standorten; höhere Etats, längere Entscheidungen. (3) Traum: internationale Mode-, Beauty- und Hospitality-Marken; braucht Referenzen aus Ring 2 und eine englische Seite, die nicht übersetzt wirkt. Die Website spricht alle drei Ringe mit derselben Erscheinung an, aber nur Ring 1 und 2 mit konkreten Angeboten.
+- **Empfehlung (Wortwahl):** „Wien" ist Herkunft und Stärke, „weltweit" wird nicht behauptet, sondern gezeigt (Sprache, Niveau, Reichweite der Filme). Satz-Kandidat: „Aus Wien. Für überall."
+
+## Modul 04 · Zusammenfassung (zur Freigabe)
+1. Kein Branchenfilter. Nenner: Marken, bei denen die Erscheinung über den Kauf entscheidet (Hotel, Gastro, Bar, Beauty, Mode, Musik, Produkt, Software mit Markenanspruch).
+2. Gastro, Hotel und Reise sind Zuhause und stärkste Referenz, nicht die Grenze.
+3. Haltungsfilter statt Branchenliste: Wunschkunde holt Bandita, weil er es selbst nicht kann oder will, und lässt machen. Ausschluss: wer bezahlt, um zu belehren. Der Ausschluss darf sichtbar sein (Dosis in M10).
+4. Kreative Freiheit ist Bedingung, nicht Wunsch.
+5. Drei Ringe: erreichbar heute (Inhaber, DACH), kommerziell attraktiv (Mittelstand mit Marketingleitung, Gruppen), Traum (internationale Mode/Beauty/Hospitality). Ambition „beides, Wien und weltweit" wird als Ambition geführt; die Seite zeigt Weltniveau, behauptet aber keine Weltreferenzen.
+6. Wortwahl-Kandidat: „Aus Wien. Für überall." statt „Wien · Weltweit".
+
