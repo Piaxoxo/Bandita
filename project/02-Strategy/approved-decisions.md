@@ -62,4 +62,10 @@ Freigabe von Modul 10: 10.12.2026, „yes“.
 | S-038 | 2026-12-10 | M11 | Signatur-Momente als Kandidaten (Phase 3/4): handgeschriebene Positionierungskarte, Übergabetag als Premiere, jährliche Kundennacht. |
 
 Freigabe von Modul 11: 10.12.2026, „ja perfekt“.
+| S-039 | 2026-12-10 | M12 | Website-Ziele: Anfragen und Unvergesslichkeit gleichrangig; danach Beweis und internationale Glaubwürdigkeit. Prüfstein: jede Interaktion nacherzählbar. Zehn Sekunden verständlich, zwei Minuten unvergesslich. |
+| S-040 | 2026-12-10 | M12 | Zwei Stufen derselben Seite: Stufe 1 in rund acht Wochen (Startseite, Marke, Web, Film & Bild, Social, Arbeiten, Leute, Der erste Tag, Drei Fragen mit Terminwahl, Englisch); Stufe 2 danach mit voller Kreativdirektion, 3D, Installation, Die Nacht als Kandidat. |
+| S-041 | 2026-12-10 | M12 | Signatur-Momente Stufe 1: „Die Banditin zeichnet sich“ (Startseite) und „Dein Name, wie Bandita ihn setzen würde“ (Anfrage). |
+| S-042 | 2026-12-10 | M12 | Funktionen: Drei Fragen statt Formular, Der erste Tag buchbar mit Kalender, Beweisstücke als nummeriertes Archiv, Kollektiv als Steckbriefe. Nicht: KI-Spielereien mit Ergebnisversprechen, Dauer-3D ohne Erzählung. |
+
+Freigabe von Modul 12: 10.12.2026, „ja“.
 

@@ -440,3 +440,31 @@ Empfehlung: 1 als Moment der Startseite, 2 als Moment der Anfrage; zusammen eine
 6. Funktionen: Drei Fragen statt Formular, Der erste Tag buchbar mit Kalender, Beweisstücke als nummeriertes Archiv, Kollektiv als Steckbriefe.
 7. Nicht: KI-Spielereien mit Ergebnisversprechen; Dauer-3D ohne Erzählung.
 
+## Modul 13 · Die Essenz
+
+### Runde 1 · Vorlagen (Claude, je Alternative wählbar, mischbar, verwerfbar)
+**Vision (wohin):**
+V1 „Die Agentur, die man in Wien zuerst nennt, wenn eine Marke auffallen muss.“
+V2 „Ein Haus für Aufmerksamkeit: von Wien aus, in dritter Generation, irgendwann ein Konzern, der nie langweilig wird.“
+V3 „Dass niemand mehr eine Marke vergisst, die durch unsere Hände gegangen ist.“
+
+**Mission (was wir täglich tun):**
+M1 „Wir lernen Menschen kennen, bevor wir ihre Marke gestalten, und wir beweisen jede Idee, bevor sie rausgeht.“
+M2 „Wir stehlen Aufmerksamkeit und geben sie der Marke zurück, die sie verdient.“
+M3 „Strategie, Marke, Web, Film und Social aus einem Haus, mit einer Handschrift, für Marken, deren Erscheinung über den Kauf entscheidet.“
+
+**Purpose (warum es uns gibt):**
+P1 „Weil Langeweile die teuerste Entscheidung ist, die eine Marke treffen kann.“
+P2 „Weil Menschen nicht kaufen, was sie nicht bemerken.“
+P3 „Weil Agenturen gleich, teuer und unpersönlich geworden sind, und das nicht sein muss.“
+
+**Werte (vier, kein fünfter):**
+W-Set A: Neugier (erst der Mensch) · Beweis (die Prüfung) · Geschmack (die Gräfin) · Mut (die Rockerin)
+W-Set B: Zuhören · Klarheit · Eleganz · Frechheit
+W-Set C: Herkunft (drei Generationen) · Handwerk (Kamera, Code, Klang) · Haltung (Brav war gestern) · Hingabe (eine Ansprechpartnerin)
+
+**Markenversprechen (ein Satz an den Kunden):**
+B1 „Teuer, außergewöhnlich, und du wirst es merken.“
+B2 „Man wird dich bemerken. Und nicht vergessen.“
+B3 „Wir kennen dich, bevor wir dich gestalten. Danach kennt man dich.“
+
