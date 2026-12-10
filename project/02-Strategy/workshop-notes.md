@@ -210,3 +210,15 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 
 **Risiko, offen benannt:** Die 35 Pakete sind möglicherweise heutige Einnahmequellen (insbesondere Social-Abos, KI-Content). Streichen heißt verzichten oder umbenennen. Pia-Alice muss sagen, was davon tatsächlich verkauft wird.
 
+### Antwort 2 (10.12.2026)
+- **Fakt:** Verkauft haben sich bis jetzt Websites, Social Media und Filme. Nicht genannt (also bislang kein oder kaum Geschäft): KI-Content-Pakete, KI-Automatisierung, SEO-Abos, Events, Merch, Hospitality-Technik.
+- **Beobachtung (Claude):** Das deckt sich exakt mit der Empfehlung: Die drei verkauften Leistungen sind Web, Social, Film & Bild. „Marke" (Strategie) wurde nicht als eigene Einnahme genannt; sie steckt heute vermutlich unsichtbar in jedem Web- und Social-Projekt. Entscheidung dazu: Marke als eigene, bezahlte Leistung ausweisen (Positionierung sagt „strategiegeführt") oder als Teil der anderen drei führen.
+
+## Modul 05 · Zusammenfassung (zur Freigabe)
+1. Vier Leistungen nach außen: Marke, Web, Film & Bild, Social.
+2. Intern, nicht als Produkt: SEO (Teil jeder Website), Events und Merch (auf Anfrage), Hospitality-Technik (über Partner, im Angebot).
+3. Gestrichen: KI-Automatisierung als Produkt (Agenten, CRM, Voice, Enterprise, Care).
+4. KI-Content: Werkzeug im Handwerk, gekennzeichnet; keine eigene Paketlinie; die AI-Studio-Seite läuft aus.
+5. Was sich verkauft (Web, Social, Film) bleibt vollständig erhalten. Gestrichen wird nur, was sich nicht verkauft.
+6. Offen: Ob „Marke" als eigene bezahlte Leistung geführt wird (Empfehlung: ja, als Einstieg, auch als Beratung für Kunden mit eigener Agentur) oder in den anderen drei aufgeht.
+
