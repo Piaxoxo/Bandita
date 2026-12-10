@@ -222,3 +222,10 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 5. Was sich verkauft (Web, Social, Film) bleibt vollständig erhalten. Gestrichen wird nur, was sich nicht verkauft.
 6. Offen: Ob „Marke" als eigene bezahlte Leistung geführt wird (Empfehlung: ja, als Einstieg, auch als Beratung für Kunden mit eigener Agentur) oder in den anderen drei aufgeht.
 
+## Modul 06 · Geschäftsmodell
+
+### Ausgangslage (Fakten)
+- Heute verkauft: Websites (Projekt), Social Media (Abo, laut Live-Seite 890 bis 2.990 €/Monat als Katalogpreise, tatsächliche Umsätze unbekannt), Filme (Projekt; Content-Abos im Katalog, Verkauf unbekannt).
+- Team: Pia-Alice (Strategie, Web, Social-Strategie), Dino (Film, Content), Anita (Musik), Michael (Foto); Noemi Santo unklar (F-002).
+- Keine Zahlen zu Umsatz, Kapazität, Kosten oder Zielen bekannt (M02 übersprungen). Werden hier erhoben, soweit Pia-Alice sie nennen will.
+

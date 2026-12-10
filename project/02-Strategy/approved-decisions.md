@@ -26,4 +26,11 @@ Freigabe von Modul 03: 10.12.2026, „ja" — mit dem Zusatz, dass die Zielgrupp
 | S-016 | 2026-12-10 | M04 | Wortkandidat „Aus Wien. Für überall." ersetzt „Wien · Weltweit" (Feinschliff in Phase 3). |
 
 Freigabe von Modul 04: 10.12.2026, mit der Korrektur, dass Bedingungen nicht offen auf der Website stehen.
+| S-017 | 2026-12-10 | M05 | Vier Leistungen nach außen: Marke, Web, Film & Bild, Social. |
+| S-018 | 2026-12-10 | M05 | Intern, nicht als Produkt: SEO (Teil jeder Website), Events und Merch (auf Anfrage), Hospitality-Technik (über Partner, im Angebot). |
+| S-019 | 2026-12-10 | M05 | Gestrichen: KI-Automatisierung als Produkt (Agenten, CRM, Voice, Enterprise, Care). |
+| S-020 | 2026-12-10 | M05 | KI-Content ist Werkzeug im Handwerk, gekennzeichnet, keine eigene Paketlinie; die AI-Studio-Seite läuft aus. |
+| S-021 | 2026-12-10 | M05 | Marke wird eigene, bezahlte Leistung: Einstieg in jedes Projekt und Beratung für Kunden mit eigenem Team. (Freigabe „ja ok" gelesen als Zustimmung inkl. Punkt 6; bei Widerspruch zu korrigieren.) |
+
+Freigabe von Modul 05: 10.12.2026, „ja ok".
 
