@@ -112,3 +112,11 @@ Kategorien: **Fakt** (bestätigt) · **Präferenz** (persönlich) · **Ambition*
 - Drei Generationen als Herkunftsbeleg in Positionierung und Website nutzen.
 - Prüfstein für jede Interaktion: Kann ein Besucher sie am nächsten Tag jemandem nacherzählen?
 
+## Modul 02 · Die Zukunft
+
+Auf Anweisung von Pia-Alice übersprungen (10.12.2026, „geh gleich zu Modul 3 weiter"). Aus Modul 01 bekannt: Vorstellung von rund zehn Leuten in drei Jahren (als Gedankenspiel in der Frage vorgegeben, von ihr nicht korrigiert). Finanzielle Ziele, Reichweite (national/international), Größe und Vermächtnis bleiben offen und werden in Modul 06/07 (Geschäftsmodell, Preise) nachgeholt, wo sie gebraucht werden.
+
+## Modul 03 · Positionierung
+
+_Modelle vorgestellt, Antworten ausstehend._
+
