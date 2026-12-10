@@ -75,3 +75,10 @@ Kategorien: **Fakt** (bestätigt) · **Präferenz** (persönlich) · **Ambition*
 - **Beobachtung (Claude):** Drei Generationen Werbung und Film sind ein Herkunftsbeleg, den keine Wiener Konkurrenz hat; auf der Website kommt er nicht vor. „Gräfin + Rockerin" ist ein präzises Persönlichkeitsbild und widerspricht dem heutigen Footer „Verrückt. Hip. Aus Wien." (das ist weder Gräfin noch Rockerin). Das Motto enthält ein Schimpfwort; das ist eine Tonalitätsentscheidung für Modul 10 (wo es stehen darf, wo nicht).
 - **Offen:** Frage nach konkretem Agentur-Ärger wurde nur indirekt beantwortet (Rebellion gegen das Langweilige); nicht erneut stellen, in Modul 08 über Differenzierung aufgreifen.
 
+### Antwort 5 · Familie bestätigt, 3D-Motiv (10.12.2026)
+
+- **Fakt (bestätigt):** Großvater schreibt sich „Stelzl" (nicht Stelzer). Die Familiengeschichte (drei Generationen Werbung und Film) darf öffentlich erzählt werden. F-004 und F-005 damit geklärt; Firmennamen Geos TV / MTK Media bleiben vor Veröffentlichung zu bestätigen.
+- **Präferenz (3D/Interaktion):** Nicht Faszination am Material (Glas, Partikel) als Selbstzweck, sondern ein Ziel: „Die Seite soll extrem interaktiv sein und den Leuten im Gedächtnis bleiben. Sie soll nicht vergessen werden."
+- **Beobachtung (Claude):** Das Ziel ist Erinnerung, nicht Technik. 3D war bisher das Mittel, das sie dafür kannte. Für Modul 12 (Website-Strategie) heißt das: Jede Interaktion muss auf Merkbarkeit einzahlen, nicht auf Effekt. Was man nicht nacherzählen kann, bleibt nicht im Gedächtnis.
+- **Offen (nachgefragt):** Was sie an der täglichen Arbeit nie abgeben würde und was sie sofort abgäbe (Frage 1 aus der letzten Runde, unbeantwortet).
+
