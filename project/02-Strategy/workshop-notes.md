@@ -64,3 +64,14 @@ Kategorien: **Fakt** (bestätigt) · **Präferenz** (persönlich) · **Ambition*
 - **Beobachtung (Claude):** Das ist keine Störung, das ist die seltene Doppelbegabung, die Agenturen sonst auf zwei Personen verteilen (Strategie und Kreation). Die Reihenfolge ist aufschlussreich: Erst der Mensch, dann der Blitz, dann die Prüfung. Der Blitz ist intuitiv, die Strategie ist die Kontrolle des Blitzes.
 - **Empfehlung (Kandidat für Modul 08/13):** Der Markenkern könnte genau dieser Vorgang sein: Intuition, die sich beweisen muss. Bild zuerst, Begründung danach, nichts geht raus, was beides nicht besteht. Arbeitsname: „Der Blitz und die Prüfung". Nicht freigegeben.
 
+### Antwort 4 · Sichtbarkeit, Herkunft, Motto (10.12.2026)
+
+- **Präferenz (Sichtbarkeit):** „Bandita ist beides." Bandita ist sie („das ist die Banditin, das ist Pia", so stellt ihr Vater sie Kunden vor) und zugleich ein Team, ein Kollektiv. Variante „Gesicht + Haus", nicht „Figur".
+- **Fakt (nach ihrer Aussage, Schreibweisen zu prüfen):** Dritte Generation Werbung. Großvater „Horst Stelzer" mit internationaler Filmproduktion „Geos TV"; Vater mit Werbeagenturen und Filmproduktion „MTK Media"; sie mit Bandita. (Nachname heute Stelzl; Schreibweise des Großvaters nachfragen. Keine dieser Angaben wird öffentlich verwendet, bevor sie bestätigt sind.)
+- **Fakt (Vater im Geschäft):** Ihr Vater stellt sie aktiv neuen Kunden vor; er ist im Geschäft involviert (deckt sich mit Dino Stelzl, Head of Video Production, auf der Website).
+- **Präferenz (Kern):** Bandita ist etwas Eigenes: ihre Persönlichkeit, ihre „Rebellion gegen das Langweilige".
+- **Fakt (Motto, wörtlich):** „We don't think outside the box, we redesign the fucking box."
+- **Präferenz (Persönlichkeit, wörtlich):** frech, „schimpft auch mal", gleichzeitig elegant und dekadent. „Die elegante, dekadente Gräfin mit der Rockerin." Sie stiehlt die Aufmerksamkeit: „Du gibst die Aufmerksamkeit, auch wenn du nicht willst."
+- **Beobachtung (Claude):** Drei Generationen Werbung und Film sind ein Herkunftsbeleg, den keine Wiener Konkurrenz hat; auf der Website kommt er nicht vor. „Gräfin + Rockerin" ist ein präzises Persönlichkeitsbild und widerspricht dem heutigen Footer „Verrückt. Hip. Aus Wien." (das ist weder Gräfin noch Rockerin). Das Motto enthält ein Schimpfwort; das ist eine Tonalitätsentscheidung für Modul 10 (wo es stehen darf, wo nicht).
+- **Offen:** Frage nach konkretem Agentur-Ärger wurde nur indirekt beantwortet (Rebellion gegen das Langweilige); nicht erneut stellen, in Modul 08 über Differenzierung aufgreifen.
+
