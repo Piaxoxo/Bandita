@@ -49,3 +49,11 @@ Kategorien: **Fakt** (bestätigt) · **Präferenz** (persönlich) · **Ambition*
 
 **Offen:** Was genau haben die Agenturen aus Kundensicht falsch gemacht (konkrete Situationen)? Was hat sie in der Agentur-Sanierung tatsächlich getan und gekonnt?
 
+### Antwort 2 · Die Sanierung (10.12.2026)
+
+- **Präferenz:** Auf die konkrete Hilton-Situation will sie nicht näher eingehen. Respektiert, nicht nachgefragt.
+- **Fakt (ihre Arbeit in der Agentur):** USP-Analyse (warum besser als die direkte Konkurrenz), Konkurrenzanalyse (Preis, wo überlegen, wo unterlegen), daraus eine Strategie.
+- **Fakt (Fremdbild):** Der Inhaber der Agentur sagte ihr, ihr Vorteil sei, dass sie nicht nur kreativ und ästhetisch denkt, sondern psychologisch, und dadurch Leute versteht.
+- **Beobachtung (Claude):** Ihre Rettungsarbeit war Strategie, nicht Gestaltung. Sie hat als Strategin gerettet, was Kreative nicht konnten. Das deckt sich mit dem Masterstudium Wirtschaftspsychologie und dem heutigen Website-Satz „Gutes Marketing ist keine Magie. Es ist Psychologie."
+- **Annahme (zu prüfen):** Die Kombination „ästhetisch + psychologisch" ist ihr persönlicher Kern und möglicherweise der Kern der Marke. Ob sie das selbst so sieht oder nur das Fremdbild wiedergibt, ist in der nächsten Frage zu klären.
+
