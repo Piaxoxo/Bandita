@@ -31,4 +31,21 @@ Kategorien: **Fakt** (bestätigt) · **Präferenz** (persönlich) · **Ambition*
 
 ## Modul 01 · Die Gründerin
 
-_noch keine Antworten_
+### Antwort 1 · Der Auslöser (10.12.2026)
+
+**Fakten (Werdegang, in ihren Worten):**
+- Praktikum in einer Agentur.
+- Angestellt im Hilton; dort auf Kundenseite mit Agenturen gearbeitet. Eindruck: „alles gleich und teurer, Kundenservice unpersönlich".
+- Führungskraft in einer Kreativagentur, die „nix gebacken bekommen" hat; sie wurde geholt, um die Firma zu retten. Ihr Gedanke dabei: „Warum?" (sinngemäß: warum für andere, nicht für sich).
+- Managerin von Hotels und einem Restaurant.
+- **Persönlich, vertraulich, nicht für die Öffentlichkeit ohne ihr ausdrückliches OK:** Nervenzusammenbruch während ihrer Scheidung in der Zeit als Hotel-/Restaurantmanagerin. Ihr Satz: „Eigentlich ist Bandita ein Nervenzusammenbruch mit Gewerbeschein."
+
+**Beobachtung (Claude):**
+- Sie kennt beide Seiten des Tisches: Kundin (Hilton, Hotels, Restaurant) und Agentur (Praktikum, Führung, Sanierung). Das haben wenige Agenturgründerinnen.
+- Ihre Gründung kommt aus Ärger über Gleichförmigkeit, Preis und Unpersönlichkeit, nicht aus einem kreativen Spieltrieb. Das ist eine Service-Gründung mit kreativem Anspruch, nicht umgekehrt. Wichtig für Modul 03.
+- Operative Hotellerie-Erfahrung ist ein möglicher Differenzierer (sie weiß, was eine Hotelmanagerin braucht und wann).
+
+**Empfehlung (vorläufig):** Der Satz „Nervenzusammenbruch mit Gewerbeschein" ist ehrlich und stark. Ob er öffentlich wird, entscheidet sie allein. Festhalten als Kandidat für das Manifest, markiert als privat.
+
+**Offen:** Was genau haben die Agenturen aus Kundensicht falsch gemacht (konkrete Situationen)? Was hat sie in der Agentur-Sanierung tatsächlich getan und gekonnt?
+
