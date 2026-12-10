@@ -41,3 +41,5 @@ Freigabe von Modul 06: 10.12.2026 (Antwort „ein paar Monate" auf die Nachfrage
 | S-025 | 2026-12-10 | M07 | Drei Ab-Preise auf der Website, sonst keine: Marken-Workshop (Festpreis), Website (ab-Preis, von Pia-Alice festzulegen), Social (ab 890 €/Monat, verkauft). Film, Marke als Projekt und alles Individuelle: auf Anfrage, unverbindlich. Keine Pakete, Tabellen, Feature-Listen. **Ersetzt S-011 teilweise.** „ja ok, mehr Preise schlecht". |
 | S-026 | 2026-12-10 | M07 | **Präzisiert S-025:** Zwei Preise öffentlich: Marken-Workshop 800 € (50 % Anrechnung auf Folgeprojekte) und Social ab 890 €/Monat. Website ohne Ab-Preis, auf Anfrage („kommt auf Inhalt an“). |
 
+Freigabe von Modul 07: 10.12.2026 (kein Widerspruch zur Zusammenfassung; S-025/S-026 gelten).
+

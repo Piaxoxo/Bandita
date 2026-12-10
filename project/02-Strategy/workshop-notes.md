@@ -303,3 +303,16 @@ Arbeitsname: **„Der erste Tag.“** Ein Tag mit Pia-Alice, vor Ort beim Kunden
 - Quellen: derStandard, Horizont, Leadersnet, WKO, news.at, Clutch, DesignRush, drweb.de (Links im Chat-Protokoll).
 - **Beobachtung (Claude):** Keine der gefundenen Wiener Agenturen verbindet Strategie, Web, Kinofilm und Musik unter einem Dach mit einer Gründerin aus der Hotellerie. Die Hospitality-Spezialisten sind Print- und Event-lastig; die Netzwerkagenturen sind für Ring-1-Kunden unerreichbar teuer und unpersönlich (genau Pia-Alices Gründungsärger). Die Lücke zwischen „Netzwerkagentur“ und „Webshop“ ist der Platz, den F beansprucht.
 
+### Antwort 1 (10.12.2026)
+- **Präferenz (Rangfolge):** 1. Der Blitz und die Prüfung (Strategin und Kreative in einer Person). 2. Kinokamera im Haus. 3. Dritte Generation. Nicht genannt (nachrangig): „Beide Seiten des Tisches“, „Musik im Haus“ als eigener Punkt.
+- **Fakten (nach ihrer Aussage, vor Veröffentlichung zu bestätigen):** Zu „Kinokamera“ relativiert sie selbst („naja“) und nennt stattdessen Menschen: NIDDL (Anita, Musik); „echte KI-Operatoren“; Fotografen, die mit Philipp Plein gearbeitet haben (Michael Lehner laut Website); „den Produzenten von 48er Tandler Lounge und Besser Reisen“ (vermutlich Dino Stelzl; Besser Reisen ist auch Portfolio-Station; „48er Tandler Lounge“ zu klären: Format, Sender, Rolle).
+- **Beobachtung (Claude):** Ihr Beweis ist nicht das Gerät, sondern die Leute mit Vergangenheit: Starmania, Philipp Plein, TV-Produktionen. Das ist die Differenzierung einer Gruppe, nicht einer Einzelperson: Bandita = eine Gründerin mit Doppelbegabung + ein Kollektiv aus Leuten, die schon vor Bandita Namen hatten. Das trägt auch „Gesicht und Haus“ (S-005). Kinokamera bleibt Beleg, nicht Hauptpunkt.
+- **Zu prüfen (F-009):** Wer genau hat was produziert / fotografiert; welche Rechte zur Namensnennung (Philipp Plein, Sender) bestehen.
+
+## Modul 08 · Zusammenfassung (zur Freigabe)
+1. Drei Differenzierer, in dieser Reihenfolge: **Der Blitz und die Prüfung** (Strategin und Kreative in einer Person), **Leute mit Vergangenheit** (ein Kollektiv aus Menschen, die vor Bandita schon Namen hatten: Starmania, Philipp Plein, TV-Produktionen; dazu die Kinokamera im Haus als Beleg), **Dritte Generation** (Film und Werbung seit dem Großvater).
+2. Nachrangig, als Beleg in Texten: beide Seiten des Tisches; Musik im Haus.
+3. Generische Sätze („alles aus einer Hand“, „keine 08/15-Agentur“, „wir glauben nicht an Durchschnitt“, „kreativ“, „leidenschaftlich“, „maßgeschneidert“) werden in Phase 3 durch nachprüfbare Aussagen ersetzt.
+4. Marktlücke (Recherche, ungeprüft): zwischen Netzwerkagentur und Webshop; keine gefundene Wiener Agentur verbindet Strategie, Web, Kinofilm und Musik unter einer Gründerin aus der Hotellerie.
+5. Offen: Fakten und Nennungsrechte zu den Vergangenheiten (F-009).
+
