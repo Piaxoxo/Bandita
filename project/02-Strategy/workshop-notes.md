@@ -381,3 +381,20 @@ Gegenteil-Prinzip: Jede Station des Erlebnisses ist die Antwort auf einen der dr
 10. **Danach:** 30 Tage Nachsorge inklusive; dann Pflege oder Abo; ein Anruf nach drei Monaten, nicht nur eine Mail.
 11. **Signatur-Momente (Kandidaten):** die handgeschriebene Positionierungskarte nach dem Workshop; der Übergabetag als kleine Premiere; eine jährliche „Nacht“ für alle Kunden.
 
+### Antwort 1 (10.12.2026)
+- **Korrektur:** Erstgespräch immer online (nicht vor Ort).
+- **Entscheidung:** Präsentation lieber zwei Richtungen statt einer.
+- **Bestätigung:** Der Rest passt („das passt“); keine Station als unhaltbar markiert.
+
+## Modul 11 · Zusammenfassung (zur Freigabe)
+1. Anfrage: drei Fragen und ein Rückruf-Termin; Antwort innerhalb eines Werktags von Pia-Alice persönlich.
+2. Erstgespräch: 30 Minuten, kostenlos, **immer online**; endet mit Workshop, Projekt oder „ihr braucht uns nicht“ (Filter intern).
+3. Der erste Tag: Workshop 800 €, Papier als Ergebnis, 50 % Anrechnung.
+4. Angebot: eine Seite, Preis als Hausnummer, Strategieanteil als eigene Position.
+5. Kick-off mit dem beteiligten Kollektiv.
+6. Prozess: eine Ansprechpartnerin, wöchentlicher Stand in drei Sätzen, der Blitz wird früh gezeigt.
+7. Präsentation: **zwei Richtungen**, beide begründet, mit Empfehlung. Nicht drei, nicht eine.
+8. Lieferung: ein Übergabetag, alles gemeinsam live.
+9. Danach: 30 Tage Nachsorge, dann Pflege oder Abo; Anruf nach drei Monaten.
+10. Signatur-Momente (Kandidaten, in Phase 3/4 auszuarbeiten): handgeschriebene Positionierungskarte; Übergabetag als Premiere; jährliche Kundennacht.
+
