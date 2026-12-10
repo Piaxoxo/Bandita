@@ -68,4 +68,9 @@ Freigabe von Modul 11: 10.12.2026, „ja perfekt“.
 | S-042 | 2026-12-10 | M12 | Funktionen: Drei Fragen statt Formular, Der erste Tag buchbar mit Kalender, Beweisstücke als nummeriertes Archiv, Kollektiv als Steckbriefe. Nicht: KI-Spielereien mit Ergebnisversprechen, Dauer-3D ohne Erzählung. |
 
 Freigabe von Modul 12: 10.12.2026, „ja“.
+| S-043 | 2026-12-10 | M13 | Vision, Mission (M2+M3), Purpose (P1+P2), Werte (Zuhören · Handwerk · Eleganz · Frechheit), Versprechen („Man wird dich bemerken. Und nicht vergessen.“) wie zusammengeführt in workshop-notes. |
+| S-044 | 2026-12-10 | M13 | Manifest: Entwurf 1 als Hauptfassung, Entwurf 2 als Kurzfassung (beide freigegeben, „passt“); Feinschliff in Phase 3. Motto einmal, am Ende des Manifests. |
+| S-045 | 2026-12-10 | M13 | Claims: Hauptclaim „Brav war gestern.“; C1 „Bandita stiehlt Aufmerksamkeit.“ Positionierungszeile; C4 „Aus Wien. Für überall.“ Herkunftszeile; C2/C3 Kapitelzeilen; C5 nur bei Preisen. |
+
+Freigabe von Modul 13: 10.12.2026, „passt“.
 

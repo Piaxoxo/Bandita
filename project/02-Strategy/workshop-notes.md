@@ -505,3 +505,6 @@ C4 „Aus Wien. Für überall.“ (Herkunftszeile, S-016)
 C5 „Teuer, außergewöhnlich, und du wirst es merken.“ (Preiszeile, S-010)
 Vorschlag Rollen: Hauptclaim bleibt „Brav war gestern.“; C1 als Positionierungszeile; C4 als Herkunftszeile; C2/C3 als Kapitelzeilen.
 
+### Runde 2 · Antwort (10.12.2026)
+- „passt“: Werte wie verdichtet, Manifest (Entwurf 1 Hauptfassung, 2 Kurzfassung), Claims mit den vorgeschlagenen Rollen. Alle 13 Module abgeschlossen (M02 übersprungen, Inhalte in M06 nachgeholt). Nächster Schritt: Gesamtdokument zur finalen Freigabe.
+
