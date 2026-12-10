@@ -150,3 +150,10 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 5. Positionierungssatz: Mischung aus Variante 2 und 3, Entwurf oben.
 6. Nicht gewählt: A, B, C, D, E. C (Multidisziplinär/alles) ist ausdrücklich das, was die heutige Seite ist und was nicht gewollt ist.
 
+## Modul 04 · Wunschkunden
+
+### Antwort 1 (10.12.2026, mit der Freigabe von M03)
+- **Präferenz (deutlich):** „Ich will nicht nur Hotel und Gastro." Bisherige Kunden laut ihr: Musiker, Beauty-Shops, Produkte, Mode.
+- **Fakt (Portfolio, Repo):** Andre Leherb (Musik: Website, 3D, Creative Direction, Musikvideo), Philipp Plein (Mode-Kampagne), Product Shooting, Publikationen, Be Free (Hostel), Inn|Sider, Hotel & Restaurant, Restaurant-Website, Cocktails, Wiener Bar, Fine Dining, Kern, Reise-Filme (Deutschland, Portugal), Besser Reisen, Tourism Int., ANTISLOP+ (Logo, Branding, Design-KI).
+- **Beobachtung (Claude):** Das Portfolio ist tatsächlich breiter als Gastro, aber Gastro/Hotel/Reise sind mit rund der Hälfte der Stationen der Schwerpunkt. Die Frage ist nicht „Gastro oder nicht", sondern ob Bandita eine Branchen-Spezialistin mit Ausflügen ist oder eine Typ-Spezialistin (ein Kundentyp über Branchen hinweg). Hypothese: Der gemeinsame Nenner ihrer Kunden ist nicht die Branche, sondern dass das Produkt sinnlich ist und über das Auge verkauft wird (Essen, Räume, Gesichter, Musik, Mode, Beauty). Zu prüfen.
+

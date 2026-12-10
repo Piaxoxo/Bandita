@@ -14,3 +14,10 @@ Nur Entscheidungen, die Pia-Alice ausdrücklich freigegeben hat. Nummerierung S-
 | S-008 | 2026-12-10 | M01 | Vertraulich: „Nervenzusammenbruch mit Gewerbeschein" und Hintergrund; keine Verwendung ohne ausdrückliches OK. |
 
 Freigabe von Modul 01: implizit am 10.12.2026 durch die Anweisung „geh gleich zu Modul 3 weiter".
+| S-009 | 2026-12-10 | M03 | Positionierungsmodell F: das Haus für Marken, die auffallen müssen. Strategiegeführte Kreativagentur mit eigener Produktion; Luxus als Erscheinung, nicht als Kundenkreis. |
+| S-010 | 2026-12-10 | M03 | Preisgefühl: Luxus mit Gegenwert. Formel „Teuer, außergewöhnlich, und du wirst es merken." Keine Zahlenversprechen; Ziele je Kunde definiert. |
+| S-011 | 2026-12-10 | M03 | Ziele bleiben in der Positionierung offen, werden auf Leistungsseiten benannt. |
+| S-012 | 2026-12-10 | M03 | Positionierungssatz (Entwurf, Wortlaut in Phase 3 feinschleifbar): „Brav war gestern. Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werden wollen." + Langform laut workshop-notes. |
+
+Freigabe von Modul 03: 10.12.2026, „ja" — mit dem Zusatz, dass die Zielgruppe nicht nur Hotel und Gastro ist (siehe M04).
+
