@@ -468,3 +468,40 @@ B1 „Teuer, außergewöhnlich, und du wirst es merken.“
 B2 „Man wird dich bemerken. Und nicht vergessen.“
 B3 „Wir kennen dich, bevor wir dich gestalten. Danach kennt man dich.“
 
+### Runde 1 · Antwort (10.12.2026)
+- Vision: V2 + V3. Mission: „m und m3“ (gelesen als M2 + M3; Annahme, bei Widerspruch zu korrigieren). Purpose: P1 + P2. Werte: Set B + Set C (acht; Claude schlägt Verdichtung auf vier vor). Versprechen: B2.
+
+### Runde 1 · Zusammengeführte Entwürfe (Claude)
+- **Vision:** „Ein Haus für Aufmerksamkeit. Von Wien aus, in dritter Generation, irgendwann ein Konzern, der nie langweilig wird. Und niemand vergisst eine Marke, die durch unsere Hände gegangen ist.“
+- **Mission:** „Wir stehlen Aufmerksamkeit und geben sie der Marke zurück, die sie verdient: mit Strategie, Marke, Web, Film und Social aus einem Haus, mit einer Handschrift, für Marken, deren Erscheinung über den Kauf entscheidet.“
+- **Purpose:** „Weil Menschen nicht kaufen, was sie nicht bemerken. Und weil Langeweile die teuerste Entscheidung ist, die eine Marke treffen kann.“
+- **Werte, Vorschlag zur Verdichtung von B + C auf vier:** Zuhören (Herkunft des Blitzes) · Handwerk (Klarheit, Kamera, Code, Klang) · Eleganz (Geschmack, Herkunft) · Frechheit (Haltung, Brav war gestern). „Hingabe“ geht in Zuhören auf, „Herkunft“ in Eleganz, „Haltung“ in Frechheit, „Klarheit“ in Handwerk.
+- **Versprechen:** „Man wird dich bemerken. Und nicht vergessen.“
+
+### Runde 2 · Vorlagen: Manifest und Claims
+**Manifest (Entwurf 1, Gräfin/Rockerin, für das Manifest-Kapitel; das Motto einmal darin):**
+Brav war gestern.
+Wir glauben nicht an Durchschnitt, aber das sagt jeder. Also sagen wir, was wir tun.
+Wir lernen dich kennen, bevor wir dich gestalten.
+Wir haben Ideen wie Blitze, und wir trauen keinem, bevor er sich bewiesen hat.
+Wir drehen mit Kinokameras, weil man den Unterschied sieht.
+Wir sind drei Generationen Film und Werbung, und wir sind trotzdem erst am Anfang.
+Wir stehlen Aufmerksamkeit. Und geben sie dir zurück.
+We don't think outside the box. We redesign the fucking box.
+
+**Manifest (Entwurf 2, kürzer, kühler):**
+Man bemerkt dich. Oder man vergisst dich.
+Wir sorgen für Ersteres.
+Erst der Mensch, dann die Marke, dann der Beweis.
+Kinokamera, Code, Klang, aus einem Haus in Wien, seit drei Generationen.
+Brav war gestern.
+We don't think outside the box. We redesign the fucking box.
+
+**Claims / Taglines (neben „Brav war gestern.“, das bleibt):**
+C1 „Bandita stiehlt Aufmerksamkeit.“
+C2 „Man wird dich bemerken.“
+C3 „Nicht vergessen werden.“
+C4 „Aus Wien. Für überall.“ (Herkunftszeile, S-016)
+C5 „Teuer, außergewöhnlich, und du wirst es merken.“ (Preiszeile, S-010)
+Vorschlag Rollen: Hauptclaim bleibt „Brav war gestern.“; C1 als Positionierungszeile; C4 als Herkunftszeile; C2/C3 als Kapitelzeilen.
+
