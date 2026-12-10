@@ -20,6 +20,8 @@ Nur anhängen. Jede Entscheidung bekommt eine Nummer, ein Datum, die Quelle (Bri
 
 | D-014 | 2026-12-10 | Workshop M07 | **Ersetzt D-010 teilweise:** Drei Ab-Preise dürfen öffentlich stehen (Marken-Workshop Festpreis, Website ab, Social ab 890 €/Monat). Alles Individuelle bleibt „Preis auf Anfrage, unverbindlich“; kein Paketkatalog. | gültig |
 
+| D-015 | 2026-12-10 | Phase 2 | Markenstrategie freigegeben (implizit: Start von Phase 3 „use the approved brand strategy“); gespeichert als `project/02-Strategy/brand-strategy.md`. Phase 2 abgeschlossen. Bündelung der Phasen 3–5 nicht entschieden; Phase 3 läuft als eigene Phase. | gültig |
+
 ## Offene Entscheidungen (warten auf Pia-Alice)
 
 | Nr. | Thema | Frage |
