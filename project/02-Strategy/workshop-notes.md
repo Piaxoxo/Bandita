@@ -283,3 +283,15 @@ Arbeitsname: **„Der erste Tag.“** Ein Tag mit Pia-Alice, vor Ort beim Kunden
 - Danach (2 bis 3 Tage): ein Papier, 6 bis 10 Seiten. Positionierung, Wunschkunde, drei Richtungen, Empfehlung, was es kosten würde. Der Kunde kann damit zu jeder Agentur gehen; wer bei Bandita weitermacht, bekommt den Workshop auf das Projekt angerechnet.
 - Aufwand für sie: ein Tag plus etwa ein Tag Nachbereitung. Preis: von ihr festzulegen. Claude-Einschätzung (keine Marktzahl): Tagessatz einer Strategin plus Nachbereitung liegt üblicherweise im niedrigen vierstelligen Bereich; die Anrechnung macht den Preis psychologisch leicht.
 
+### Antwort 3 (10.12.2026)
+- **Entscheidung:** Marken-Workshop 800 €; 50 % werden auf Folgeprojekte angerechnet.
+- **Entscheidung:** Kein Ab-Preis für Websites („kommt immer auf die Website, Inhalt usw. an"). Website bleibt auf Anfrage.
+- **Beobachtung (Claude):** Damit stehen zwei Zahlen auf der Seite (Workshop 800 €, Social ab 890 €/Monat), nicht drei. Das ist noch klarer. 800 € ist bewusst niedrig für einen Tag plus Nachbereitung; es ist ein Türöffner, kein Gewinnprodukt. Die 50-Prozent-Anrechnung ist besser als 100 %: Der Workshop bleibt eine eigene, ernstgemeinte Leistung.
+
+## Modul 07 · Zusammenfassung (zur Freigabe)
+1. Zwei Preise öffentlich: Marken-Workshop „Der erste Tag“ 800 €, 50 % Anrechnung auf Folgeprojekte; Social Media ab 890 €/Monat. Sonst keine Zahlen.
+2. Website, Film, Marke als Projekt, Partnerschaften: auf Anfrage, unverbindlich. Der Workshop ist der Weg zum Preis.
+3. Preislogik intern (Empfehlung, nicht Marktdaten): Jedes Angebot enthält den Strategieanteil als eigene Position, nicht geschenkt. Mindestgrößen werden im Gespräch gesetzt, nicht auf der Seite.
+4. Die 35 Katalogpreise verschwinden mit dem Relaunch; Leherb-Konditionen bleiben unberührt.
+5. Preiskommunikation: ruhig, als Hausnummer, nie als Rechtfertigung. „Teuer, außergewöhnlich, und du wirst es merken.“
+
