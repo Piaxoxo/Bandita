@@ -353,3 +353,15 @@ Offen: Du oder Sie; Englisch als eigene Stimme oder Übersetzung; englische Ausd
 - **Entscheidung:** Englisch „schon auch“: Die englische Seite zählt. Claude-Empfehlung: eigene Stimme, keine Übersetzung (Ring 3, Konzern-Ambition).
 - **Offen:** Du/Sie; Platzierung des Mottos mit Schimpfwort.
 
+### Antwort 2 (10.12.2026)
+- Pia-Alice bittet um Claudes Empfehlung zu Du/Sie und Motto-Platzierung.
+- **Empfehlung (Claude):** Du auf der Website (Rockerin spricht die Zeile unter der Überschrift; die Gräfin redet in Überschriften niemanden an); Sie in Angeboten an Konzern-/Gruppenkunden (Ring 2/3), bewusst. Motto einmal, groß, im Manifest; sonst nirgends auf der Seite (Gräfin sagt es einmal). Zweitverwendung erlaubt: Shirt, Gespräch, Signatur. Englische Seite: Motto bleibt Original.
+
+## Modul 10 · Zusammenfassung (zur Freigabe)
+1. Hauptstimmen: Gräfin (Überschriften, kurz, kühl) und Rockerin (die Zeile darunter, frech, direkt). Editorial-Stimme für Fließtexte über Arbeiten und Leute. Beraterin-Stimme nie.
+2. Anrede: Du auf der Website; Sie in Angeboten an Gruppen und Konzerne.
+3. Motto „We don't think outside the box, we redesign the fucking box.“: einmal, groß, im Manifest. Sonst nicht auf der Seite.
+4. Englisch: eigene Stimme, keine Übersetzung; knapper, internationaler. Deutsch bleibt Quellsprache.
+5. Englische Ausdrücke im Deutschen: sparsam, nur wo das Original stärker ist (Motto, Namen von Leistungen falls gewählt).
+6. Regeln: keine Ausrufezeichen; keine Rechtfertigung; keine Adjektiv-Reihen; ein Spruch pro Seite; Luxus-Vokabular nur, wo Bild und Beleg es tragen.
+
