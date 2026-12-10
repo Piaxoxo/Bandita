@@ -6,8 +6,8 @@ Kompletter Relaunch von bandita.agency in zehn Phasen. Jede Phase endet mit eine
 
 | # | Phase | Status | Freigabe |
 |---|---|---|---|
-| 1 | Projekt-Setup | **in Arbeit** | offen |
-| 2 | Markenstrategie | wartet | – |
+| 1 | Projekt-Setup | abgeschlossen | implizit, durch Start von Phase 2 am 10.12.2026 |
+| 2 | Markenstrategie | **in Arbeit (Workshop)** | offen |
 | 3 | Inhalt & Texte | wartet | – |
 | 4 | Kreativdirektion | wartet | – |
 | 5 | Website-Architektur | wartet | – |
