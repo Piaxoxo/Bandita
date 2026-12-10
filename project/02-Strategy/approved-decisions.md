@@ -42,4 +42,8 @@ Freigabe von Modul 06: 10.12.2026 (Antwort „ein paar Monate" auf die Nachfrage
 | S-026 | 2026-12-10 | M07 | **Präzisiert S-025:** Zwei Preise öffentlich: Marken-Workshop 800 € (50 % Anrechnung auf Folgeprojekte) und Social ab 890 €/Monat. Website ohne Ab-Preis, auf Anfrage („kommt auf Inhalt an“). |
 
 Freigabe von Modul 07: 10.12.2026 (kein Widerspruch zur Zusammenfassung; S-025/S-026 gelten).
+| S-027 | 2026-12-10 | M08 | Drei Differenzierer in dieser Reihenfolge: Der Blitz und die Prüfung; Leute mit Vergangenheit (Kollektiv mit Namen vor Bandita, Kinokamera als Beleg); Dritte Generation. Nachrangig als Beleg: beide Seiten des Tisches, Musik im Haus. |
+| S-028 | 2026-12-10 | M08 | Generische Sätze werden in Phase 3 durch nachprüfbare Aussagen ersetzt. Fakten und Nennungsrechte zu Vergangenheiten vor Veröffentlichung bestätigen (F-009). |
+
+Freigabe von Modul 08: 10.12.2026, „ja“.
 

@@ -316,3 +316,12 @@ Arbeitsname: **„Der erste Tag.“** Ein Tag mit Pia-Alice, vor Ort beim Kunden
 4. Marktlücke (Recherche, ungeprüft): zwischen Netzwerkagentur und Webshop; keine gefundene Wiener Agentur verbindet Strategie, Web, Kinofilm und Musik unter einer Gründerin aus der Hotellerie.
 5. Offen: Fakten und Nennungsrechte zu den Vergangenheiten (F-009).
 
+## Modul 09 · Persönlichkeit
+
+### Vorlage (Claude, aus M01 abgeleitet, zur Abstimmung)
+- **Bild (S-004):** die elegante, dekadente Gräfin und die Rockerin.
+- **Archetyp-Vorschlag:** Primär **die Rebellin/Outlaw** (Bandita, Brav war gestern, stiehlt Aufmerksamkeit), sekundär **die Herrscherin** (Gräfin: Geschmack, Anspruch, Kontrolle, Luxus). Nicht: Narr (Albernheit), Jedermann (Nähe um jeden Preis), Magier (Versprechen ohne Beleg).
+- **Wie Bandita sich als Person verhält (Entwurf):** kommt zu spät, aber im besten Mantel. Hört zu, bevor sie redet. Sagt, was sie denkt, in einem Satz. Lacht über Jargon. Schimpft über Langeweile, nie über Menschen. Zahlt die Rechnung nicht, aber lässt niemanden allein. Trägt Pink wie Schwarz.
+- **Was Menschen fühlen sollen:** gesehen (die Strategin hat zugehört), ein bisschen aufgeregt (hier passiert was), sicher (das Haus kann es), nie belehrt.
+- **Was Bandita nicht ist:** nicht hip, nicht verrückt, nicht laut um der Lautstärke willen, nicht niedlich, nicht Start-up, nicht Agentur-Jargon, nicht demütig, nicht beliebig.
+
