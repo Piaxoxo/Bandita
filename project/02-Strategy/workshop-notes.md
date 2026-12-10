@@ -118,5 +118,13 @@ Auf Anweisung von Pia-Alice übersprungen (10.12.2026, „geh gleich zu Modul 3 
 
 ## Modul 03 · Positionierung
 
-_Modelle vorgestellt, Antworten ausstehend._
+### Vorgestellte Modelle (10.12.2026)
+A Independent Creative Studio · B Luxury Digital & Branding Agency · C Multidisciplinary Creative House · D Boutique Creative Agency · E Hybrid Creative & Technology Studio · F Eigenes Modell (Claude-Vorschlag): „Das Haus für Marken, die auffallen müssen" — strategiegeführte Kreativagentur mit eigener Produktion, aus der Gastronomie, dritte Generation Film; Versprechen Aufmerksamkeit statt Luxus oder Technik; Luxus als Erscheinung, nicht als Kundenkreis.
+
+### Antwort 1 (10.12.2026)
+- **Entscheidung (Präferenz, noch nicht formal freigegeben):** Modell F.
+- **Präferenz (Preisgefühl):** „Es soll Luxus sein, außergewöhnlich, aber hey, du bekommst auch was." Luxus-Anmutung mit spürbarem Gegenwert.
+- **Beobachtung (Claude):** Das ist ein bewusster Bruch mit klassischem Luxus (der seinen Preis nie begründet). Bei Bandita wird der Gegenwert durch die Strategin glaubwürdig: Aufmerksamkeit, die man messen oder zumindest sehen kann. Arbeitsformel: „Luxus mit Gegenwert" / „teuer, außergewöhnlich, und es zahlt sich aus". Spannung zu beachten: Je stärker der Gegenwert betont wird, desto mehr rutscht die Marke in Richtung Performance-Agentur; die Dosierung ist eine Tonalitätsfrage (M10).
+- **Offen:** Was genau „bekommt" der Kunde, das man ehrlich versprechen kann? Wortlaut der Positionierung.
+
 
