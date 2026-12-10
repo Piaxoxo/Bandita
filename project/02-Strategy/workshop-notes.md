@@ -348,3 +348,8 @@ Botschaft: Bandita lernt den Kunden kennen, bevor sie eine Idee hat; die Idee mu
 4. **Beraterin (rational):** „Jede Idee bei Bandita entsteht aus zwei Schritten: dem Kennenlernen von Mensch und Marke und der Prüfung, warum jemand kaufen sollte.“
 Offen: Du oder Sie; Englisch als eigene Stimme oder Übersetzung; englische Ausdrücke im Deutschen; Dosis des Mottos mit Schimpfwort.
 
+### Antwort 1 (10.12.2026)
+- **Entscheidung:** Stimmen 1 (Gräfin) und 2 (Rockerin). Claude-Zuordnung (Gräfin für Überschriften, Rockerin für die Zeile darunter, Editorial für Fließtexte, Beraterin nie) nicht widersprochen; Stimme 3 (Editorial) als Fließtextstimme offen.
+- **Entscheidung:** Englisch „schon auch“: Die englische Seite zählt. Claude-Empfehlung: eigene Stimme, keine Übersetzung (Ring 3, Konzern-Ambition).
+- **Offen:** Du/Sie; Platzierung des Mottos mit Schimpfwort.
+
