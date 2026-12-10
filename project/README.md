@@ -10,8 +10,8 @@ Kompletter Relaunch von bandita.agency in zehn Phasen. Jede Phase endet mit eine
 | 2 | Markenstrategie | abgeschlossen | 10.12.2026, implizit durch Start von Phase 3 |
 | 3 | Inhalt & Texte | abgeschlossen | 10.12.2026, „jaja passt“ |
 | 4 | Kreativdirektion | abgeschlossen | 10.12.2026, „ja machen wir“ (D-018) |
-| 5 | Website-Architektur | **in Arbeit** | offen |
-| 6 | Asset-Produktion | wartet | – |
+| 5 | Website-Architektur | parallel zu Phase 6 (D-020) | offen |
+| 6 | Asset-Produktion | **in Arbeit** | offen |
 | 7 | Design-Prototyp | wartet | – |
 | 8 | Entwicklung | wartet | – |
 | 9 | Qualitätssicherung | wartet | – |

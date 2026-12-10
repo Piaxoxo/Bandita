@@ -28,6 +28,9 @@ Nur anhängen. Jede Entscheidung bekommt eine Nummer, ein Datum, die Quelle (Bri
 
 | D-018 | 2026-12-10 | Phase 4 | Richtung „Seide und Glas“ mit Scroll- und Interaktionskarte der Startseite freigegeben („ja machen wir“). Die drei Referenzvideos der Kundin (Honey Lab, Sculpture Gallery, Kiwiously) sind Maßstab für die Bewegung: Objekt bleibt, Welt wechselt; Glaskarten im Bogen; Farbwechsel je Leistung. Phase 4 abgeschlossen, Phase 5 gestartet. Offen bleiben F-017 (Material des Medaillons im Titel) und F-018 (weitere 3D-Objekte); beide laufen in Phase 5/6 mit. | gültig |
 
+| D-019 | 2026-12-10 | Phase 4/6 | Das fliegende Objekt im Titel (Honey-Lab-Prinzip) ist **der Stiletto**: ein Pumps aus rosa Glas geht über die Headline und tritt „Brav“ weg („wird es“). Seidenband, Hand, Diamant, Maske, Blitz, Elster verworfen. Der Stiletto ist das Signatur-Objekt, das mehrere Kapitel der Startseite verbindet. | gültig |
+| D-020 | 2026-12-10 | Briefing Phase 6 | Pia-Alice startet Phase 6 (Asset-Planung und -Produktion) direkt nach Phase 4. Phase 5 (Architektur) ist damit nicht freigegeben, sondern wird **parallel** ausgearbeitet: Die Asset-Liste nennt je Asset Tiefenebene, Desktop-Umsetzung, Handy-Fallback und Optimierung, also die Teile der Architektur, die die Assets brauchen. Sitemap, Seitenspezifikationen, Performance-Budgets und Barrierefreiheit folgen als Phase-5-Dokumente vor Phase 7. | gültig |
+
 ## Offene Entscheidungen (warten auf Pia-Alice)
 
 | Nr. | Thema | Frage |

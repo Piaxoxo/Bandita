@@ -1,0 +1,110 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Experiment · Stiletto aus rosa Glas</title>
+<!-- Proof of concept for the signature object (Phase 6). Isolated: not part of the site. Loads three.js from a local node_modules or a CDN. -->
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#FCF6EC;--pink:#FB003F;--ink:#1A1216;--rose:#FF5C9E;--gelb:#FFC23D}
+*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden;background:var(--ink);color:var(--creme);font-family:Inter,sans-serif}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.07;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(85% 75% at 50% 45%,transparent 45%,rgba(0,0,0,.7) 100%)}
+.ui{position:absolute;left:32px;right:32px;bottom:24px;display:flex;justify-content:space-between;align-items:flex-end;font-size:10px;letter-spacing:.35em;text-transform:uppercase;color:rgba(252,246,236,.55)}
+.ui b{font-family:'Bodoni Moda',serif;font-weight:500;letter-spacing:.22em;font-size:14px;color:var(--creme)}
+input[type=range]{width:240px;accent-color:#FB003F}
+</style></head><body>
+<canvas id="c"></canvas><div class="grain"></div><div class="vig"></div>
+<div class="ui"><div><b>BANDITA</b><br>Experiment · Stiletto · rosa Glas · Phase 6 PoC</div><div><input id="t" type="range" min="0" max="1" step="0.002" value="0"><br>Zeit (Scroll-Fortschritt)</div></div>
+<script type="importmap">{"imports":{"three":"../../node_modules/three/build/three.module.js","three/addons/":"../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import { buildStiletto, glassMaterial, lacquerMaterial, SHOE } from "./stiletto.js";
+
+const q = new URLSearchParams(location.search);
+const canvas = document.getElementById("c");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(parseFloat(q.get("dpr") || Math.min(devicePixelRatio, 2)));
+renderer.setSize(innerWidth, innerHeight);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05; renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene(); scene.background = new THREE.Color("#1A1216");
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+const camera = new THREE.PerspectiveCamera(28, innerWidth / innerHeight, 1, 500);
+camera.position.set(0, 9, 78); camera.lookAt(0, 2, 0);
+const VH = 2 * Math.tan(THREE.MathUtils.degToRad(14)) * 78, VW = VH * innerWidth / innerHeight; // visible size at z=0
+
+scene.add(new THREE.DirectionalLight("#fff1e6", 2.4).translateX(30).translateY(60).translateZ(50));
+scene.add(new THREE.DirectionalLight("#FF5C9E", 1.4).translateX(-50).translateY(10).translateZ(40));
+const candle = new THREE.PointLight("#FF8A5B", 600, 120, 2); candle.position.set(20, -20, 30); scene.add(candle);
+
+// Headline as planes: each letter of "Brav" alone (they get kicked), "war" and "gestern." as one plane each.
+await document.fonts.load("500 200px 'Bodoni Moda'"); await document.fonts.load("italic 500 200px 'Bodoni Moda'");
+function textPlane(text, { italic = false, color = "#FCF6EC", size = 1 } = {}) {
+  const px = 420 * size; const c = document.createElement("canvas"); const g = c.getContext("2d");
+  g.font = `${italic ? "italic " : ""}500 ${px}px 'Bodoni Moda'`; const m = g.measureText(text);
+  c.width = Math.ceil(m.width + px * 0.2); c.height = Math.ceil(px * 1.25);
+  g.font = `${italic ? "italic " : ""}500 ${px}px 'Bodoni Moda'`; g.fillStyle = color; g.textBaseline = "alphabetic";
+  g.fillText(text, px * 0.1, px * 0.95);
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+  const scale = (VH * 0.3 * size) / c.height; // 30 % of the view height per line
+  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(c.width * scale, c.height * scale), new THREE.MeshBasicMaterial({ map: tex, transparent: true }));
+  mesh.userData.w = c.width * scale; mesh.userData.h = c.height * scale;
+  return mesh;
+}
+const line1 = new THREE.Group(); scene.add(line1);
+const letters = ["B", "r", "a", "v"].map((ch) => textPlane(ch));
+let cursor = -VW * 0.42;
+const letterHome = [];
+for (const l of letters) { l.position.set(cursor + l.userData.w / 2, VH * 0.16, 0); letterHome.push(l.position.clone()); cursor += l.userData.w * 0.78; line1.add(l); }
+const war = textPlane("war"); war.position.set(cursor + VW * 0.03 + war.userData.w / 2, VH * 0.16, 0); line1.add(war);
+const gestern = textPlane("gestern.", { italic: true, color: "#FB003F" }); gestern.position.set(-VW * 0.42 + gestern.userData.w / 2, -VH * 0.14, 0); scene.add(gestern);
+
+// The shoe
+const shoe = buildStiletto(glassMaterial(), lacquerMaterial());
+const shoeRoot = new THREE.Group(); shoeRoot.add(shoe); scene.add(shoeRoot);
+const S = (VH * 0.42) / SHOE.L; shoe.scale.setScalar(S);
+shoe.position.set(-SHOE.L * S * 0.5, 0, 0); // centre the shoe on its root
+shoe.rotation.y = Math.PI; // toe to +x? we walk right-to-left, so the toe points -x: keep toe at -x
+shoe.rotation.y = 0;
+
+// Timeline: 0..1 = scroll progress. Shoe enters from the right, steps on "Brav", letters fall, shoe walks out left.
+const vel = letters.map(() => ({ v: new THREE.Vector3(), w: new THREE.Vector3(), hit: false }));
+let lastT = 0;
+function stepLetters(dt) {
+  letters.forEach((l, i) => {
+    const s = vel[i]; if (!s.hit) return;
+    s.v.y -= 55 * dt; l.position.addScaledVector(s.v, dt); l.rotation.x += s.w.x * dt; l.rotation.z += s.w.z * dt;
+  });
+}
+function reset() { letters.forEach((l, i) => { l.position.copy(letterHome[i]); l.rotation.set(0, 0, 0); vel[i].v.set(0, 0, 0); vel[i].w.set(0, 0, 0); vel[i].hit = false; }); }
+const groundY = VH * 0.16 - letters[0].userData.h / 2 + VH * 0.02; // baseline of line 1
+export function setT(t) {
+  if (t < lastT) { reset(); lastT = 0; }
+  // walk: x from right edge to left edge; three steps; each step the heel strikes the ground
+  const xStart = VW * 0.62, xEnd = -VW * 0.62;
+  const x = xStart + (xEnd - xStart) * t;
+  const stride = Math.sin(t * Math.PI * 3); // 1.5 strides across
+  const lift = Math.max(0, stride) * VH * 0.12;
+  shoeRoot.position.set(x, groundY + lift + SHOE.L * S * 0.0, 6);
+  shoeRoot.rotation.z = -0.1 + Math.max(0, stride) * 0.35; // toe up while in the air, flat on strike
+  shoeRoot.rotation.y = -0.25; // slight three-quarter view
+  // strike detection: the heel tip is at the back (+x) of the shoe
+  letters.forEach((l, i) => {
+    const s = vel[i]; if (s.hit) return;
+    if (lift < VH * 0.05 && Math.abs(x - l.position.x) < SHOE.L * S * 0.48 && t > 0.1) {
+      s.hit = true; s.v.set(-8 - Math.random() * 10, 22 + Math.random() * 10, 10 + Math.random() * 8); s.w.set(2 + Math.random() * 3, 0, (Math.random() - 0.5) * 6);
+    }
+  });
+  stepLetters(Math.max(0, t - lastT) * 3.2); lastT = t;
+  renderer.render(scene, camera);
+}
+window.setT = setT;
+const slider = document.getElementById("t"); slider.addEventListener("input", () => setT(parseFloat(slider.value)));
+if (q.get("t") != null) { // frame rendering: play up to t in small steps so the letter physics is deterministic
+  const target = parseFloat(q.get("t")); Math.random = (() => { let s = 7; return () => (s = (s * 16807) % 2147483647) / 2147483647; })();
+  for (let tt = 0; tt <= target + 1e-6; tt += 0.01) setT(Math.min(tt, target));
+  document.title = "ready";
+} else {
+  let t0 = performance.now();
+  (function loop() { const t = ((performance.now() - t0) / 9000) % 1; slider.value = t; setT(t); requestAnimationFrame(loop); })();
+}
+</script></body></html>
