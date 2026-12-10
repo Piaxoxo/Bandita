@@ -33,4 +33,9 @@ Freigabe von Modul 04: 10.12.2026, mit der Korrektur, dass Bedingungen nicht off
 | S-021 | 2026-12-10 | M05 | Marke wird eigene, bezahlte Leistung: Einstieg in jedes Projekt und Beratung für Kunden mit eigenem Team. (Freigabe „ja ok" gelesen als Zustimmung inkl. Punkt 6; bei Widerspruch zu korrigieren.) |
 
 Freigabe von Modul 05: 10.12.2026, „ja ok".
+| S-022 | 2026-12-10 | M06 | Ambition: DIE Marketing-, Kreativ- und Werbeagentur; preisgekrönt; Wachstum zum Konzern. Geführt als Ambition, gezeigt durch Niveau. |
+| S-023 | 2026-12-10 | M06 | Geschäftsmodell in drei Schichten: Signatur-Projekte (wenige, preisfähig), wiederkehrende Einnahmen (Social-Abos, Website-Pflege), Partnerschaften (wenige Kunden, alles, bleibend). Wachstum über Menschen, nicht über Pakete. |
+| S-024 | 2026-12-10 | M06 | Schicht „Jetzt": ein kaufbarer Einstieg (Arbeitsname: Marken-Workshop mit Pia-Alice, fester Preis, Papier und Empfehlung als Ergebnis) als Türöffner; Website und Akquise müssen innerhalb weniger Monate Anfragen bringen. |
+
+Freigabe von Modul 06: 10.12.2026 (Antwort „ein paar Monate" auf die Nachfrage, kein Widerspruch zur Zusammenfassung).
 
