@@ -2,24 +2,77 @@
 
 ## Ziel
 
-Der Prototyp der Seite, Bildschirm für Bildschirm, zur Freigabe.
+Der Prototyp der Startseite als interaktive, lokal laufende Website: echte Typografie, echte Inhalte, echtes 3D, Scroll-Choreografie, Interaktion, Handy- und Barrierefreiheits-Fallbacks. Bildschirm für Bildschirm zur Freigabe; erst nach Freigabe folgen die weiteren Seiten.
 
 ## Ergebnisse
 
-- Prototyp (statisch und interaktiv)
-- Freigabebildschirme
-- Änderungsprotokoll
+| Ergebnis | Ort |
+|---|---|
+| Interaktiver Prototyp der Startseite (Next.js, React, TypeScript, React Three Fiber, Drei, GSAP ScrollTrigger, Tailwind mit Markentokens) | `07-Website/` (eigenes, isoliertes Projekt; Anleitung in `07-Website/README.md`) |
+| Screenshots Desktop (1440 × 900) und Handy (390 × 844), je Kapitel und Scroll-Stand | `screenshots/` (`uebersicht-desktop.jpg`, `uebersicht-mobile.jpg`, Einzelbilder) |
+| Freigabebildschirme | dieses Dokument, Abschnitt „Freigabe je Bildschirm“ |
 
-## Voraussetzung
+## Lokale Vorschau
 
-Freigabe der vorherigen Phase, eingetragen in `/project/decisions.md`.
+```
+cd 07-Website
+npm install
+npm run dev        # http://localhost:3007/
+```
+
+Nicht öffentlich deployt (D-021). Die Vercel-Vorschau des `v2`-Branches zeigt weiterhin die ältere Erkundung, nicht diesen Prototyp.
+
+## Was der Prototyp zeigt (Reihenfolge der Umsetzung aus dem Briefing)
+
+1. **Semantische Seitenstruktur.** Zehn Kapitel als `<section>` mit Landmarks, eine `<h1>`, Überschriften-Hierarchie, Skip-Link, Formular mit Labels. Alle Headlines sind echter Text im DOM.
+2. **Editoriale Typografie und Layout.** Bodoni Moda (variabel, optische Größe folgt der Schriftgröße) und Inter; eine Schriftskala für helle und dunkle Kapitel (Display 18/12/8/5 vw, Zeile 1,8 vw, Text 17 px, Label 10 px); Zwölfspaltenraster, Rand als `clamp`.
+3. **Markenidentität und freigegebene Inhalte.** Farben aus dem Brand Guide als Tokens, Tonwechsel je Kapitel (Ink, Creme, Pink) über `data-tone`; alle Texte aus Phase 3 in `content/de.ts`; Wortmarke, Illustration, Set-Fotos, Teamfotos, Portfolio-Bilder aus dem Projekt.
+4. **Asset-Platzierung** nach Asset-Liste Phase 6: Stiletto (A-01, prozedural), Medaillon (A-03, Tripo-Relief), Seidenband (A-04, prozedural), Glaskarten (A-05), Cocktails (A-07, KI, gekennzeichnet), Name hinter Glas (A-11/12), Explosion (A-13), Korn und Vignette (A-22).
+5. **Tiefenebenen.** Hintergrund-Drift (Saal-Platzhalter), ein WebGL-Canvas hinter oder vor dem Text je Kapitel, Text, Nav; Korn und Vignette als Ebenen darüber.
+6. **Signatur-3D-Szene.** Der Pumps aus rosa Glas geht über „Brav war gestern.“ und tritt die Buchstaben von „Brav“ weg; die Buchstaben sind DOM-Spans, die GSAP auf derselben Scroll-Zeitachse bewegt wie das 3D-Objekt. Das Medaillon hängt rechts und neigt sich zum Zeiger.
+7. **Scroll-Choreografie.** Titel (3,2 Bildschirme), Leistungen (4,6 Bildschirme: Band wechselt Farbe, Text blendet, Kinokamera dreht sich zum Besucher), Schaustück „Die Bar“ (4 Bildschirme: ganze Seite wechselt Farbe je Cocktail, Name läuft als Ticker, Glas gleitet), Kontakt (Explosion beim Eintritt). Pinning über `position: sticky`, Fortschritt über ScrollTrigger in einen Store, den die 3D-Szenen pro Frame lesen.
+8. **Interaktion.** Zeiger neigt Medaillon und Kamera, lenkt das Licht hinter dem Glas und schiebt Partikel; Glaskarten per Klick, Pfeil, Tastatur, Wischen; Sprungmarken je Leistung und Cocktail; Formular mit Validierung und Erfolgszustand (ohne Versand); E-Mail als Text mit Kopieren-Knopf, nie `mailto:`.
+9. **Übergänge.** Maskierte Zeilen-Enthüllung und Fade beim Eintritt, Tonwechsel der Navigation mit dem Kapitel darunter, Farbübergänge über die Editorial-Kurve.
+10. **Handy und Barrierefreiheit.** Gerätestufen A/B/C: A volles Glas (Transmission), B Glas ohne Transmission, C (reduzierte Bewegung, Datensparen, kein WebGL, wenig Speicher) ganz ohne Canvas mit statischen Ersatzdarstellungen; Schalter „Weniger Bewegung“ in der Navigation; `prefers-reduced-motion` schaltet Pinning, Crossfades und Partikel ab; Fokusringe, `aria-live`, Formularfehler mit `aria-describedby`.
+
+## Bekannte Grenzen
+
+- **Stiletto** ist die prozedurale Form aus dem Proof of Concept (F-019), keine Couture-Qualität. Blender-Feinmodell nach Freigabe der Form.
+- **Medaillon** als Glas-Hologramm gesetzt; Material offen (F-017). Unter dem Software-Renderer der Screenshots wirkt das Glas dunkler und matter als im Browser mit GPU.
+- **Seidenband** ist ein deformiertes Plane-Mesh, Farbe je Leistung. Der Faltenwurf ist einfacher als in der Asset-Liste beschrieben.
+- **Saal-Hintergrund** (A-06) ist ein CSS-Platzhalter (Lichtflecken, Drift); das Rendering fehlt.
+- **Beweisstücke**: Kundennamen wie auf der Live-Seite; Freigabe je Kunde offen (F-003). Je Projekt nur ein Bild.
+- **Drei Fragen** sendet nichts; Backend und Datenschutztext folgen in Phase 8.
+- **Fußzeile**: Impressum, Datenschutz, EN sind Platzhalter ohne Seiten.
+- **Schriften** werden beim Build von Google Fonts geladen (next/font) und dann selbst gehostet; für den Launch Lizenz- und Datenschutzprüfung.
+- **Screenshots** entstanden headless mit Software-WebGL (SwiftShader); Glanz, Transmission und Partikel sehen im echten Browser feiner aus. Zeiger-Interaktionen sind in den Bildern nicht zu sehen.
+- Keine EN-Fassung, keine Unterseiten, keine Performance-Messung auf echten Geräten (Phase 9).
+
+## Freigabe je Bildschirm
+
+| Nr. | Bildschirm | Screenshot | Freigabe |
+|---|---|---|---|
+| 01 | Titel: Stiletto tritt „Brav“ weg, Medaillon | `desktop-01-titel-a/b/c.jpg`, `mobile-01-titel-a/b/c.jpg` | [ ] |
+| 01a | Einleitung | `desktop-inhalt.jpg` | [ ] |
+| 02 | Leistungen mit Seidenband und Kinokamera | `desktop-leistungen*.jpg`, `mobile-leistungen*.jpg` | [ ] |
+| 03 | Schaustück „Die Bar“ | `desktop-schaustueck*.jpg`, `mobile-schaustueck-2.jpg` | [ ] |
+| 04 | Haltung (Manifest) | `desktop-manifest.jpg` | [ ] |
+| 05 | Beweisstücke, Glaskarten im Bogen | `desktop-beweisstuecke.jpg`, `mobile-beweisstuecke.jpg` | [ ] |
+| 05a | Das Haus | `desktop-das-haus.jpg`, `mobile-das-haus.jpg` | [ ] |
+| 06 | Der erste Tag | `desktop-der-erste-tag.jpg`, `mobile-der-erste-tag.jpg` | [ ] |
+| 07 | Drei Fragen, Name hinter Glas | `desktop-drei-fragen.jpg`, `mobile-drei-fragen.jpg` | [ ] |
+| 08 | Kontakt mit Explosion | `desktop-kontakt.jpg`, `mobile-kontakt.jpg` | [ ] |
 
 ## Offene Fragen
 
-_noch keine_
+- F-023 Freigabe der Startseite Bildschirm für Bildschirm (Tabelle oben). Was soll anders werden?
+- F-024 Reihenfolge der weiteren Seiten nach Freigabe: Leistungen, Beweisstücke, Das Haus, Der erste Tag, Drei Fragen, Impressum, Datenschutz, EN.
+- F-019 Stiletto-Form (Proof of Concept) bestätigen oder Blender-Feinmodell beauftragen.
+- F-017 Material des Medaillons: Glas-Hologramm (wie im Prototyp) oder Porzellan.
 
 ## Freigabe
 
-- [ ] alle Ergebnisse geprüft
+- [ ] alle Bildschirme geprüft (Tabelle oben)
+- [ ] Freigabe für die weiteren Seiten
 
 Freigegeben von: ______ am ______ · Eintrag in `decisions.md`: ______
