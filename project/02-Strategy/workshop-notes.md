@@ -413,3 +413,7 @@ Gegenteil-Prinzip: Jede Station des Erlebnisses ist die Antwort auf einen der dr
 - „Das Kollektiv“: Leute mit Vergangenheit als Steckbriefe.
 - Nicht empfohlen: KI-Spielereien, die Ergebnisse versprechen (Magier-Archetyp); Dauer-3D ohne Erzählung.
 
+### Antwort 1 (10.12.2026)
+- **Entscheidung:** Anfragen und Unvergesslichkeit gleich wichtig (beide auf Rang 1).
+- Zwei Stufen: nicht verstanden; Signatur-Moment: nachgefragt. Claude erklärt beides in einfacher Form (siehe Chat) und empfiehlt für Stufe 1 „Drei Fragen“ als Signatur-Moment, „Die Nacht“ für Stufe 2.
+
