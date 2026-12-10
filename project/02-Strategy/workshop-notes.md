@@ -338,3 +338,13 @@ Arbeitsname: **„Der erste Tag.“** Ein Tag mit Pia-Alice, vor Ort beim Kunden
 5. Gefühl beim Gegenüber: gesehen, aufgeregt, sicher, nie belehrt.
 6. Nicht: hip, verrückt, laut um der Lautstärke willen, niedlich, Start-up, Agentur-Jargon, demütig, beliebig.
 
+## Modul 10 · Tonalität
+
+### Vorlage: ein Satz, vier Stimmen (10.12.2026)
+Botschaft: Bandita lernt den Kunden kennen, bevor sie eine Idee hat; die Idee muss sich dann beweisen.
+1. **Gräfin (Luxus, kühl, kurz):** „Wir hören zu. Dann sehen wir. Dann beweisen wir es.“
+2. **Rockerin (frech, direkt):** „Wir kennen dich, bevor wir dich gestalten. Ideen, die das nicht aushalten, bleiben in der Schublade.“
+3. **Editorial (erzählend):** „Bevor bei uns ein Bild entsteht, sitzt jemand zwei Stunden mit Ihnen und fragt, wer eigentlich bei Ihnen kauft. Erst dann kommt der Blitz. Und dann die Frage, ob er stimmt.“
+4. **Beraterin (rational):** „Jede Idee bei Bandita entsteht aus zwei Schritten: dem Kennenlernen von Mensch und Marke und der Prüfung, warum jemand kaufen sollte.“
+Offen: Du oder Sie; Englisch als eigene Stimme oder Übersetzung; englische Ausdrücke im Deutschen; Dosis des Mottos mit Schimpfwort.
+

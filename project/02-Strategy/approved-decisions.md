@@ -46,4 +46,9 @@ Freigabe von Modul 07: 10.12.2026 (kein Widerspruch zur Zusammenfassung; S-025/S
 | S-028 | 2026-12-10 | M08 | Generische Sätze werden in Phase 3 durch nachprüfbare Aussagen ersetzt. Fakten und Nennungsrechte zu Vergangenheiten vor Veröffentlichung bestätigen (F-009). |
 
 Freigabe von Modul 08: 10.12.2026, „ja“.
+| S-029 | 2026-12-10 | M09 | **Ersetzt den Teil „schimpft auch mal“ in S-004:** Bandita schimpft nicht, sie hat es nicht nötig. Dekadent, arrogant, mit Deckung: sie weiß, was sie liefert. |
+| S-030 | 2026-12-10 | M09 | Archetypen: primär Rebellin, sekundär Herrscherin. Nicht Narr, Jedermann, Magier. Humor: frech, ein Spruch pro Seite, von oben. |
+| S-031 | 2026-12-10 | M09 | Gefühl beim Gegenüber: gesehen, aufgeregt, sicher, nie belehrt. Nicht: hip, verrückt, laut um der Lautstärke willen, niedlich, Start-up, Jargon, demütig, beliebig. |
+
+Freigabe von Modul 09: 10.12.2026, „freigeben“.
 
