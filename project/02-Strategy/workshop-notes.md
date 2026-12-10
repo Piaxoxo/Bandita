@@ -427,3 +427,16 @@ Gegenteil-Prinzip: Jede Station des Erlebnisses ist die Antwort auf einen der dr
 4. **Die Nacht.** Stufe 2, braucht Titelbild und Material.
 Empfehlung: 1 als Moment der Startseite, 2 als Moment der Anfrage; zusammen eine Geschichte: Bandita stiehlt deine Aufmerksamkeit und gibt sie deiner Marke zurück.
 
+### Antwort 3 (10.12.2026)
+- **Entscheidung:** Signatur-Momente für Stufe 1: **2 „Dein Name, wie Bandita ihn setzen würde“** (Anfrage) und **3 „Die Banditin zeichnet sich“** (Startseite). Der Diebstahl nicht gewählt. Die Nacht bleibt Kandidat für Stufe 2.
+- **Folge:** Für 3 wird die Illustration als Vektor gebraucht (F-010); sonst Nachzeichnung aus dem WebP mit Qualitätsprüfung in Phase 6.
+
+## Modul 12 · Zusammenfassung (zur Freigabe)
+1. Ziele: Anfragen und Unvergesslichkeit gleichrangig; danach Beweis (Arbeiten, Leute, Herkunft) und internationale Glaubwürdigkeit. Nachrangig: Recruiting, Wissen, digitale Produkte.
+2. Prüfstein: Jede Interaktion muss nacherzählbar sein.
+3. Balance: zehn Sekunden verständlich, zwei Minuten unvergesslich; erst Verständnis, dann Erlebnis.
+4. Zwei Stufen derselben Seite: Stufe 1 (rund acht Wochen) mit Startseite, vier Leistungsseiten, Arbeiten, Leute, Der erste Tag, Drei Fragen mit Terminwahl, Englisch; Stufe 2 danach mit voller Kreativdirektion, 3D, Installation, Die Nacht als Kandidat.
+5. Signatur-Momente Stufe 1: „Die Banditin zeichnet sich“ (Startseite) und „Dein Name, wie Bandita ihn setzen würde“ (Anfrage).
+6. Funktionen: Drei Fragen statt Formular, Der erste Tag buchbar mit Kalender, Beweisstücke als nummeriertes Archiv, Kollektiv als Steckbriefe.
+7. Nicht: KI-Spielereien mit Ergebnisversprechen; Dauer-3D ohne Erzählung.
+

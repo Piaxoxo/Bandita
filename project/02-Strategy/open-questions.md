@@ -11,4 +11,5 @@
 | F-007 | M06 | Die drei Filmmenschen und zwei KI-Menschen: fest, fix-frei oder Freelance? Dürfen sie auf der Website genannt werden? | offen |
 | F-008 | M06 | Welche Preise/Awards sind das Ziel (Awwwards, ADC, CCA, Staatspreis, Cannes)? Bestimmt die Signatur-Projekte. | offen |
 | F-009 | M08 | Vergangenheiten des Kollektivs bestätigen: Wer hat mit Philipp Plein gearbeitet (Michael Lehner?), wer hat „48er Tandler Lounge“ und „Besser Reisen“ produziert (Dino Stelzl?), welche Formate/Sender; Nennungsrechte für Namen und Marken. | offen |
+| F-010 | M12 | Illustration als Vektor (SVG/AI) für „Die Banditin zeichnet sich“; sonst Nachzeichnung mit Qualitätsprüfung. | offen |
 
