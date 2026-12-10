@@ -15,6 +15,8 @@ Nur anhängen. Jede Entscheidung bekommt eine Nummer, ein Datum, die Quelle (Bri
 | D-009 | 2026-12-10 | Gespräch (früher) | Die Website öffnet nie ein Mailprogramm; Kontakt über Formular. | gültig |
 | D-010 | 2026-12-10 | Gespräch (früher) | Individuelle Projekte immer „Preis auf Anfrage, unverbindlich"; keine Preise außerhalb des Konfigurators. | gültig |
 | D-011 | 2026-12-10 | Gespräch (früher) | Drive-Ordner „Fotos final 2026" / „Andre Fotos" und „Text auf der Startseite.docx" sind Kundenmaterial und werden nicht verwendet. | gültig |
+| D-012 | 2026-12-10 | Gespräch | Phase 1 gilt als freigegeben: Pia-Alice hat Phase 2 (Workshop) gestartet. Offene Punkte O-002/O-003 bleiben offen und laufen in Phase 2 mit. | gültig |
+| D-013 | 2026-12-10 | Briefing Phase 2 | Phase 2 läuft als interaktiver Workshop in 13 Modulen; Dokumentation in `project/02-Strategy/` (vier Dateien). Keine strategische Entscheidung ohne Freigabe. | gültig |
 
 ## Offene Entscheidungen (warten auf Pia-Alice)
 
@@ -23,5 +25,3 @@ Nur anhängen. Jede Entscheidung bekommt eine Nummer, ein Datum, die Quelle (Bri
 | O-001 | Phase 1 | Freigabe der Projektstruktur, der `CLAUDE.md` und der Markenanalyse. |
 | O-002 | Brand Guide | Liegt der Brand Guide als Datei vor (PDF)? Bisher sind nur die Farbwerte, Logo-SVGs und die Illustration im Projekt. |
 | O-003 | Frühere Konzepte | Die Dokumente in `docs/` (Magazin, Saal, Die Nacht) gelten als Erkundung. Sollen Teile davon in Phase 4 als Kandidaten gelten oder wird Phase 4 ohne Vorgabe begonnen? |
-| D-012 | 2026-12-10 | Gespräch | Phase 1 gilt als freigegeben: Pia-Alice hat Phase 2 (Workshop) gestartet. Offene Punkte O-002/O-003 bleiben offen und laufen in Phase 2 mit. | gültig |
-| D-013 | 2026-12-10 | Briefing Phase 2 | Phase 2 läuft als interaktiver Workshop in 13 Modulen; Dokumentation in `project/02-Strategy/` (vier Dateien). Keine strategische Entscheidung ohne Freigabe. | gültig |
