@@ -1,0 +1,25 @@
+# Entscheidungsprotokoll
+
+Nur anhängen. Jede Entscheidung bekommt eine Nummer, ein Datum, die Quelle (Briefing, Gespräch, Freigabe) und den Wortlaut. Eine spätere Entscheidung, die eine frühere ersetzt, nennt deren Nummer.
+
+| Nr. | Datum | Quelle | Entscheidung | Status |
+|---|---|---|---|---|
+| D-001 | 2026-12-10 | Briefing | Projektname „BANDITA V2 — Digital Couture". Kompletter Relaunch in zehn Phasen mit Freigabe je Phase. | gültig |
+| D-002 | 2026-12-10 | Briefing | Die bestehende Website ist nur Geschäftsreferenz. Design und Marketingtexte werden nicht übernommen. | gültig |
+| D-003 | 2026-12-10 | Briefing | Markenidentität bleibt: Original-Logo, Brand-Farben laut Brand Guide, Bodoni Moda, Inter, Sekundär-Illustration, unabhängige rebellische Wiener Persönlichkeit. | gültig |
+| D-004 | 2026-12-10 | Briefing | Kreative Richtung: Luxus-Fashion-Editorial × immersives 3D × digitale Kunstinstallation × High-End-Agentur. | gültig |
+| D-005 | 2026-12-10 | Briefing | Keine Programmierung der neuen Website vor Freigabe von Phase 8. Die Live-Website wird nicht verändert. | gültig |
+| D-006 | 2026-12-10 | Briefing | Kommunikation auf Deutsch, technische Dokumentation auf Englisch, wo sinnvoll. | gültig |
+| D-007 | 2026-12-10 | Briefing | Freigegebene Entscheidungen werden nie ohne Rückfrage überschrieben. | gültig |
+| D-008 | 2026-12-10 | Gespräch (früher) | Keine erfundenen Zahlen, Ergebnisse, Testimonials, Orte oder Daten. KI-Bilder werden als solche gekennzeichnet. | gültig |
+| D-009 | 2026-12-10 | Gespräch (früher) | Die Website öffnet nie ein Mailprogramm; Kontakt über Formular. | gültig |
+| D-010 | 2026-12-10 | Gespräch (früher) | Individuelle Projekte immer „Preis auf Anfrage, unverbindlich"; keine Preise außerhalb des Konfigurators. | gültig |
+| D-011 | 2026-12-10 | Gespräch (früher) | Drive-Ordner „Fotos final 2026" / „Andre Fotos" und „Text auf der Startseite.docx" sind Kundenmaterial und werden nicht verwendet. | gültig |
+
+## Offene Entscheidungen (warten auf Pia-Alice)
+
+| Nr. | Thema | Frage |
+|---|---|---|
+| O-001 | Phase 1 | Freigabe der Projektstruktur, der `CLAUDE.md` und der Markenanalyse. |
+| O-002 | Brand Guide | Liegt der Brand Guide als Datei vor (PDF)? Bisher sind nur die Farbwerte, Logo-SVGs und die Illustration im Projekt. |
+| O-003 | Frühere Konzepte | Die Dokumente in `docs/` (Magazin, Saal, Die Nacht) gelten als Erkundung. Sollen Teile davon in Phase 4 als Kandidaten gelten oder wird Phase 4 ohne Vorgabe begonnen? |
