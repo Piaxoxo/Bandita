@@ -20,7 +20,13 @@ npm install
 npm run dev        # http://localhost:3007/
 ```
 
-Nicht öffentlich deployt (D-021). Die Vercel-Vorschau des `v2`-Branches zeigt weiterhin die ältere Erkundung, nicht diesen Prototyp.
+## Geschützte Vorschau bei Vercel (D-022)
+
+Eigenes Vercel-Projekt `bandita-v2-prototyp` (Team „bandita“, Root `07-Website`, baut aus Branch `v2`). Alle URLs sind mit Vercel Authentication geschützt; sichtbar nur nach Login ins Team. Nicht öffentlich.
+
+- Branch-URL (stabil, zeigt immer den letzten erfolgreichen Build von `v2`): https://bandita-v2-prototyp-git-v2-bandita.vercel.app
+- Stand 10.12.2026: Projekt angelegt, erster Build noch offen. Vercel hat das Tageslimit für Deployments im Free-Plan gemeldet („try again in 24 hours“); der Build wird nach Ablauf angestoßen.
+- Die Vercel-Vorschau des Live-Projekts (`bandita-git-v2-bandita.vercel.app`) zeigt weiterhin die ältere Erkundung, nicht diesen Prototyp.
 
 ## Was der Prototyp zeigt (Reihenfolge der Umsetzung aus dem Briefing)
 
