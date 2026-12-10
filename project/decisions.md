@@ -24,6 +24,8 @@ Nur anhängen. Jede Entscheidung bekommt eine Nummer, ein Datum, die Quelle (Bri
 
 | D-016 | 2026-12-10 | Phase 3 | Website-Texte DE/EN (Entwurf 1 inkl. Kapitel „Warum Bandita“) freigegeben („jaja passt“). Motto-Platzierung Variante A: Manifest als Kapitel der Startseite, Motto am Ende, einmal. „Italienischer Vater“ bleibt. Platzhalter werden mit Fakten gefüllt, sobald sie vorliegen (F-003/004/007/009/011–013). Phase 3 abgeschlossen, Phase 4 gestartet. | gültig |
 
+| D-017 | 2026-12-10 | Phase 4 | Kreativrichtung: Konzept A (Sculptural Couture) und B (The Art of Desire) werden zu einer Richtung verbunden; Komposition mutig, aber nicht „weit über die Kante“ (keine zerschnittenen Headlines als Regel). Der Brand Guide wird erweitert: Die Illustration darf auf der Startseite als Signatur-Moment stehen (ergänzt Guide-Abschnitt 03). | gültig |
+
 ## Offene Entscheidungen (warten auf Pia-Alice)
 
 | Nr. | Thema | Frage |

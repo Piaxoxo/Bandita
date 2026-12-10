@@ -190,3 +190,32 @@ Masthead kleiner, Titelbild Vollbreite oben (55 % Höhe), Titel darunter in 16 v
 | Risiko | Skulptur wirkt ohne perfekte Seide billig | Dunkel durchgehend kann schwer werden | zu nah an der v2-Erkundung |
 
 **Empfehlung, nicht Entscheidung:** B. Es ist das Konzept, das aus euren eigenen Bildern kommt (die Cocktail-Poster sind B), das Gräfin und Rockerin gleich stark trägt, und das mit einem einzigen Objekt auskommt. Sein Risiko, die Schwere der Dunkelheit, löst die Kontakt-Explosion in Pink und die Körnung, die aus Schwarz Film macht. A ist das eleganteste und das teuerste in der Produktion. C ist das sicherste und das, was ihr schon fast hattet.
+
+---
+
+## Entscheidung und verbundene Richtung (10. Dezember 2026)
+
+Pia-Alice: A und B verbinden; mutig, aber nicht weit über die Kante; Guide für die Illustration auf der Startseite erweitert (D-017).
+
+### Arbeitstitel: **Seide und Glas**
+
+**Ein Satz.** Zwei Welten, ein Band: helle Kapitel aus Creme, in denen eine Seidenskulptur in Pink die Form wechselt; dunkle Kapitel aus Ink, in denen rosa Glas das Licht bricht. Das Band aus Seide läuft durch beide und hält die Seite zusammen.
+
+**Rhythmus der Startseite.** 01 Titel: Ink, Glas und Band (B führt). 02 Am Set / Beweisstücke: Creme, Seide (A). 03 Serie: Ink. 04 Haltung: Creme. 05 Das Haus: Ink, Glas. 06 Der erste Tag: Creme. 07 Drei Fragen: Ink, dein Name hinter Glas. Kontakt: Pink.
+
+**Was von A kommt:** Creme-Kapitel, Seidenskulptur mit Formwechsel, asymmetrisches 12-Spalten-Raster, Schwarzweiß-Fotografie mit einem Objekt in Pink, lange Easings, Schrift durch Maske.
+
+**Was von B kommt:** Ink-Kapitel, rosa Glas mit Brechung, Körnung und Vignette, Kerzenlicht in Koralle, Annäherung als Kamera-Prinzip, Hover als Lichtwechsel, Kontakt als Explosion in Pink.
+
+**Kante, moderat:** Headlines dürfen groß sein (bis 18 vw) und an den Rand stoßen, werden aber nicht zerschnitten. Bilder dürfen angeschnitten sein, nie Gesichter. Ein Element pro Bildschirm darf den Rahmen verlassen: die Skulptur, das Glas oder das Band, nicht die Schrift.
+
+**Signatur-Momente:** Die Banditin zeichnet sich auf der Startseite (Guide erweitert), als Seidenlinie im hellen Kapitel. Dein Name in Bodoni hinter dem Glas im dunklen Kapitel Drei Fragen.
+
+**Typografie, Farben, Raster:** wie A für helle Kapitel, wie B für dunkle Kapitel; eine Schriftgrößenleiter für beide (Display 18/12/8/5 vw, Zeile 1,8 vw, Text 17 px, Label 10 px).
+
+Vorschau: `previews/AB-desktop.png`, `previews/AB-mobile.png` (Titel) und `previews/AB2-desktop.png` (helles Kapitel).
+
+### Neues Objekt: das Medaillon (10. Dezember 2026)
+
+Pia-Alice hat die Illustration als 3D-Relief geliefert (Tripo). Es ist ein Medaillon: die Zeichnung erhaben, Linien in Pink, Fläche hell, Haar läuft unten über den Rand. Das ändert den Signatur-Moment „Die Banditin zeichnet sich“ zum Besseren: Statt einer 2D-Linie, die sich zeichnet, dreht sich auf der Startseite ein Medaillon aus Seide und Licht in den Raum, die Linien leuchten nacheinander in Pink auf (Zeichnen als Licht), und es bleibt als Objekt, das auf den Zeiger reagiert. In dunklen Kapiteln kann das Medaillon aus rosa Glas sein (B), in hellen aus mattem Porzellan mit pinken Linien (A). Guide erweitert (D-017), also auf der Startseite erlaubt. Material-Vorschlag: Fläche Creme-Porzellan mit Clearcoat, Linien Pink emissiv; Rückseite nie sichtbar (Kamera begrenzt), Kante poliert.
+

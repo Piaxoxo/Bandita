@@ -16,5 +16,5 @@
 | F-012 | Phase 3 | Beweisstück 01 Andre Leherb: Aufgabe in seinen Worten, Ergebnis, Freigabe der Darstellung. | offen |
 | F-013 | Phase 3 | Ein Zitat von Pia-Alice in ihren Worten für die Gründerinnenseite (optional). | offen |
 | F-014 | Phase 3 | Navigation: „Beweisstücke" und „Das Haus" oder konservativ „Arbeiten" und „Über uns". | offen |
-| F-015 | Phase 4 | Illustration auf der Startseite („Die Banditin zeichnet sich“) widerspricht der Guide-Regel (Illustration nur Über uns, Social, Merch). Moment verschieben oder Regel erweitern? | offen |
+| F-015 | Phase 4 | Illustration auf der Startseite („Die Banditin zeichnet sich“) widerspricht der Guide-Regel (Illustration nur Über uns, Social, Merch). Moment verschieben oder Regel erweitern? | geklärt 10.12.: Guide erweitert (D-017) |
 

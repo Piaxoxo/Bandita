@@ -76,3 +76,10 @@ Gefunden am 10. Dezember 2026, noch nicht ins Repo übernommen:
 | `bandita_icon_square.png` | quadratisches Icon (App, Social) |
 
 Kein Brand Guide (PDF, Dokument) im Drive auffindbar unter Brand, Guide, Kit, Style, Manual, Farben, Corporate, CI.
+
+## 3D, Nachtrag 10. Dezember 2026
+
+| Was | Datei | Bemerkung |
+|---|---|---|
+| Die Banditin als Relief (Tripo, aus der Illustration) | `public/models/banditin.glb`, 150k Dreiecke, Draco, 1,25 MB; Texturen 1024 | Original 149 MB / 5 Mio. Dreiecke, nicht im Repo. Ein flaches Medaillon (0,88 × 1 × 0,14): die Linien der Zeichnung erhaben, in Pink, auf heller Fläche, Haar fließt unten über den Rand. Rückseite flach mit Artefakten (nie zeigen). Zweimal identisch hochgeladen. Render: `project/phases/04-creative-direction/previews/banditin-render.png`. |
+
