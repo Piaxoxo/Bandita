@@ -2,7 +2,7 @@
 
 | Nr. | Modul | Frage | Stand |
 |---|---|---|---|
-| F-001 | Vorab | Liegt der Brand Guide als Datei vor? | offen |
+| F-001 | Vorab | Liegt der Brand Guide als Datei vor? | geklärt 10.12.: als Bild erhalten, Werte bestätigt |
 | F-002 | Vorab | Ist Noemi Santo Teil des Teams (Porträt im Repo, nicht im Text)? | offen |
 | F-003 | Vorab | Welche Portfolio-Kunden dürfen namentlich genannt werden? | offen |
 | F-004 | M01 | Schreibweise und Fakten zur Familiengeschichte bestätigen: Großvater „Horst Stelzer"?, „Geos TV", „MTK Media". Vor jeder öffentlichen Nennung. | geklärt: Stelzl. Firmennamen noch zu bestätigen. |
@@ -16,4 +16,5 @@
 | F-012 | Phase 3 | Beweisstück 01 Andre Leherb: Aufgabe in seinen Worten, Ergebnis, Freigabe der Darstellung. | offen |
 | F-013 | Phase 3 | Ein Zitat von Pia-Alice in ihren Worten für die Gründerinnenseite (optional). | offen |
 | F-014 | Phase 3 | Navigation: „Beweisstücke" und „Das Haus" oder konservativ „Arbeiten" und „Über uns". | offen |
+| F-015 | Phase 4 | Illustration auf der Startseite („Die Banditin zeichnet sich“) widerspricht der Guide-Regel (Illustration nur Über uns, Social, Merch). Moment verschieben oder Regel erweitern? | offen |
 

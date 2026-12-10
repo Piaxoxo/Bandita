@@ -77,3 +77,16 @@ Vorhanden und freigegeben (eigene Produktion): vier Set-Fotos (Kinokamera, Rig, 
 1. Der Brand Guide als Datei, um die Regeln zu prüfen.
 2. Die Illustration als Vektor.
 3. Bildmaterial auf dem Niveau der Positionierung.
+
+## Nachtrag 10. Dezember 2026 · Brand Guide erhalten (als Bild)
+
+Der Brand Guide ist eine Seite mit fünf Abschnitten. Bestätigt:
+- **01 Hauptlogo:** die Wortmarke mit „MARKETING AGENCY“. „Steht überall, wo Vertrauen zählt: Angebote, Website, Pitches, an Hotels.“
+- **02 Logo-Varianten:** Pink (Standard), Schwarz (neutral/Druck), Creme auf Pink (dunkle Flächen).
+- **03 Sekundär-Asset, die Illustration:** „Dein Persönlichkeits-Zeichen, NICHT das Hauptlogo. Einsetzen für: Instagram-Profil & Stories, Über uns, Sticker, Merch, persönliche Notes. Nicht einsetzen für: Angebote, Rechnungen, seriöse B2B-Pitches. Da führt die Wortmarke.“
+- **04 Farben:** Creme #FCF6EC, Pink #FB003F, Ink #1A1216, Coral #FF8A5B, Gelb #FFC23D, Teal #5FC9BC, Rosé #FF5C9E. Identisch mit den Werten im Repo; keine Abweichung.
+- **05 Typografie:** Bodoni Moda für Display, Headlines, Wortmarke, große Titel. Inter/Sans für Fließtext, Labels, Web.
+- Fußzeile des Guides: „Verrückt. Hip. Aus Wien.“ (in der Strategie durch „Aus Wien. Für überall.“ ersetzt, S-016).
+
+**Folge für die Website (zu entscheiden):** Laut Guide gehört die Illustration auf „Über uns“, nicht auf die Startseite. Der Signatur-Moment „Die Banditin zeichnet sich“ (S-041) stünde auf der Startseite im Widerspruch zum Guide. Entweder der Moment wandert auf die Über-uns-Seite, oder Pia-Alice erweitert die Guide-Regel ausdrücklich für die Startseite. F-001 ist damit geklärt.
+
