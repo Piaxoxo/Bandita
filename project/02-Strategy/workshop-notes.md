@@ -235,3 +235,17 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 - **Beobachtung (Claude, Widerspruch benannt):** „Unzählige Kunden" steht gegen „Luxus" (S-010: wenige, ausgewählt) und gegen die Kapazität von vier Personen. „Preisgekrönt" und „DIE AGENTUR" sind Reputationsziele und stützen Luxus. Auflösung: Reputation durch wenige Signatur-Projekte pro Jahr (preisfähig), Sicherheit durch wiederkehrende Einnahmen (Social, Pflege), Wachstum der Kundenzahl durch Wachstum des Teams, nicht durch Billigprodukte. „Unzählig" ist dann Bekanntheit (alle kennen Bandita), nicht Auftragszahl.
 - **Offen:** Was heißt „DIE AGENTUR" räumlich und thematisch (Wien? Österreich? Hospitality? Kreativ allgemein)? Welche Preise zählen für sie (ADC Austria, CCA, Awwwards, Cannes, Staatspreis)?
 
+### Antwort 2 (10.12.2026)
+- **Ambition:** DIE Marketing-, Kreativ- und Werbeagentur (keine räumliche Einschränkung genannt). Wachstumslogik: „mit mehr Geld mehr Team". Ziel: „Ich will reich werden, einen Konzern irgendwann haben."
+- **Fakt (Team, korrigiert):** Zusätzlich zu den vier auf der Website: drei Filmmenschen, zwei KI-Menschen, viele Freelancer. Das Kollektiv ist größer als die Seite zeigt (Beschäftigungsform offen: fest, fix-frei, Freelance).
+- **Nicht beantwortet:** Kapazität in Projekten; Preise/Awards-Ziel nicht konkretisiert.
+- **Beobachtung (Claude):** „Konzern" und „Luxus" schließen sich nicht aus (Luxushäuser sind Gruppen); „Konzern" und „Boutique" schon. Das stützt S-005 („Gesicht und Haus") und F. Die KI-Leute bestätigen, dass KI als Werkzeug (S-020) real besetzt ist. Reich werden heißt Marge: hohe Preise, wiederkehrende Einnahmen, Wachstum über Team, kein Billigkatalog.
+
+## Modul 06 · Zusammenfassung (zur Freigabe)
+1. Ambition: DIE Marketing-, Kreativ- und Werbeagentur; preisgekrönt; Wachstum zum Konzern; Reichtum als Ziel. Als Ambition geführt, nicht als Behauptung.
+2. Geschäftsmodell in drei Schichten: (a) Signatur-Projekte: wenige pro Jahr, preisfähig, tragen Portfolio und Ruf; (b) wiederkehrende Einnahmen: Social-Abos und Website-Pflege als Basis; (c) Partnerschaften: wenige Kunden, die Marke, Web, Film und Social zusammen buchen und bleiben.
+3. Wachstum über Menschen, nicht über Pakete: Jeder Umsatzsprung finanziert Team; das Team erweitert die Kapazität; die Website erzeugt Anfragen in der Qualität, die das Team auslastet.
+4. Kein Produktkatalog; Einstiegsgrößen im Konfigurator oder Gespräch (M07).
+5. KI-Kompetenz (zwei Personen) bleibt im Handwerk, nicht als Produkt (S-020 bestätigt).
+6. Offen: Kapazitätszahlen (werden in M07 für Mindestbudgets gebraucht); Beschäftigungsform der zusätzlichen Teammitglieder (für Nennung auf der Website, Phase 3).
+
