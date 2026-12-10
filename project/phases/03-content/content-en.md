@@ -38,7 +38,19 @@ A creative agency from Vienna, led by a strategist who has sat on both sides of 
 ### Homepage chapter lines
 - **Brand, Web, Film & Image, Social.** Four things, one hand.
 - **Exhibits.** What we took with us.
-- **The collective.** People who had names before.
+- **Why Bandita (chapter on the About page, and one line on the homepage):**
+
+**Headline:** Why Bandita.
+**Second line:** It was never meant to be a company name.
+
+**Body:**
+My father never called me by my name. To him I was Bandita. The little bandit, the one with the wild ideas. `["Italian father" per the old site; confirm]` Years later, in hotels, in agencies, with clients, I kept hearing the same sentence: if you ever start your own agency, call it exactly that. They never meant the name. They meant the attitude.
+
+Today my father introduces me to new clients like this: This is the Bandita. This is Pia. And that's the whole pitch.
+
+*(Homepage line, chapter "The House":)* My father never called me by my name. To him I was the Bandita. It stuck.
+
+**The collective.** People who had names before.
 - **The first day.** A day with Pia-Alice. 800 euros. Afterwards you know what your brand needs.
 - **From Vienna. For anywhere.**
 

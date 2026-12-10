@@ -37,7 +37,19 @@ Eine Kreativagentur aus Wien, geführt von einer Strategin, die beide Seiten des
 ### Kapitelzeilen der Startseite
 - **Marke, Web, Film & Bild, Social.** Vier Dinge, eine Handschrift.
 - **Beweisstücke.** Was wir mitgenommen haben.
-- **Das Kollektiv.** Leute, die vorher schon Namen hatten.
+- **Warum Bandita (Kapitel auf der Über-uns-Seite und als Zeile auf der Startseite):**
+
+**Gräfin:** Warum Bandita.
+**Rockerin:** Der Name war nie als Firmenname gedacht.
+
+**Editorial:**
+Mein Vater hat mich nie bei meinem Namen genannt. Für ihn war ich Bandita. Die kleine Banditin, die mit den verrückten Ideen. `[„italienischer Vater" laut alter Seite, bestätigen]` Jahre später, in Hotels, in Agenturen, bei Kunden, hörte ich denselben Satz: Wenn du jemals deine eigene Agentur gründest, nenn sie genau so. Sie meinten nie den Namen. Sie meinten die Haltung.
+
+Heute stellt mich mein Vater neuen Kunden so vor: Das ist die Banditin. Das ist Pia. Und das ist der ganze Pitch.
+
+*(Zeile für die Startseite, Kapitel „Das Haus":)* Mein Vater hat mich nie bei meinem Namen genannt. Für ihn war ich die Banditin. Das ist geblieben.
+
+**Das Kollektiv.** Leute, die vorher schon Namen hatten.
 - **Der erste Tag.** Ein Tag mit Pia-Alice. 800 Euro. Danach weißt du, was deine Marke braucht.
 - **Aus Wien. Für überall.**
 
