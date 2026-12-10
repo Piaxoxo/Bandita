@@ -417,3 +417,13 @@ Gegenteil-Prinzip: Jede Station des Erlebnisses ist die Antwort auf einen der dr
 - **Entscheidung:** Anfragen und Unvergesslichkeit gleich wichtig (beide auf Rang 1).
 - Zwei Stufen: nicht verstanden; Signatur-Moment: nachgefragt. Claude erklärt beides in einfacher Form (siehe Chat) und empfiehlt für Stufe 1 „Drei Fragen“ als Signatur-Moment, „Die Nacht“ für Stufe 2.
 
+### Antwort 2 (10.12.2026)
+- Pia-Alice fragt nach einem „geilen“ Signatur-Moment; offen zwischen „Die Nacht“ und etwas Neuem.
+
+### Signatur-Moment-Kandidaten (Claude, für Stufe 1 ohne neues Material machbar)
+1. **Der Diebstahl.** Beim ersten Scroll wird die Seite schwarz; nur ein pinker Lichtkegel folgt dem Zeiger (am Handy dem Finger), und darin steht: „Wir haben gerade deine Aufmerksamkeit gestohlen. Merkst du?“ Danach kommt das Licht zurück. Nacherzählbar: „Die Seite ging aus und ein Spot ist mir gefolgt.“ Trägt die Positionierung wörtlich. Technisch leicht (Canvas/CSS), kein Material nötig.
+2. **Dein Name, wie Bandita ihn setzen würde.** Erste der drei Fragen: „Wie heißt deine Marke?“ Die Antwort erscheint sofort riesig in Bodoni, auf Schwarz, mit Band und Licht; der Besucher sieht seine Marke so, wie Bandita sie sehen würde. Nacherzählbar: „Ich hab meinen Hotelnamen eingetippt und er sah aus wie Vogue.“ Kein KI-Versprechen, nur Typografie.
+3. **Die Banditin zeichnet sich.** Die Linien-Illustration zeichnet sich beim Laden oder Scrollen selbst, Linie für Linie, in Pink. Braucht die Illustration als Vektor (fehlt; Nachzeichnen aus dem WebP möglich, Qualität zu prüfen).
+4. **Die Nacht.** Stufe 2, braucht Titelbild und Material.
+Empfehlung: 1 als Moment der Startseite, 2 als Moment der Anfrage; zusammen eine Geschichte: Bandita stiehlt deine Aufmerksamkeit und gibt sie deiner Marke zurück.
+
