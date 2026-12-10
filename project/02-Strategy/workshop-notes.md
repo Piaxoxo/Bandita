@@ -133,3 +133,20 @@ A Independent Creative Studio · B Luxury Digital & Branding Agency · C Multidi
 - **Keine Zahlen** genannt; keine werden erfunden.
 - **Offen:** Wahl der Positionierungs-Variante (1/2/3) unbeantwortet.
 
+### Antwort 3 (10.12.2026)
+- **Entscheidung (Präferenz):** Ziele in der Positionierung offen lassen („du wirst es merken"); Benennung der Ziele auf den Leistungsseiten (Claude-Empfehlung angenommen).
+- **Entscheidung (Präferenz):** Positionierungssatz als Mischung aus Variante 2 („Bandita stiehlt Aufmerksamkeit…") und Variante 3 („Brav war gestern… nicht vergessen werden").
+
+### Entwurf Positionierungssatz (Claude, zur Freigabe)
+**Brav war gestern. Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werden wollen.** Eine strategiegeführte Kreativagentur aus Wien mit eigener Produktion: geführt von einer Gründerin, die beide Seiten des Tisches kennt, produziert von einer Familie, die seit drei Generationen Film macht. Teuer, außergewöhnlich, und du wirst es merken.
+
+Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werden wollen.**
+
+## Modul 03 · Zusammenfassung (zur Freigabe)
+1. Positionierungsmodell F: das Haus für Marken, die auffallen müssen. Strategiegeführte Kreativagentur mit eigener Produktion; Luxus als Erscheinung, nicht als Kundenkreis.
+2. Preisgefühl: Luxus mit Gegenwert. Formel: „Teuer, außergewöhnlich, und du wirst es merken."
+3. Der Gegenwert ist zielneutral: Die Strategin legt je Kunde fest, was „merken" heißt (Gäste, Reichweite, Buchungen, Erkennbarkeit). Keine Zahlenversprechen.
+4. Ziele bleiben in der Positionierung offen; auf Leistungsseiten werden sie benannt.
+5. Positionierungssatz: Mischung aus Variante 2 und 3, Entwurf oben.
+6. Nicht gewählt: A, B, C, D, E. C (Multidisziplinär/alles) ist ausdrücklich das, was die heutige Seite ist und was nicht gewollt ist.
+
