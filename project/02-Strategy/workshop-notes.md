@@ -182,3 +182,11 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 ### Korrektur (10.12.2026)
 - **Präferenz:** „Ich will keine Bedingungen so offensichtlich." Der Haltungsfilter (kein Belehren, kreative Freiheit) bleibt intern: Auswahlkriterium im Erstgespräch und im Angebot, nicht als Aussage auf der Website. Claude-Empfehlung „Ausschluss sichtbar machen" verworfen.
 
+## Modul 05 · Leistungen
+
+### Bestandsaufnahme (Fakten aus dem Live-Code, 10.12.2026)
+- **Acht Leistungsbereiche** auf der Leistungsseite: Markenstrategie & Design, Social Media, Filmproduktion, Fotografie & Produkt, Websites & Digital Experiences (Web & 3D), Audio Production, SEO/Growth & Beratung, KI-Lösungen & KI-Content.
+- **Zehn „Abteilungen"** im Studio: Brand Strategy & Design, Websites, KI-Lösungen, SEO & Growth, Social Media, Filmproduktion, Audio, Events, Merchandise & Print, Hospitality Solutions. Sechs Studio-Stufen: The Spark, The Heist, The Takeover, The Experience, The Vault, The Partnership.
+- **Rund 35 Pakete mit Preisen**, von „AI Fashion Starter" 249 € bis „Business Growth" ab 14.990 €. Darunter: acht AI-Content-Studios (Fashion, Product, Food, Interior, Campaign, Model, Video, Subscription) mit 13 Paketen; Web (3), Film (2 + 2 Abos), Social (3 Abos), KI-Automatisierung (Chatbot, KI-Agent, CRM, Voice AI, 3 + Care), SEO (3), Hospitality (3: Website, Buchungsmaschine, QR-Karte, WhatsApp-Erinnerungen, Digital Signage, KI-Concierge), Fashion Edition, Business Growth.
+- **Beobachtung (Claude):** Das ist das Modell C („alles"), das in M03 verworfen wurde, in Paketform. Zwei Leistungsfamilien stehen weit weg vom Kern: KI-Automatisierung (Agenten, CRM, Voice) und Hospitality-Technik (Buchungsmaschine, QR, Signage). Die AI-Content-Studios (KI-generierte Bilder statt Shooting) stehen in Spannung zur Positionierung „dritte Generation Film, echte Kinokamera".
+
