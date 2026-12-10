@@ -57,3 +57,10 @@ Kategorien: **Fakt** (bestätigt) · **Präferenz** (persönlich) · **Ambition*
 - **Beobachtung (Claude):** Ihre Rettungsarbeit war Strategie, nicht Gestaltung. Sie hat als Strategin gerettet, was Kreative nicht konnten. Das deckt sich mit dem Masterstudium Wirtschaftspsychologie und dem heutigen Website-Satz „Gutes Marketing ist keine Magie. Es ist Psychologie."
 - **Annahme (zu prüfen):** Die Kombination „ästhetisch + psychologisch" ist ihr persönlicher Kern und möglicherweise der Kern der Marke. Ob sie das selbst so sieht oder nur das Fremdbild wiedergibt, ist in der nächsten Frage zu klären.
 
+### Antwort 3 · Instinkt (10.12.2026)
+
+- **Fakt (Arbeitsweise):** Sie lernt zuerst den Menschen kennen, um die Marke kennenzulernen. Der Einstiegspunkt hängt vom Prozess ab: Branding von null oder Einstieg in eine bestehende Marke.
+- **Präferenz / Selbstbild:** „Eine Mischung aus beiden, manchmal wie eine Persönlichkeitsstörung." Zwei Modi: (a) der Blitz: beim Anschauen des Kunden kommt ein Bild, ein Film, ein Satz, ein Slogan, „bam, das passt". (b) die Strategie: Warum sollte jemand kaufen? Wer ist der Traumkunde? Wer kauft am ehesten?
+- **Beobachtung (Claude):** Das ist keine Störung, das ist die seltene Doppelbegabung, die Agenturen sonst auf zwei Personen verteilen (Strategie und Kreation). Die Reihenfolge ist aufschlussreich: Erst der Mensch, dann der Blitz, dann die Prüfung. Der Blitz ist intuitiv, die Strategie ist die Kontrolle des Blitzes.
+- **Empfehlung (Kandidat für Modul 08/13):** Der Markenkern könnte genau dieser Vorgang sein: Intuition, die sich beweisen muss. Bild zuerst, Begründung danach, nichts geht raus, was beides nicht besteht. Arbeitsname: „Der Blitz und die Prüfung". Nicht freigegeben.
+
