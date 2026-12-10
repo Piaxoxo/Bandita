@@ -26,6 +26,8 @@ Nur anhängen. Jede Entscheidung bekommt eine Nummer, ein Datum, die Quelle (Bri
 
 | D-017 | 2026-12-10 | Phase 4 | Kreativrichtung: Konzept A (Sculptural Couture) und B (The Art of Desire) werden zu einer Richtung verbunden; Komposition mutig, aber nicht „weit über die Kante“ (keine zerschnittenen Headlines als Regel). Der Brand Guide wird erweitert: Die Illustration darf auf der Startseite als Signatur-Moment stehen (ergänzt Guide-Abschnitt 03). | gültig |
 
+| D-018 | 2026-12-10 | Phase 4 | Richtung „Seide und Glas“ mit Scroll- und Interaktionskarte der Startseite freigegeben („ja machen wir“). Die drei Referenzvideos der Kundin (Honey Lab, Sculpture Gallery, Kiwiously) sind Maßstab für die Bewegung: Objekt bleibt, Welt wechselt; Glaskarten im Bogen; Farbwechsel je Leistung. Phase 4 abgeschlossen, Phase 5 gestartet. Offen bleiben F-017 (Material des Medaillons im Titel) und F-018 (weitere 3D-Objekte); beide laufen in Phase 5/6 mit. | gültig |
+
 ## Offene Entscheidungen (warten auf Pia-Alice)
 
 | Nr. | Thema | Frage |
