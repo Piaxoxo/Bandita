@@ -229,3 +229,9 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 - Team: Pia-Alice (Strategie, Web, Social-Strategie), Dino (Film, Content), Anita (Musik), Michael (Foto); Noemi Santo unklar (F-002).
 - Keine Zahlen zu Umsatz, Kapazität, Kosten oder Zielen bekannt (M02 übersprungen). Werden hier erhoben, soweit Pia-Alice sie nennen will.
 
+### Antwort 1 (10.12.2026)
+- **Ambition (wörtlich):** „Ich will, dass Bandita in ein paar Jahren preisgekrönt ist, unzählige Kunden hat, es soll DIE AGENTUR sein."
+- **Nicht beantwortet:** Kapazität heute, Verhältnis Projekt/Abo/Partnerschaft, finanzielle Zielgröße.
+- **Beobachtung (Claude, Widerspruch benannt):** „Unzählige Kunden" steht gegen „Luxus" (S-010: wenige, ausgewählt) und gegen die Kapazität von vier Personen. „Preisgekrönt" und „DIE AGENTUR" sind Reputationsziele und stützen Luxus. Auflösung: Reputation durch wenige Signatur-Projekte pro Jahr (preisfähig), Sicherheit durch wiederkehrende Einnahmen (Social, Pflege), Wachstum der Kundenzahl durch Wachstum des Teams, nicht durch Billigprodukte. „Unzählig" ist dann Bekanntheit (alle kennen Bandita), nicht Auftragszahl.
+- **Offen:** Was heißt „DIE AGENTUR" räumlich und thematisch (Wien? Österreich? Hospitality? Kreativ allgemein)? Welche Preise zählen für sie (ADC Austria, CCA, Awwwards, Cannes, Staatspreis)?
+
