@@ -127,4 +127,9 @@ A Independent Creative Studio · B Luxury Digital & Branding Agency · C Multidi
 - **Beobachtung (Claude):** Das ist ein bewusster Bruch mit klassischem Luxus (der seinen Preis nie begründet). Bei Bandita wird der Gegenwert durch die Strategin glaubwürdig: Aufmerksamkeit, die man messen oder zumindest sehen kann. Arbeitsformel: „Luxus mit Gegenwert" / „teuer, außergewöhnlich, und es zahlt sich aus". Spannung zu beachten: Je stärker der Gegenwert betont wird, desto mehr rutscht die Marke in Richtung Performance-Agentur; die Dosierung ist eine Tonalitätsfrage (M10).
 - **Offen:** Was genau „bekommt" der Kunde, das man ehrlich versprechen kann? Wortlaut der Positionierung.
 
+### Antwort 2 (10.12.2026)
+- **Fakt (was Kunden bekommen, in ihren Worten):** mehr Kunden, Reichweite oder Direktbuchungen. „Kunden kommen mit ganz verschiedenen Zielen."
+- **Beobachtung (Claude):** Kein einheitliches Versprechen möglich, weil die Ziele je Kunde verschieden sind. Das stützt die Formel „du wirst es merken" (zielneutral) gegenüber „mehr Umsatz" (ein Ziel). Der Gegenwert ist dann: Die Strategin legt mit dem Kunden fest, was „merken" für ihn heißt (Gäste, Anfragen, Buchungen, Erkennbarkeit), und die Kreation zahlt darauf ein. „Direktbuchung" verweist auf Hotellerie als Kernmarkt (M04).
+- **Keine Zahlen** genannt; keine werden erfunden.
+- **Offen:** Wahl der Positionierungs-Variante (1/2/3) unbeantwortet.
 
