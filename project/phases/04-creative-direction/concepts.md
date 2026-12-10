@@ -219,3 +219,43 @@ Vorschau: `previews/AB-desktop.png`, `previews/AB-mobile.png` (Titel) und `previ
 
 Pia-Alice hat die Illustration als 3D-Relief geliefert (Tripo). Es ist ein Medaillon: die Zeichnung erhaben, Linien in Pink, Fläche hell, Haar läuft unten über den Rand. Das ändert den Signatur-Moment „Die Banditin zeichnet sich“ zum Besseren: Statt einer 2D-Linie, die sich zeichnet, dreht sich auf der Startseite ein Medaillon aus Seide und Licht in den Raum, die Linien leuchten nacheinander in Pink auf (Zeichnen als Licht), und es bleibt als Objekt, das auf den Zeiger reagiert. In dunklen Kapiteln kann das Medaillon aus rosa Glas sein (B), in hellen aus mattem Porzellan mit pinken Linien (A). Guide erweitert (D-017), also auf der Startseite erlaubt. Material-Vorschlag: Fläche Creme-Porzellan mit Clearcoat, Linien Pink emissiv; Rückseite nie sichtbar (Kamera begrenzt), Kante poliert.
 
+**Zweite Fassung** (`public/models/banditin-relief-2.glb`, Render `previews/banditin-2-render.png`): gleiches Motiv, Fläche silbergrau, Linien schmaler, Relief flacher. In der Datei steckt kein Hologramm; Tripo liefert nur Farbe, Normal und Rauheit. Der Hologramm-Look wird im Web gebaut: Glas-Material (Transmission, Brechung, chromatische Aberration), dazu Scanlinien und Flackern in Pink, die Linien emissiv. Dafür ist Fassung 2 besser geeignet als Fassung 1, weil die flache, glatte Fläche sauber bricht. Vorschlag: Fassung 1 (creme, Linien pink) für helle Kapitel als Porzellan, Fassung 2 für dunkle Kapitel als Glas-Hologramm. Beide Rückseiten nie zeigen.
+
+## Referenz-Effekte der Kundin (10. Dezember 2026)
+
+Pia-Alice hat drei Bildschirmaufnahmen von Pinterest geschickt: „Das sind Effekte, die ich will.“ Fremdarbeiten, nur als Bewegungsreferenz; Kontaktbögen in `references/`. Was zu sehen ist, und was daraus für Bandita wird:
+
+| Referenz | Was der Effekt ist | Bandita-Übersetzung |
+|---|---|---|
+| **Honey Lab** (`IMG_0587`, Website auf einem Laptop, 7 s) | Ein 3D-Objekt (die Biene) fliegt über das Titelbild, während die Szene dahinter wechselt (Honigglas, Blüte, Produkt). Das Objekt bleibt, der Hintergrund wechselt; dazu Kamerafahrten mit leichter Drehung. | **Kapitel 01 Titel:** Das Medaillon fliegt beim Scrollen über die Headline „Brav war gestern“, während das Kapitel dahinter von Ink zu Creme wechselt. Dasselbe Objekt durch mehrere Kapitel: das Band aus Seide ist die Biene. |
+| **Sculpture Gallery** (`IMG_0588`, 4 s) | Ein Karussell aus Glaskarten im Raum: die mittlere Karte frontal und scharf, die seitlichen in die Tiefe gedreht, Titel unter der Karte, Pfeile und Punkte zum Blättern, warmes Museumslicht, dunkler Grund. Beim Wechsel gleiten die Karten im Bogen. | **Kapitel 05 Das Haus / Beweisstücke:** Beweisstücke als Karussell aus rosa Glaskarten im Ink-Kapitel. Mittlere Karte: Film oder Foto, scharf; seitliche in der Tiefe, gebrochen durch das Glas. Pfeile, Tastatur, Wischen am Handy. Jede Karte trägt Nummer und Titel wie im Archiv (Phase 3). |
+| **Kiwiously** (`IMG_0590`, 1 s) | Eine riesige Headline, um und durch die Buchstaben fliegen 3D-Objekte (Kiwischeiben), in der Mitte ein Produkt mit Spritzer; monochrom in einer Farbe. | **Kapitel 03 Serie / Leistungen:** Vier 3D-Objekte (eines pro Leistung: Medaillon für Marke, Glas für Web, Klappe für Film, Telefon für Social) kreisen um die Display-Headline, kommen beim Scrollen näher und ordnen sich beim Hover der Leistung zu. Monochrom: Pink auf Ink. |
+
+Gemeinsamer Nenner der drei Referenzen: **ein echtes 3D-Objekt vor echter Typografie, in Bewegung, mit Tiefe.** Das ist genau „Seide und Glas“. Nicht gewünscht sind laut Referenzen: flache Parallax-Bilder, Scroll-Snapping, Karten-Raster ohne Tiefe.
+
+### Was wir dafür brauchen (3D-Objekte)
+
+Vorhanden: Medaillon (zwei Fassungen), Kinokamera-Rig. Erbeten von Pia-Alice (Tripo, aus Foto oder Prompt, je 1 Objekt, möglichst wenig Hintergrund):
+
+1. **Ein Cocktailglas** (Coupe oder Martini, leer): für die Leistung Web und das Glas-Motiv der dunklen Kapitel.
+2. **Eine Filmklappe** (geschlossen, schlicht): für Film und Bild.
+3. **Ein Smartphone** (ohne Bildschirminhalt, rahmenlos): für Social. Optional, kann im Web auch aus Grundformen gebaut werden.
+4. Optional: **der Blitz aus dem Logo** als dickes 3D-Objekt (Extrusion machen wir selbst aus dem SVG; nur falls Tripo etwas Skulpturales daraus macht).
+
+Mehr brauchen wir nicht. Zu viele Objekte machen die Seite zum Spielzeugladen; drei bis fünf, die wiederkehren, machen sie zur Marke.
+
+### Scroll- und Interaktionskarte (Startseite)
+
+| Kapitel | Scroll (passiert von allein) | Interaktion (passiert durch den Besucher) |
+|---|---|---|
+| 01 Titel (Ink) | Medaillon dreht sich aus dem Dunkel in den Raum, Linien leuchten nacheinander in Pink auf („zeichnet sich“); Headline steht als echter Text dahinter. Beim Scrollen fliegt das Medaillon nach oben rechts aus dem Bild (Honey-Lab-Prinzip). | Zeiger kippt das Medaillon (max. 12°), Licht wandert; am Handy per Gyroskop oder Berührung. |
+| 02 Am Set (Creme) | Seidenband läuft in Pink durch das Kapitel, Fotos schieben sich asymmetrisch ein; Headline durch Maske. | Hover auf Foto: Pink-Objekt im Foto färbt sich (Lichtwechsel). |
+| 03 Leistungen (Ink) | Vier Objekte kreisen um die Headline (Kiwi-Prinzip), kommen beim Scrollen näher, Text pro Leistung pinnt für je einen Bildschirm. | Hover/Tipp auf Leistung: ihr Objekt kommt nach vorn, die anderen weichen. Klick öffnet die Leistung. |
+| 04 Haltung / Manifest (Creme) | Zeilen erscheinen im Takt des Scrollens, Motto am Ende groß. | Keine; Lesen ist die Interaktion. |
+| 05 Das Haus / Beweisstücke (Ink) | Glaskarten-Karussell (Sculpture-Gallery-Prinzip) fährt beim Scrollen hinein, Kamera nähert sich. | Pfeile, Tastatur, Wischen; Klick öffnet das Beweisstück (Archivseite). |
+| 06 Der erste Tag (Creme) | Preis und Ablauf in drei Schritten, Seidenband bindet sie. | Buchen-Button; Formular, nie Mail-Fenster. |
+| 07 Drei Fragen (Ink) | Glaswand kommt näher. | Besucher tippt den Namen: er erscheint in Bodoni hinter dem Glas, gebrochen und in Pink beleuchtet (Signatur-Moment 2). |
+| Kontakt (Pink) | Explosion in Pink beim Erreichen. | Formular; E-Mail als Text mit Kopieren-Knopf. |
+
+Reduzierte Bewegung (System-Einstellung) und schwache Geräte: alle Objekte als Standbild mit Überblendung, Karussell als Zeile, kein Fliegen. Headlines bleiben immer echter Text.
+

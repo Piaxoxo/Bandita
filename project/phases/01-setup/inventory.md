@@ -82,4 +82,9 @@ Kein Brand Guide (PDF, Dokument) im Drive auffindbar unter Brand, Guide, Kit, St
 | Was | Datei | Bemerkung |
 |---|---|---|
 | Die Banditin als Relief (Tripo, aus der Illustration) | `public/models/banditin.glb`, 150k Dreiecke, Draco, 1,25 MB; Texturen 1024 | Original 149 MB / 5 Mio. Dreiecke, nicht im Repo. Ein flaches Medaillon (0,88 × 1 × 0,14): die Linien der Zeichnung erhaben, in Pink, auf heller Fläche, Haar fließt unten über den Rand. Rückseite flach mit Artefakten (nie zeigen). Zweimal identisch hochgeladen. Render: `project/phases/04-creative-direction/previews/banditin-render.png`. |
+| Die Banditin als Relief, zweite Fassung (Tripo, „(2).glb“) | `public/models/banditin-relief-2.glb`, 150k Dreiecke, Draco, 1,25 MB; Texturen 1024 (Basisfarbe JPEG, Normal PNG, Rauheit JPEG) | Original 149 MB, nicht im Repo. Gleiches Motiv, andere Fassung: Fläche grau-silbern statt creme, Linien schmaler in Pink, Relief flacher (0,13 × 0,97 × 0,86, Achse anders als Fassung 1), Haar läuft rechts über den Rand. Keine Hologramm-Materialien in der Datei (Tripo liefert nur Farbe, Normal, Rauheit); der Hologramm-Look entsteht im Web durch unser Material, nicht durch die Datei. Render: `project/phases/04-creative-direction/previews/banditin-2-render.png`. |
+
+## Referenzen der Kundin, 10. Dezember 2026
+
+Drei Bildschirmaufnahmen von Pinterest-Pins (Fremdarbeiten, nur als Effekt-Referenz, nie als Bildmaterial): `project/phases/04-creative-direction/references/IMG_0587-kontakt.jpg` (Honey Lab), `IMG_0588-kontakt.jpg` (Sculpture Gallery), `IMG_0590-kontakt.jpg` (Kiwiously). Auswertung in `concepts.md`, Abschnitt „Referenz-Effekte“.
 

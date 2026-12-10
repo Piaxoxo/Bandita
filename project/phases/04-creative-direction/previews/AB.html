@@ -1,0 +1,106 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Richtung Seide und Glas · Titel (Ink, Glas)</title>
+<!-- Vorschau, kein Website-Code. Lädt three.js lokal aus node_modules; Bilder entstehen per Playwright (previews/AB-desktop.png, AB-mobile.png). -->
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#FCF6EC;--pink:#FB003F;--ink:#1A1216;--rose:#FF5C9E;--coral:#FF8A5B;--gelb:#FFC23D}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--ink);color:var(--creme);font-family:Inter,sans-serif;overflow:hidden;position:relative}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.08;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(85% 75% at 55% 45%,transparent 40%,rgba(0,0,0,.75) 100%)}
+.scan{position:fixed;inset:0;pointer-events:none;opacity:.07;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,92,158,.9) 3px 4px)}
+.nav{position:absolute;left:40px;right:40px;top:28px;display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:rgba(252,246,236,.65)}
+.nav b{font-family:'Bodoni Moda',serif;font-weight:500;font-size:16px;letter-spacing:.22em;color:var(--creme)}
+.nav span i{font-style:normal;margin-left:28px}
+.sub{position:absolute;left:5vw;bottom:13vh;max-width:28vw;font-family:'Bodoni Moda',serif;font-size:1.35vw;line-height:1.4;color:rgba(252,246,236,.85)}
+.sub em{color:var(--rose)}
+.cta{position:absolute;left:5vw;bottom:6vh;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--creme);border-bottom:1px solid var(--pink);padding-bottom:6px}
+.num{position:absolute;right:40px;bottom:6vh;font-family:'Bodoni Moda',serif;font-size:4vw;color:var(--gelb);line-height:1;text-align:right}
+.num small{display:block;font-family:Inter;font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:rgba(252,246,236,.5);margin-top:8px}
+.vert{position:absolute;left:40px;bottom:40px;transform-origin:left bottom;transform:rotate(-90deg) translateY(100%);font-size:10px;letter-spacing:.5em;text-transform:uppercase;color:rgba(252,246,236,.45);white-space:nowrap}
+.hint{position:absolute;left:5vw;top:13vh;width:230px;font-size:10px;letter-spacing:.2em;line-height:1.8;text-transform:uppercase;color:rgba(255,92,158,.8)}
+@media (max-width:600px){
+ .nav{left:20px;right:20px;top:18px}.nav span i{display:none}
+ .sub{left:20px;right:20px;max-width:none;bottom:17vh;font-size:16px}
+ .cta{left:20px;bottom:7vh}.num{right:20px;bottom:7vh;font-size:30px}.vert,.hint{display:none}
+}
+</style></head><body>
+<canvas id="c"></canvas>
+<div class="scan"></div><div class="grain"></div><div class="vig"></div>
+<div class="nav"><b>BANDITA</b><span><i>Leistungen</i><i>Beweisstücke</i><i>Das Haus</i><i>Der erste Tag</i><i>Drei Fragen</i></span></div>
+<div class="vert">Kreativ- und Marketingagentur · Wien</div>
+<div class="hint">Das Medaillon folgt dem Zeiger · die Linien leuchten nacheinander · beim Scrollen fliegt es davon</div>
+<div class="sub">Bandita stiehlt Aufmerksamkeit für Marken, die <em>nicht vergessen</em> werden wollen.</div>
+<div class="cta">Drei Fragen, dann reden wir</div>
+<div class="num">01<small>Titel · Ink · Glas</small></div>
+<script type="importmap">{"imports":{"three":"file:///home/user/Bandita/node_modules/three/build/three.module.js","three/addons/":"file:///home/user/Bandita/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+const q = new URLSearchParams(location.search);
+const mobile = innerWidth < 600;
+const canvas = document.getElementById("c");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setSize(innerWidth, innerHeight); renderer.setPixelRatio(parseFloat(q.get("dpr") || "1.5"));
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05; renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene(); scene.background = new THREE.Color("#1A1216");
+const pmrem = new THREE.PMREMGenerator(renderer); scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+const aspect = innerWidth / innerHeight;
+const camera = new THREE.PerspectiveCamera(30, aspect, 0.1, 100); camera.position.set(0, 0, 6);
+// visible plane size at z=0
+const H = 2 * Math.tan(THREE.MathUtils.degToRad(15)) * 6, W = H * aspect;
+
+// Headline as real Bodoni behind the glass (in the build: DOM text; here: a canvas plane so the glass can refract it)
+await document.fonts.load("500 200px 'Bodoni Moda'"); await document.fonts.load("italic 500 200px 'Bodoni Moda'");
+const tc = document.createElement("canvas"); tc.width = 4096; tc.height = Math.round(4096 / aspect);
+const g = tc.getContext("2d"); g.fillStyle = "#1A1216"; g.fillRect(0, 0, tc.width, tc.height);
+g.fillStyle = "#FCF6EC"; g.textBaseline = "alphabetic";
+if (!mobile) {
+  const fs = tc.width * 0.19; g.font = `500 ${fs}px 'Bodoni Moda'`;
+  g.fillText("Brav war", tc.width * 0.045, tc.height * 0.47);
+  g.font = `italic 500 ${fs}px 'Bodoni Moda'`; g.fillStyle = "#FB003F";
+  g.fillText("gestern.", tc.width * 0.045, tc.height * 0.47 + fs * 0.86);
+} else {
+  const fs = tc.width * 0.22; g.font = `500 ${fs}px 'Bodoni Moda'`;
+  g.fillText("Brav", tc.width * 0.06, tc.height * 0.30);
+  g.fillText("war", tc.width * 0.06, tc.height * 0.30 + fs * 0.86);
+  g.font = `italic 500 ${fs}px 'Bodoni Moda'`; g.fillStyle = "#FB003F";
+  g.fillText("gestern.", tc.width * 0.06, tc.height * 0.30 + fs * 1.72);
+}
+const tex = new THREE.CanvasTexture(tc); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+scene.add(new THREE.Mesh(new THREE.PlaneGeometry(W, H), new THREE.MeshBasicMaterial({ map: tex })));
+
+// Light: warm key, pink fill, candle in coral from below
+scene.add(new THREE.DirectionalLight("#fff1e6", 2.2).translateX(3).translateY(5).translateZ(4));
+scene.add(new THREE.DirectionalLight("#FF5C9E", 1.6).translateX(-4).translateY(1).translateZ(3));
+const candle = new THREE.PointLight("#FF8A5B", 30, 8, 2); candle.position.set(1.5, -2.5, 2.5); scene.add(candle);
+
+// The medallion, second version, as pink glass hologram
+new GLTFLoader().load(q.get("m") || "file:///tmp/claude-0/s/796061390070/scratchpad/glb3/small.glb", (gltf) => {
+  const o = gltf.scene;
+  const box = new THREE.Box3().setFromObject(o); const size = box.getSize(new THREE.Vector3()); const c = box.getCenter(new THREE.Vector3());
+  o.position.sub(c);
+  const pivot = new THREE.Group(); pivot.add(o); scene.add(pivot);
+  // model 2 lies along x (0.13 × 0.97 × 0.86): turn face to camera
+  const thinAxis = ["x", "y", "z"][[size.x, size.y, size.z].indexOf(Math.min(size.x, size.y, size.z))];
+  if (thinAxis === "x") o.rotation.y = -Math.PI / 2; if (thinAxis === "y") o.rotation.x = Math.PI / 2;
+  const s = (mobile ? H * 0.36 : H * 0.66) / Math.max(size.x, size.y, size.z); pivot.scale.setScalar(s);
+  pivot.position.set(mobile ? 0.2 : W * 0.27, mobile ? -H * 0.1 : -H * 0.02, 1.3);
+  pivot.rotation.set(0.12, -0.42, 0.06);
+  o.traverse((m) => {
+    if (!m.isMesh) return;
+    const map = m.material.map; const normalMap = m.material.normalMap;
+    m.material = new THREE.MeshPhysicalMaterial({
+      map, normalMap, normalScale: new THREE.Vector2(1.2, 1.2),
+      color: "#ffe4ec", transmission: 0.96, thickness: 0.35, ior: 1.45, roughness: 0.08, metalness: 0,
+      clearcoat: 1, clearcoatRoughness: 0.06, attenuationColor: new THREE.Color("#ff7aa8"), attenuationDistance: 2.4,
+      emissive: new THREE.Color("#FB003F"), emissiveMap: map, emissiveIntensity: 0.3, envMapIntensity: 1.8, side: THREE.FrontSide
+    });
+  });
+  renderer.render(scene, camera);
+  document.title = "ready";
+}, undefined, (e) => { document.title = "error " + e; });
+</script></body></html>

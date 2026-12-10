@@ -1,0 +1,82 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Richtung Seide und Glas · Am Set (Creme, Porzellan)</title>
+<!-- Vorschau, kein Website-Code. Lädt three.js lokal aus node_modules; Bild entsteht per Playwright (previews/AB2-desktop.png). -->
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#FCF6EC;--pink:#FB003F;--ink:#1A1216;--rose:#FF5C9E;--coral:#FF8A5B;--gelb:#FFC23D;--teal:#5FC9BC}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--creme);color:var(--ink);font-family:Inter,sans-serif;overflow:hidden;position:relative}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.05;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.nav{position:absolute;left:40px;right:40px;top:28px;display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:rgba(26,18,22,.6)}
+.nav b{font-family:'Bodoni Moda',serif;font-weight:500;font-size:16px;letter-spacing:.22em;color:var(--ink)}
+.nav span i{font-style:normal;margin-left:28px}
+/* 12-column asymmetric grid */
+.grid{position:absolute;inset:0;padding:12vh 40px 8vh;display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-content:start}
+.h{grid-column:1/10;font-family:'Bodoni Moda',serif;font-weight:400;font-size:8.6vw;line-height:.9;letter-spacing:-.03em;color:var(--ink)}
+.h span{display:block}
+.h em{font-style:italic;color:var(--pink)}
+.lead{grid-column:2/5;margin-top:3vh;font-family:'Bodoni Moda',serif;font-size:1.3vw;line-height:1.45;color:rgba(26,18,22,.8)}
+.ph{grid-column:5/8;margin-top:3vh;aspect-ratio:4/5;background:linear-gradient(160deg,#242022 0%,#4d4648 45%,#bdb6b2 100%);position:relative;overflow:hidden}
+.ph:after{content:"";position:absolute;left:58%;top:62%;width:9%;aspect-ratio:1;border-radius:50%;background:var(--pink);box-shadow:0 0 40px rgba(251,0,63,.6);filter:none}
+.ph b{position:absolute;left:16px;bottom:14px;font-weight:400;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(252,246,236,.7)}
+.ribbon{position:absolute;left:0;right:0;top:0;bottom:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.num{position:absolute;right:40px;bottom:6vh;font-family:'Bodoni Moda',serif;font-size:4vw;color:var(--pink);line-height:1;text-align:right}
+.num small{display:block;font-family:Inter;font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:rgba(26,18,22,.5);margin-top:8px}
+.vert{position:absolute;left:40px;bottom:40px;transform-origin:left bottom;transform:rotate(-90deg) translateY(100%);font-size:10px;letter-spacing:.5em;text-transform:uppercase;color:rgba(26,18,22,.45);white-space:nowrap}
+.hint{position:absolute;left:40px;bottom:6vh;width:220px;font-size:10px;letter-spacing:.2em;line-height:1.8;text-transform:uppercase;color:rgba(251,0,63,.8)}
+</style></head><body>
+<svg class="ribbon" viewBox="0 0 1600 900" preserveAspectRatio="none"><defs><linearGradient id="silk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FB003F"/><stop offset=".45" stop-color="#FF5C9E"/><stop offset=".55" stop-color="#FFB3C8"/><stop offset="1" stop-color="#FB003F"/></linearGradient></defs>
+<path d="M-50 700 C 300 560, 520 820, 820 660 S 1250 560, 1650 760" fill="none" stroke="url(#silk)" stroke-width="46" stroke-linecap="round" opacity=".95"/>
+<path d="M-50 700 C 300 560, 520 820, 820 660 S 1250 560, 1650 760" fill="none" stroke="#fff" stroke-width="7" opacity=".35"/></svg>
+<canvas id="c"></canvas>
+<div class="grain"></div>
+<div class="nav"><b>BANDITA</b><span><i>Leistungen</i><i>Beweisstücke</i><i>Das Haus</i><i>Der erste Tag</i><i>Drei Fragen</i></span></div>
+<div class="grid">
+ <div class="h"><span>Am Set wird</span><span>nicht <em>gefragt.</em></span></div>
+ <div class="lead">Marke, Web, Film und Bild, Social: vier Leistungen, eine Handschrift. Was du bekommst, steht dabei. Was es bringt, auch.</div>
+ <div class="ph"><b>Foto am Set · Schwarzweiß · Platzhalter</b></div>
+</div>
+<div class="vert">02 · Am Set · Creme · Seide</div>
+<div class="hint">Medaillon aus Porzellan, Linien in Pink · Band aus Seide läuft weiter ins nächste Kapitel · Foto hat ein Objekt in Pink</div>
+<div class="num">02<small>Am Set · Creme · Porzellan</small></div>
+<script type="importmap">{"imports":{"three":"file:///home/user/Bandita/node_modules/three/build/three.module.js","three/addons/":"file:///home/user/Bandita/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+const q = new URLSearchParams(location.search);
+const canvas = document.getElementById("c");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+renderer.setSize(innerWidth, innerHeight); renderer.setPixelRatio(parseFloat(q.get("dpr") || "1.5")); renderer.setClearColor(0, 0);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.1; renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
+const pmrem = new THREE.PMREMGenerator(renderer); scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+const aspect = innerWidth / innerHeight;
+const camera = new THREE.PerspectiveCamera(30, aspect, 0.1, 100); camera.position.set(0, 0, 6);
+const H = 2 * Math.tan(THREE.MathUtils.degToRad(15)) * 6, W = H * aspect;
+scene.add(new THREE.DirectionalLight("#fff6ea", 2.4).translateX(-3).translateY(5).translateZ(4));
+scene.add(new THREE.DirectionalLight("#FF5C9E", 0.9).translateX(4).translateY(-1).translateZ(3));
+new GLTFLoader().load(q.get("m") || "file:///tmp/claude-0/s/796061390070/scratchpad/glb2/simp.glb", (gltf) => {
+  const o = gltf.scene;
+  const box = new THREE.Box3().setFromObject(o); const size = box.getSize(new THREE.Vector3()); const c = box.getCenter(new THREE.Vector3());
+  o.position.sub(c);
+  const pivot = new THREE.Group(); pivot.add(o); scene.add(pivot);
+  const thinAxis = ["x", "y", "z"][[size.x, size.y, size.z].indexOf(Math.min(size.x, size.y, size.z))];
+  if (thinAxis === "x") o.rotation.y = -Math.PI / 2; if (thinAxis === "y") o.rotation.x = Math.PI / 2;
+  const s = (H * 0.62) / Math.max(size.x, size.y, size.z); pivot.scale.setScalar(s);
+  pivot.position.set(W * 0.31, H * 0.06, 1.0); pivot.rotation.set(0.08, 0.35, -0.05);
+  o.traverse((m) => {
+    if (!m.isMesh) return;
+    const map = m.material.map; const normalMap = m.material.normalMap;
+    m.material = new THREE.MeshPhysicalMaterial({
+      map, normalMap, normalScale: new THREE.Vector2(1, 1), color: "#fff4ea",
+      roughness: 0.45, metalness: 0, clearcoat: 0.8, clearcoatRoughness: 0.22, envMapIntensity: 0.7,
+      emissive: new THREE.Color("#FB003F"), emissiveMap: map, emissiveIntensity: 0.12, side: THREE.FrontSide
+    });
+  });
+  renderer.render(scene, camera);
+  document.title = "ready";
+}, undefined, (e) => { document.title = "error " + e; });
+</script></body></html>
