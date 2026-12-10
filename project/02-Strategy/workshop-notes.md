@@ -190,3 +190,23 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 - **Rund 35 Pakete mit Preisen**, von „AI Fashion Starter" 249 € bis „Business Growth" ab 14.990 €. Darunter: acht AI-Content-Studios (Fashion, Product, Food, Interior, Campaign, Model, Video, Subscription) mit 13 Paketen; Web (3), Film (2 + 2 Abos), Social (3 Abos), KI-Automatisierung (Chatbot, KI-Agent, CRM, Voice AI, 3 + Care), SEO (3), Hospitality (3: Website, Buchungsmaschine, QR-Karte, WhatsApp-Erinnerungen, Digital Signage, KI-Concierge), Fashion Edition, Business Growth.
 - **Beobachtung (Claude):** Das ist das Modell C („alles"), das in M03 verworfen wurde, in Paketform. Zwei Leistungsfamilien stehen weit weg vom Kern: KI-Automatisierung (Agenten, CRM, Voice) und Hospitality-Technik (Buchungsmaschine, QR, Signage). Die AI-Content-Studios (KI-generierte Bilder statt Shooting) stehen in Spannung zur Positionierung „dritte Generation Film, echte Kinokamera".
 
+### Antwort 1 (10.12.2026)
+- Pia-Alice fragt nach Claudes Vorgehen („wie würdest du es handeln") statt selbst zu sortieren.
+
+### Empfehlung Leistungsarchitektur (Claude, zur Diskussion, nicht entschieden)
+**Vier Leistungen nach außen, nicht 35 Pakete.**
+1. **Marke.** Strategie, Positionierung, Naming, Identität, Creative Direction. Geführt von Pia-Alice. Einstieg für alles andere.
+2. **Web.** Websites und digitale Erlebnisse (inkl. 3D, Interaktion). Pia-Alices Handwerk. Mit Pflege als stiller Folgeleistung (Care-Plan, nicht beworben, im Angebot).
+3. **Film & Bild.** Filmproduktion, Fotografie, Musik/Audio. Das Kollektiv (Dino, Michael, Anita). Kinokamera als Beleg.
+4. **Social.** Strategie (Pia-Alice) und Produktion (Kollektiv) als Abo. Das einzige wiederkehrende Produkt nach außen.
+
+**Intern, nicht als Produkt:** SEO (Teil jeder Website, nicht verkauft), Events und Merch (auf Anfrage, nicht auf der Seite), Hospitality-Technik (Buchung, QR, Signage: über Partner, im Angebot, nicht in der Marke).
+
+**Streichen:** KI-Automatisierung als Produkt (Agenten, CRM, Voice, Enterprise). Begründung: fremdes Handwerk, erklärungsbedürftig, zieht Vergleich mit IT-Dienstleistern, verwässert Gräfin und Rockerin. Falls je ein Kunde fragt: Partner.
+
+**KI-Content:** Weg (b), als Werkzeug im Handwerk. KI-Bilder dort, wo sie besser sind als nichts (Konzept, Moodboard, Vorschau, Serien wie die Cocktails), nie als eigenständige Paketlinie neben der Kamera. Gekennzeichnet. Die bestehende „AI Studio"-Seite läuft aus; die KI-Kompetenz wird in Marke und Film & Bild als Satz erwähnt, nicht als Shop.
+
+**Preise:** keine auf der Seite (S-010/D-010 bestehen); Einstiegsgrößen nur im Konfigurator oder Gespräch (M07).
+
+**Risiko, offen benannt:** Die 35 Pakete sind möglicherweise heutige Einnahmequellen (insbesondere Social-Abos, KI-Content). Streichen heißt verzichten oder umbenennen. Pia-Alice muss sagen, was davon tatsächlich verkauft wird.
+
