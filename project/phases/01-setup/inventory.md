@@ -63,3 +63,16 @@ Stand 10. Dezember 2026. Nur Material, das der Agentur gehört oder das sie als 
 - Facebook-Bewertungen (Text oder Screenshots)
 - Kundenfreigaben für Logos und Namen
 - Ein ausgearbeiteter Fall (Kunde, Aufgabe, Weg, Ergebnis)
+
+## Im Google Drive (Ordner „Logo", Shared Drive)
+
+Gefunden am 10. Dezember 2026, noch nicht ins Repo übernommen:
+
+| Datei | Bemerkung |
+|---|---|
+| `bandita_logo_primary.svg` / `.png` | identisch mit dem Repo-Logo |
+| `bandita_wordmark.svg` | identisch mit der Repo-Wortmarke |
+| `mark_primary.png`, `mark_pink_transparent.png`, `mark_ink_transparent.png`, `mark_cream_on_pink.png` | die Illustrations-Marke allein, in vier Farbvarianten, PNG mit Transparenz |
+| `bandita_icon_square.png` | quadratisches Icon (App, Social) |
+
+Kein Brand Guide (PDF, Dokument) im Drive auffindbar unter Brand, Guide, Kit, Style, Manual, Farben, Corporate, CI.
