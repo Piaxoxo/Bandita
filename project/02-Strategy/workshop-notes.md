@@ -270,3 +270,16 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 - **Frage von Pia-Alice:** Sollen Preise wirklich genannt werden? (Öffnet D-010/S-011 neu.)
 - **Beobachtung (Claude):** Zwei verkaufte Preise sind eine kleine, aber echte Basis: Der obere Website-Preis ist am Markt durchgegangen; der untere Social-Preis ebenfalls. Das spricht dafür, dass nicht die Höhe abschreckt, sondern die Menge und die Shop-Darstellung.
 
+### Antwort 2 (10.12.2026)
+- **Entscheidung:** Drei Ab-Preise, „mehr Preise schlecht“. S-025 / D-014.
+- **Frage:** Was der Marken-Workshop konkret beinhaltet („was muss ich machen“).
+
+### Entwurf Marken-Workshop (Claude, zur Abstimmung)
+Arbeitsname: **„Der erste Tag.“** Ein Tag mit Pia-Alice, vor Ort beim Kunden (Hotel, Lokal, Shop) oder in Wien.
+- Vorher (1 Std.): kurzer Fragebogen, Blick auf Auftritt und Wettbewerb.
+- Vormittag: Gespräch. Wer bist du, wer kauft bei dir, wer soll, was ärgert dich an deinem Auftritt. Das, was sie ohnehin mit jedem Kunden macht, nur als bezahlter, geschlossener Vorgang.
+- Mittag: Rundgang, Fotos, Eindrücke; der Blitz darf kommen.
+- Nachmittag: Positionierung in einem Satz, drei Richtungen (Bild, Ton, Idee) skizziert, Prioritäten: was zuerst, was nie.
+- Danach (2 bis 3 Tage): ein Papier, 6 bis 10 Seiten. Positionierung, Wunschkunde, drei Richtungen, Empfehlung, was es kosten würde. Der Kunde kann damit zu jeder Agentur gehen; wer bei Bandita weitermacht, bekommt den Workshop auf das Projekt angerechnet.
+- Aufwand für sie: ein Tag plus etwa ein Tag Nachbereitung. Preis: von ihr festzulegen. Claude-Einschätzung (keine Marktzahl): Tagessatz einer Strategin plus Nachbereitung liegt üblicherweise im niedrigen vierstelligen Bereich; die Anrechnung macht den Preis psychologisch leicht.
+

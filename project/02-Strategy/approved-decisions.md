@@ -38,4 +38,5 @@ Freigabe von Modul 05: 10.12.2026, „ja ok".
 | S-024 | 2026-12-10 | M06 | Schicht „Jetzt": ein kaufbarer Einstieg (Arbeitsname: Marken-Workshop mit Pia-Alice, fester Preis, Papier und Empfehlung als Ergebnis) als Türöffner; Website und Akquise müssen innerhalb weniger Monate Anfragen bringen. |
 
 Freigabe von Modul 06: 10.12.2026 (Antwort „ein paar Monate" auf die Nachfrage, kein Widerspruch zur Zusammenfassung).
+| S-025 | 2026-12-10 | M07 | Drei Ab-Preise auf der Website, sonst keine: Marken-Workshop (Festpreis), Website (ab-Preis, von Pia-Alice festzulegen), Social (ab 890 €/Monat, verkauft). Film, Marke als Projekt und alles Individuelle: auf Anfrage, unverbindlich. Keine Pakete, Tabellen, Feature-Listen. **Ersetzt S-011 teilweise.** „ja ok, mehr Preise schlecht". |
 

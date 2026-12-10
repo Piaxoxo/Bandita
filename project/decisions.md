@@ -18,6 +18,8 @@ Nur anhängen. Jede Entscheidung bekommt eine Nummer, ein Datum, die Quelle (Bri
 | D-012 | 2026-12-10 | Gespräch | Phase 1 gilt als freigegeben: Pia-Alice hat Phase 2 (Workshop) gestartet. Offene Punkte O-002/O-003 bleiben offen und laufen in Phase 2 mit. | gültig |
 | D-013 | 2026-12-10 | Briefing Phase 2 | Phase 2 läuft als interaktiver Workshop in 13 Modulen; Dokumentation in `project/02-Strategy/` (vier Dateien). Keine strategische Entscheidung ohne Freigabe. | gültig |
 
+| D-014 | 2026-12-10 | Workshop M07 | **Ersetzt D-010 teilweise:** Drei Ab-Preise dürfen öffentlich stehen (Marken-Workshop Festpreis, Website ab, Social ab 890 €/Monat). Alles Individuelle bleibt „Preis auf Anfrage, unverbindlich“; kein Paketkatalog. | gültig |
+
 ## Offene Entscheidungen (warten auf Pia-Alice)
 
 | Nr. | Thema | Frage |
