@@ -179,3 +179,6 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 5. Drei Ringe: erreichbar heute (Inhaber, DACH), kommerziell attraktiv (Mittelstand mit Marketingleitung, Gruppen), Traum (internationale Mode/Beauty/Hospitality). Ambition „beides, Wien und weltweit" wird als Ambition geführt; die Seite zeigt Weltniveau, behauptet aber keine Weltreferenzen.
 6. Wortwahl-Kandidat: „Aus Wien. Für überall." statt „Wien · Weltweit".
 
+### Korrektur (10.12.2026)
+- **Präferenz:** „Ich will keine Bedingungen so offensichtlich." Der Haltungsfilter (kein Belehren, kreative Freiheit) bleibt intern: Auswahlkriterium im Erstgespräch und im Angebot, nicht als Aussage auf der Website. Claude-Empfehlung „Ausschluss sichtbar machen" verworfen.
+

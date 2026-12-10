@@ -20,4 +20,10 @@ Freigabe von Modul 01: implizit am 10.12.2026 durch die Anweisung „geh gleich 
 | S-012 | 2026-12-10 | M03 | Positionierungssatz (Entwurf, Wortlaut in Phase 3 feinschleifbar): „Brav war gestern. Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werden wollen." + Langform laut workshop-notes. |
 
 Freigabe von Modul 03: 10.12.2026, „ja" — mit dem Zusatz, dass die Zielgruppe nicht nur Hotel und Gastro ist (siehe M04).
+| S-013 | 2026-12-10 | M04 | Kein Branchenfilter. Nenner: Marken, bei denen die Erscheinung über den Kauf entscheidet (inkl. Software mit Markenanspruch). Gastro, Hotel, Reise sind Zuhause und stärkste Referenz, nicht Grenze. |
+| S-014 | 2026-12-10 | M04 | Interner Haltungsfilter: Wunschkunden lassen machen; wer bezahlt, um zu belehren, wird nicht angenommen; kreative Freiheit ist Bedingung. **Nicht öffentlich formuliert** (auf Wunsch von Pia-Alice), sondern Kriterium in Erstgespräch und Angebot. |
+| S-015 | 2026-12-10 | M04 | Drei Ringe: erreichbar heute (inhabergeführte Marken, DACH), kommerziell attraktiv (Mittelstand mit Marketingleitung, Gruppen), Traum (internationale Mode/Beauty/Hospitality). Ambition „beide Kundentypen, Wien und weltweit" wird gezeigt, nicht behauptet. |
+| S-016 | 2026-12-10 | M04 | Wortkandidat „Aus Wien. Für überall." ersetzt „Wien · Weltweit" (Feinschliff in Phase 3). |
+
+Freigabe von Modul 04: 10.12.2026, mit der Korrektur, dass Bedingungen nicht offen auf der Website stehen.
 
