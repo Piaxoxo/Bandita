@@ -157,3 +157,10 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 - **Fakt (Portfolio, Repo):** Andre Leherb (Musik: Website, 3D, Creative Direction, Musikvideo), Philipp Plein (Mode-Kampagne), Product Shooting, Publikationen, Be Free (Hostel), Inn|Sider, Hotel & Restaurant, Restaurant-Website, Cocktails, Wiener Bar, Fine Dining, Kern, Reise-Filme (Deutschland, Portugal), Besser Reisen, Tourism Int., ANTISLOP+ (Logo, Branding, Design-KI).
 - **Beobachtung (Claude):** Das Portfolio ist tatsächlich breiter als Gastro, aber Gastro/Hotel/Reise sind mit rund der Hälfte der Stationen der Schwerpunkt. Die Frage ist nicht „Gastro oder nicht", sondern ob Bandita eine Branchen-Spezialistin mit Ausflügen ist oder eine Typ-Spezialistin (ein Kundentyp über Branchen hinweg). Hypothese: Der gemeinsame Nenner ihrer Kunden ist nicht die Branche, sondern dass das Produkt sinnlich ist und über das Auge verkauft wird (Essen, Räume, Gesichter, Musik, Mode, Beauty). Zu prüfen.
 
+### Antwort 2 (10.12.2026)
+- **Fakt:** Es gab auch Branding für eine Software (ANTISLOP+ im Portfolio: Logo, Branding, Design-KI). Der Nenner „nur Sinnliches" ist damit nicht hart; Software mit Markenauftritt gehört dazu.
+- **Präferenz:** „Ich liebe alle Kunden, die stressigen, die gechillten." Aber: kreative Freiheit ist ihr wichtig.
+- **Ausschluss (klar):** „Jemand, der mich bezahlt, um mich zu belehren." Der Kunde, der die Agentur kauft und dann selbst Creative Director spielt.
+- **Beobachtung (Claude):** Die Grenze verläuft nicht entlang der Branche, sondern entlang des Vertrauens. Wunschkunde ist, wer Bandita holt, weil er es selbst nicht kann oder will, und dann machen lässt. Der Nenner lautet damit eher: Marken, bei denen Erscheinung über den Kauf entscheidet (das schließt Software mit Markenanspruch ein), geführt von Menschen, die kreative Führung abgeben. Das ist ein Haltungs-Filter, keine Branchenliste.
+- **Empfehlung (Kandidat):** Der Ausschluss ist nicht nur Filter, sondern Positionierung. Eine Agentur, die auf der Website sagt, wen sie nicht will, wirkt teuer und selbstbewusst (Gräfin). Dosierung in M10.
+
