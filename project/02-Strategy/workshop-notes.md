@@ -264,3 +264,9 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 - Heute: rund 35 Katalogpreise öffentlich (249 € bis ab 14.990 €, Abos 490 bis 4.990 €/Monat). Verkauft: Web, Social, Film. Preise werden als abschreckend empfunden (Aussage, nicht gemessen). D-010/S-010: künftig keine öffentlichen Preise außer im Konfigurator; „Preis auf Anfrage, unverbindlich".
 - Keine Kostenbasis, keine Stundensätze, keine Marge bekannt. Jede Preisempfehlung in diesem Modul ist Claudes Einschätzung, keine Marktdatenerhebung; sie wird als solche gekennzeichnet.
 
+### Antwort 1 (10.12.2026)
+- **Fakt:** Die Katalogpreise wurden von Pia-Alice mit KI-Hilfe (ChatGPT und Claude) erstellt, nicht aus Kosten oder Markt abgeleitet.
+- **Fakt (verkauft):** Andre Leherb zahlt 890 €/Monat Social Media und hat 8.990 € für die Website bezahlt (entspricht „Social Start" und „Website Signature" aus dem Katalog).
+- **Frage von Pia-Alice:** Sollen Preise wirklich genannt werden? (Öffnet D-010/S-011 neu.)
+- **Beobachtung (Claude):** Zwei verkaufte Preise sind eine kleine, aber echte Basis: Der obere Website-Preis ist am Markt durchgegangen; der untere Social-Preis ebenfalls. Das spricht dafür, dass nicht die Höhe abschreckt, sondern die Menge und die Shop-Darstellung.
+
