@@ -22,6 +22,8 @@ Nur anhängen. Jede Entscheidung bekommt eine Nummer, ein Datum, die Quelle (Bri
 
 | D-015 | 2026-12-10 | Phase 2 | Markenstrategie freigegeben (implizit: Start von Phase 3 „use the approved brand strategy“); gespeichert als `project/02-Strategy/brand-strategy.md`. Phase 2 abgeschlossen. Bündelung der Phasen 3–5 nicht entschieden; Phase 3 läuft als eigene Phase. | gültig |
 
+| D-016 | 2026-12-10 | Phase 3 | Website-Texte DE/EN (Entwurf 1 inkl. Kapitel „Warum Bandita“) freigegeben („jaja passt“). Motto-Platzierung Variante A: Manifest als Kapitel der Startseite, Motto am Ende, einmal. „Italienischer Vater“ bleibt. Platzhalter werden mit Fakten gefüllt, sobald sie vorliegen (F-003/004/007/009/011–013). Phase 3 abgeschlossen, Phase 4 gestartet. | gültig |
+
 ## Offene Entscheidungen (warten auf Pia-Alice)
 
 | Nr. | Thema | Frage |
