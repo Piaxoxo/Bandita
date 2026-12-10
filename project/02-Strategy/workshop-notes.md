@@ -325,3 +325,16 @@ Arbeitsname: **„Der erste Tag.“** Ein Tag mit Pia-Alice, vor Ort beim Kunden
 - **Was Menschen fühlen sollen:** gesehen (die Strategin hat zugehört), ein bisschen aufgeregt (hier passiert was), sicher (das Haus kann es), nie belehrt.
 - **Was Bandita nicht ist:** nicht hip, nicht verrückt, nicht laut um der Lautstärke willen, nicht niedlich, nicht Start-up, nicht Agentur-Jargon, nicht demütig, nicht beliebig.
 
+### Antwort 1 (10.12.2026)
+- **Korrektur (ersetzt „schimpft auch mal“ aus S-004):** „Bandita schimpft nicht, das hat sie nicht nötig. Sie ist dekadent, arrogant, aber weiß, was sie liefert.“
+- **Humor:** frech (ein Spruch pro Seite, der sitzt).
+- **Beobachtung (Claude):** Arroganz mit Deckung. Der Unterschied zur hohlen Arroganz ist die Lieferung; die Website muss die Deckung zeigen (Arbeiten, Leute, Herkunft), sonst kippt der Ton. Frech ja, aber von oben, nicht von unten: Die Gräfin macht den Witz, nicht die Praktikantin.
+
+## Modul 09 · Zusammenfassung (zur Freigabe)
+1. Bild: die elegante, dekadente Gräfin und die Rockerin.
+2. Archetypen: primär Rebellin, sekundär Herrscherin. Nicht Narr, Jedermann, Magier.
+3. Haltung: dekadent, arrogant, mit Deckung: sie weiß, was sie liefert. Sie schimpft nicht, sie hat es nicht nötig. (Ersetzt den Teil „schimpft auch mal“ in S-004.)
+4. Humor: frech. Ein Spruch pro Seite, der sitzt; von oben, nicht von unten.
+5. Gefühl beim Gegenüber: gesehen, aufgeregt, sicher, nie belehrt.
+6. Nicht: hip, verrückt, laut um der Lautstärke willen, niedlich, Start-up, Agentur-Jargon, demütig, beliebig.
+
