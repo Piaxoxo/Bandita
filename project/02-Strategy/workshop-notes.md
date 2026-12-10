@@ -398,3 +398,18 @@ Gegenteil-Prinzip: Jede Station des Erlebnisses ist die Antwort auf einen der dr
 9. Danach: 30 Tage Nachsorge, dann Pflege oder Abo; Anruf nach drei Monaten.
 10. Signatur-Momente (Kandidaten, in Phase 3/4 auszuarbeiten): handgeschriebene Positionierungskarte; Übergabetag als Premiere; jährliche Kundennacht.
 
+## Modul 12 · Website-Strategie
+
+### Vorlage (Claude, zur Abstimmung)
+**Ziele, in Rangfolge (Vorschlag):** 1. Anfragen (Erstgespräch, Workshop) innerhalb der nächsten Monate. 2. Beweis: Arbeiten, Leute, Herkunft (Deckung für die Arroganz). 3. Unvergesslichkeit (S-007). 4. Internationale Glaubwürdigkeit (englische Stimme). Nachrangig: Recruiting, Bildungsinhalte, digitale Produkte.
+**Prüfstein (S-007):** Jede Interaktion muss sich nacherzählen lassen („da war diese Seite, wo…“). Was das nicht besteht, fliegt.
+**Balance Kunst/Geschäft:** Die Seite ist in zehn Sekunden verständlich (wer, was, wie anfragen) und in zwei Minuten unvergesslich. Erst Verständnis, dann Erlebnis; nie umgekehrt.
+**Zwei Versionen:** (A) Erstversion in rund acht Wochen: Startseite, vier Leistungsseiten (Marke, Web, Film & Bild, Social), Arbeiten, Leute, Der erste Tag, Anfrage (drei Fragen + Terminbuchung), Englisch. Ein Signatur-Moment, nicht sieben. (B) Signatur-Version danach: die volle Kreativdirektion (Phase 4), 3D, Installation. Die Erstversion ist kein Provisorium, sondern Stufe 1 derselben Seite.
+**Unkonventionelle Funktionen (Kandidaten):**
+- „Drei Fragen“: die Anfrage als Gespräch statt Formular, mit Terminwahl am Ende.
+- „Beweisstücke“: das Portfolio als nummeriertes Archiv (M-Konzept „Die Nacht“ / „Beute“).
+- „Der erste Tag“ als buchbares Produkt mit Kalender.
+- „Die Nacht“: Startseite als Nacht von 22 bis 6 Uhr, Uhr läuft, Himmel wird pink (Konzeptkandidat aus docs/).
+- „Das Kollektiv“: Leute mit Vergangenheit als Steckbriefe.
+- Nicht empfohlen: KI-Spielereien, die Ergebnisse versprechen (Magier-Archetyp); Dauer-3D ohne Erzählung.
+

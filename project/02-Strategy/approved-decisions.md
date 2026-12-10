@@ -57,4 +57,9 @@ Freigabe von Modul 09: 10.12.2026, „freigeben“.
 | S-035 | 2026-12-10 | M10 | Englische Seite als eigene Stimme, keine Übersetzung; Deutsch Quellsprache. Regeln: keine Ausrufezeichen, keine Rechtfertigung, keine Adjektiv-Reihen, ein Spruch pro Seite. |
 
 Freigabe von Modul 10: 10.12.2026, „yes“.
+| S-036 | 2026-12-10 | M11 | Weg des Kunden: Anfrage (drei Fragen, Rückruf, Antwort binnen eines Werktags von Pia-Alice), Erstgespräch 30 Min. kostenlos immer online (endet mit Workshop/Projekt/„ihr braucht uns nicht“), Der erste Tag 800 €, Angebot auf einer Seite mit Strategie als Position, Kick-off mit Kollektiv. |
+| S-037 | 2026-12-10 | M11 | Prozess: eine Ansprechpartnerin, wöchentlicher Stand in drei Sätzen, Blitz früh zeigen; Präsentation zwei Richtungen mit Empfehlung; Übergabetag; 30 Tage Nachsorge; Anruf nach drei Monaten. |
+| S-038 | 2026-12-10 | M11 | Signatur-Momente als Kandidaten (Phase 3/4): handgeschriebene Positionierungskarte, Übergabetag als Premiere, jährliche Kundennacht. |
+
+Freigabe von Modul 11: 10.12.2026, „ja perfekt“.
 
