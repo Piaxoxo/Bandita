@@ -233,6 +233,22 @@ Pia-Alice hat drei Bildschirmaufnahmen von Pinterest geschickt: „Das sind Effe
 
 Gemeinsamer Nenner der drei Referenzen: **ein echtes 3D-Objekt vor echter Typografie, in Bewegung, mit Tiefe; Übergänge waagrecht; ein Element bleibt, der Rest wechselt.** Das ist genau „Seide und Glas“. Nicht gewünscht sind laut Referenzen: flache Parallax-Bilder, Scroll-Snapping, Karten-Raster ohne Tiefe.
 
+### Rückmeldung der Kundin zur Übersetzung (10. Dezember 2026, nach D-018)
+
+Pia-Alice: Honey Lab „was anderes als das Logo vielleicht“; Sculpture Gallery „toll“; Kiwiously „wirklich für Leistungen, oder mit unseren Cocktails, um zu zeigen, wie Bar-Websites durchsehen“.
+
+**Kiwiously wird zum Schaustück.** Die Kundin hat recht: Der Effekt zeigt am stärksten, was Bandita *kann*, nicht was Bandita *anbietet*. Kapitel 03 „Serie“ wird deshalb das Schaustück „Die Bar“: die vier Cocktails aus der Ombra-Serie (`public/cocktails/chai, onyx, pumpkin, truffle.webp`, KI-generiert, als solche gekennzeichnet) als fiktive Bar-Website im Kiwiously-Prinzip. Jeder Cocktail färbt die ganze Seite um (Chai Gold, Onyx Schwarz-Violett, Pumpkin Koralle, Truffle Braun-Rosé), die Headline läuft waagrecht zum nächsten Cocktail, Zutaten fliegen als 3D-Objekte herein. Überschrift des Kapitels in Bandita-Stimme: „So sieht eine Bar aus, wenn wir sie bauen.“ Kein erfundener Kunde, kein erfundener Name: Das Schaustück heißt, was es ist. Die Leistungen (Marke, Web, Film und Bild, Social) ziehen in Kapitel 02 „Am Set“ (Creme, Seide) und bekommen den Farbwechsel je Leistung nur leise: Das Seidenband wechselt die Farbe, nicht das ganze Kapitel.
+
+**Honey Lab ohne Medaillon.** Die Biene funktioniert, weil sie lebt, einen Weg hat und landet. Ein Medaillon fliegt nicht, es hängt. Drei Kandidaten für das Objekt, das im Titel bleibt, während die Welt dahinter wechselt:
+
+| Kandidat | Dafür | Dagegen |
+|---|---|---|
+| **Das Seidenband** (Empfehlung) | Ist ohnehin das Element, das alle Kapitel verbindet; kann fliegen, sich winden, um ein Wort legen und *landen* (es bindet sich am Ende um „gestern“). Gehört nur Bandita, kein Klischee. Als 3D-Objekt aus Grundformen baubar, kein Tripo nötig. | Abstrakt; weniger „Figur“ als die Biene. |
+| Die Kinokamera (`kinokamera.glb`) | Vorhanden, erzählt Film und Bild, dreht sich schön. | Sagt „Filmproduktion“, nicht „Agentur für alles“; schwer, am Ende sinnvoll zu landen. |
+| Ein Cocktailglas aus Glas | Passt zu den dunklen Glaskapiteln, landet natürlich (auf einem Tisch). | Riecht nach Gastro, und die Kundin will nicht nur Hotel und Gastro (S-Workshop M04). Besser im Schaustück aufgehoben. |
+
+Das Medaillon bleibt in Kapitel 01 als Signatur-Moment (zeichnet sich in Licht), aber es fliegt nicht. Es hängt an der Seite, das Band fliegt vorbei und nimmt die Welt dahinter mit.
+
 Hinweis für Phase 5: Die Referenzen sind Videos (After Effects oder gerenderte Mockups), keine echten Websites. Im Web bauen wir dieselben Bewegungen in Echtzeit: das kostet Rechenleistung, also gibt es pro Kapitel eine volle Fassung (Desktop, starke Geräte) und eine reduzierte (Handy, schwache Geräte, reduzierte Bewegung).
 
 ### Was wir dafür brauchen (3D-Objekte)
@@ -250,9 +266,9 @@ Mehr brauchen wir nicht. Zu viele Objekte machen die Seite zum Spielzeugladen; d
 
 | Kapitel | Scroll (passiert von allein) | Interaktion (passiert durch den Besucher) |
 |---|---|---|
-| 01 Titel (Ink) | Medaillon dreht sich aus dem Dunkel in den Raum, Linien leuchten nacheinander in Pink auf („zeichnet sich“); Headline steht als echter Text dahinter. Beim Scrollen bleibt das Medaillon, die Welt dahinter schiebt sich waagrecht weiter, am Ende landet es auf dem Wort „gestern“ (Honey-Lab-Prinzip). | Zeiger kippt das Medaillon (max. 12°), Licht wandert; am Handy per Gyroskop oder Berührung. |
-| 02 Am Set (Creme) | Seidenband läuft in Pink durch das Kapitel, Fotos schieben sich asymmetrisch ein; Headline durch Maske. | Hover auf Foto: Pink-Objekt im Foto färbt sich (Lichtwechsel). |
-| 03 Leistungen (Ink, dann Farbe je Leistung) | Pinnt für vier Bildschirme. Je Leistung färbt sich das ganze Kapitel um (Pink, Teal, Koralle, Gelb), die Headline läuft waagrecht weiter, das Objekt der Leistung fliegt herein (Kiwi-Prinzip). | Pfeile, Wischen, Tastatur wechseln die Leistung; Hover auf das Objekt hebt es an. Klick öffnet die Leistung. |
+| 01 Titel (Ink) | Medaillon dreht sich aus dem Dunkel in den Raum, Linien leuchten nacheinander in Pink auf („zeichnet sich“); Headline steht als echter Text dahinter. Beim Scrollen bleibt das Band (oder das von der Kundin gewählte Objekt, siehe Rückmeldung) im Bild, die Welt dahinter schiebt sich waagrecht weiter, am Ende legt sich das Band um das Wort „gestern“ (Honey-Lab-Prinzip). | Zeiger kippt das Medaillon (max. 12°), Licht wandert; am Handy per Gyroskop oder Berührung. |
+| 02 Am Set / Leistungen (Creme) | Pinnt für vier Bildschirme, eine Leistung je Bildschirm. Das Seidenband wechselt je Leistung die Farbe (Pink, Teal, Koralle, Gelb), Fotos schieben sich asymmetrisch ein, Headline durch Maske. | Pfeile, Wischen, Tastatur; Hover auf Foto: Pink-Objekt im Foto färbt sich. Klick öffnet die Leistung. |
+| 03 Schaustück „Die Bar“ (Farbe je Cocktail) | Kiwiously-Prinzip mit den vier Ombra-Cocktails: Die ganze Seite färbt sich je Cocktail um, die Headline läuft waagrecht weiter, Zutaten fliegen als 3D-Objekte herein. Gekennzeichnet als Schaustück mit KI-Bildern. | Pfeile, Wischen, Tastatur wechseln den Cocktail; Hover auf das Glas kippt es. Klick führt zu Leistung Web. |
 | 04 Haltung / Manifest (Creme) | Zeilen erscheinen im Takt des Scrollens, Motto am Ende groß. | Keine; Lesen ist die Interaktion. |
 | 05 Das Haus / Beweisstücke (Ink) | Bogen aus fünf Glaskarten (Sculpture-Gallery-Prinzip) fährt beim Scrollen hinein, Kamera nähert sich, der Saal dahinter bleibt unscharf. | Pfeile, Tastatur, Wischen rücken den Bogen weiter, die Mitte wächst, Titel und Punkte wechseln; Klick öffnet das Beweisstück (Archivseite). |
 | 06 Der erste Tag (Creme) | Preis und Ablauf in drei Schritten, Seidenband bindet sie. | Buchen-Button; Formular, nie Mail-Fenster. |
