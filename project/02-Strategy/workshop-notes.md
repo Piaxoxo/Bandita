@@ -249,3 +249,8 @@ Kurzform: **Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werd
 5. KI-Kompetenz (zwei Personen) bleibt im Handwerk, nicht als Produkt (S-020 bestätigt).
 6. Offen: Kapazitätszahlen (werden in M07 für Mindestbudgets gebraucht); Beschäftigungsform der zusätzlichen Teammitglieder (für Nennung auf der Website, Phase 3).
 
+### Antwort 3 (10.12.2026) · vertraulich (Geschäftslage, nicht öffentlich)
+- **Fakt:** Aktuell kein einziger laufender Auftrag außer Social Media für Andre Leherb.
+- **Beobachtung (Claude):** Das ändert die Dringlichkeit, nicht das Zielmodell. Das Drei-Schichten-Modell ist das Ziel; davor braucht es eine Schicht „Jetzt": Anfragen in den nächsten Wochen, nicht erst nach einem zehnphasigen Relaunch. Konsequenzen: (1) Die Website braucht einen niedrigschwelligen, aber nicht billigen Einstieg (z. B. bezahlter Marken-Workshop als erster Schritt), damit Interessenten einen ersten Kauf machen können. (2) Die Phasen 3 bis 8 sollten komprimiert werden; ein Relaunch, der Monate dauert, hilft bei einem Auftrag nicht. (3) Akquise läuft parallel zur Website: Netzwerk (Vater, Hospitality-Kontakte), bestehende Kunden (Leherb) als Referenz, Direktansprache in Ring 1.
+- **Risiko:** Mit einem Auftrag ist „Luxus, wenige Kunden" kurzfristig gefährlich, wenn es zu Preisen führt, die niemand zahlt. Mindestbudgets (M07) müssen zur Lage passen: hoch genug für die Marke, niedrig genug für einen ersten Abschluss. Staffelung statt Hürde.
+
