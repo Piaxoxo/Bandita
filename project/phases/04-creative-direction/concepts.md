@@ -1,0 +1,192 @@
+# Phase 4 · Kreativdirektion · Drei Konzepte
+
+Entwurf 1 · 10. Dezember 2026 · Grundlage: `brand-strategy.md`, `content-de.md`, Markenanalyse Phase 1. Universum: Luxury Fashion Editorial × Immersive 3D × Digital Couture.
+
+**Markenkonstanten in allen drei Konzepten** (nicht verhandelbar): Original-Logo und Wortmarke · Bodoni Moda (Display) · Inter (Text) · die Linien-Illustration · exakte Farbwerte:
+
+| Name | Wert | Herkunft |
+|---|---|---|
+| Creme | `#FCF6EC` | Brand Guide, über das Repo übernommen |
+| Pink | `#FB003F` | Brand Guide |
+| Ink | `#1A1216` | Brand Guide |
+| Koralle | `#FF8A5B` | Brand Guide |
+| Gelb | `#FFC23D` | Brand Guide |
+| Teal | `#5FC9BC` | Brand Guide |
+| Rosé | `#FF5C9E` | Brand Guide |
+| Dunkelrosé | `#9E3050` | Logo-Untertitel |
+
+Hinweis: Der Brand Guide liegt mir weiterhin nicht als Datei vor (F-001). Die Werte sind die, die beim ersten Bau der Seite aus dem Guide übernommen wurden. Keine Näherungen, keine Abweichungen.
+
+**Gemeinsame Verbote** (aus deinem Briefing): kein Start-up-Look, keine abgerundeten Kartengitter, kein Glassmorphism-UI, keine schwebenden Blobs, keine generischen Verläufe, kein Cyberpunk, keine Agentur-Vorlage, keine Stockfotos.
+
+**Gemeinsame Signatur-Momente** (Strategie S-041): Die Banditin zeichnet sich (Startseite), Dein Name in Bodoni (Drei Fragen). Jedes Konzept interpretiert beide auf seine Art.
+
+Vorschau-Bilder: `previews/A-desktop.png`, `previews/A-mobile.png` usw. Es sind statische Kompositionen, gebaut aus den echten Markenfarben, Schriften und euren eigenen Fotos; 3D ist darin als Fläche angedeutet, nicht gerendert.
+
+---
+
+## Konzept A · Sculptural Couture
+
+**Ein Satz.** Die Seite ist eine Skulptur aus Stoff, Licht und Schrift, aufgestellt in einem weißen Raum, und man geht beim Scrollen um sie herum.
+
+### Moodboard-Richtung
+Haute-Couture-Ateliers, nicht Laufstege. Ein einzelnes Kleid auf einer Büste im leeren Raum. Fotografien von Stoff im Wind, in Schwarzweiß, mit einem Objekt in Pink. Marmor, polierter Beton, Seide, Papier. Skulpturengärten, Museumsarchitektur, lange Schatten. Keine Models, keine Gesichter im ersten Bildschirm: das Objekt ist der Star.
+
+### Typografie-System
+- **Display:** Bodoni Moda, optische Größe 96, Gewicht 400 bis 500, aufrecht. Überschriften 12 bis 18 vw, oft über zwei Zeilen gebrochen, Zeilenabstand 0,82. Negative Laufweite minus 0,03 em. Ein Wort darf aus dem Bildschirm laufen.
+- **Zweite Zeile (Rockerin):** Bodoni Moda kursiv, 2 bis 3 vw, in Pink.
+- **Text:** Inter 400, 16 bis 18 px, Zeilenabstand 1,6, maximal 60 Zeichen pro Zeile.
+- **Beschriftung:** Inter 500, 10 bis 11 px, Versalien, Sperrung 0,3 em, in Ink 60 %.
+- **Nummern:** Bodoni Moda als Kapitelnummern, Dunkelrosé.
+
+### Farbverteilung
+Creme 70 % · Ink 20 % · Pink 8 % · Rest 2 %. Pink ist nie Fläche, sondern immer Material: die Skulptur, eine Linie, ein Wort. Koralle, Gelb, Teal, Rosé tauchen nur als Lichtreflexe auf der Skulptur auf, nie als Flächen. Dunkle Kapitel (Beweisstücke) kehren das Verhältnis um: Ink 70 %, Creme 20 %, Pink 10 %.
+
+### Raster und Layout
+12 Spalten, 24 px Bund, Außenrand 40 px (Desktop) / 20 px (Handy). Asymmetrie als Regel: Text beginnt in Spalte 1 oder 7, nie zentriert. Jeder Bildschirm hat eine Leerfläche von mindestens 40 %, in der nur die Skulptur steht. Hairlines in Ink 15 % trennen Kapitel; keine Rahmen, keine Karten, keine Schatten unter Flächen. Bilder sind Fenster: harte Kanten, kein Radius.
+
+### Material und Licht
+- **Die Skulptur:** eine mehrere Meter lange Seidenbahn in Pink `#FB003F`, Sheen in Rosé `#FF5C9E`, Clearcoat, die sich zu einer Figur faltet, mal Kleid, mal Welle, mal Buchstabe. Echtzeit-3D (R3F), physikalisches Material, Seide, nicht Glas.
+- **Der Raum:** Creme-Boden mit weichem Kontaktschatten, keine Wände, Studio-Licht aus drei Panels (warm von oben, kühl von rechts, Rosé als Kante von links).
+- **Polierte Flächen:** die Nummern und die Wortmarke in Kapitelüberschriften als poliertes Ink-Metall, nur in dunklen Kapiteln.
+
+### Fotografie-Richtung
+Schwarzweiß, hoher Kontrast, Korn. Ein einziges Objekt pro Bild, viel Luft. Menschen von der Seite oder von hinten, nie frontal lächelnd. Set-Fotos (Kamera, Rig) als Stillleben inszeniert. Das Porträt von Pia-Alice in Schwarzweiß, nur das Plakat hinter ihr bleibt pink (Colour-Key auf `#FB003F`). Neue Produktion nötig: eine Stoffstrecke (Seide, Wind, Studio), sechs bis acht Bilder.
+
+### 3D-Artdirektion
+- Ein Objekt, die Seidenskulptur, die ganze Seite lang. Sie ist Hero, Trenner, Cursor-Reaktion und Übergang zugleich.
+- Form-Wechsel per Scroll: Welle (Start) → Kleid (Marke) → Band (Web) → Vorhang (Film & Bild) → Schleife (Social) → aufgelöst in Partikel (Drei Fragen).
+- Die Banditin zeichnet sich: Die Linien-Illustration wird als Linie aus Seide gezogen, dreidimensional, dann flach.
+- Dein Name in Bodoni: der getippte Name wird als Relief in die Seidenfläche geprägt.
+- Handy: dieselbe Skulptur, halbe Auflösung, ohne Clearcoat, ohne Backside; alte Geräte: vorgerenderte Bildsequenz der sechs Formen.
+
+### Bewegungsprinzipien
+- Kamera-Choreografie: eine langsame Umrundung der Skulptur über die ganze Seite, 180 Grad, scrollgetrieben. Kapitel sind Standpunkte der Umrundung.
+- Easing: lang, teuer. Nichts unter 800 ms. Expo-out für Erscheinen, Power-2 für Kamera.
+- Schrift erscheint durch Maske (von unten), nie durch Fade allein.
+- Übergänge: die Skulptur falten sich um, die Seite folgt. Kein Schnitt, kein Weißblitz.
+- Hover: Seide reagiert auf den Zeiger wie Stoff auf Luft (Verformung, kein Leuchten).
+- Reduced motion: statische Renderings der sechs Formen, Schrift ohne Maske.
+
+### Desktop-Startseite (Komposition)
+Oben links Masthead klein (Wortmarke 2,5 vw). Rechts die Skulptur, dreiviertel des Bildschirms hoch, über den rechten Rand hinaus. Links unten „Brav war gestern." in 14 vw, zwei Zeilen, das „gestern." läuft unter die Skulptur. Darunter die Rockerin-Zeile in Pink kursiv und der Link „Drei Fragen →". Kapitelzeile oben rechts: „01 Titel" in Dunkelrosé. Leerfläche: die Mitte.
+
+### Handy-Interpretation
+Skulptur oben, Vollbreite, 55 % der Höhe. Headline darunter in 20 vw, drei Zeilen. Rockerin-Zeile, dann der Link. Die Umrundung wird zu einem Kippen (Gyroskop) plus Scroll-Form-Wechsel. Negativraum bleibt: zwischen Skulptur und Text eine ganze Daumenlänge Luft.
+
+---
+
+## Konzept B · The Art of Desire
+
+**Ein Satz.** Die Seite ist eine dunkle Galerie um Mitternacht, in der ein einziges Objekt aus rosa Glas im Licht steht, und alles, was man will, ist näher heranzugehen.
+
+### Moodboard-Richtung
+Verlangen als Nähe: Makroaufnahmen von Glas, Kondenswasser, Lippen, Seide, Kristall. Eure Cocktail-Poster als Ton. Museen bei Nacht, ein Spot auf einem Exponat. Parfümkampagnen der neunziger Jahre, ohne Kitsch. Schwarz, das nicht schwarz ist, sondern tiefes Ink mit warmem Rand. Kerzenlicht, Blattgold, Rauch.
+
+### Typografie-System
+- **Display:** Bodoni Moda kursiv, Gewicht 500, optische Größe 96. Überschriften 10 bis 16 vw, meist eine Zeile, zentriert oder leicht rechts der Mitte. Zeilenabstand 0,9.
+- **Zweite Zeile:** Bodoni Moda aufrecht, 1,8 vw, Creme 80 %.
+- **Text:** Inter 300, 17 px, Creme 70 % auf Ink, Zeilenabstand 1,7, maximal 55 Zeichen.
+- **Beschriftung:** Inter 500, 10 px, Versalien, Sperrung 0,42 em, Creme 50 %.
+- **Zahlen und Preise:** Bodoni Moda aufrecht, Rosé.
+
+### Farbverteilung
+Ink 75 % · Creme 12 % (Schrift) · Pink 10 % (Glas, Licht) · Rosé 3 % (Kanten). Die Sekundärfarben sind Lichtfarben: Koralle als Kerzenlicht, Gelb als Blattgold-Reflex, Teal nur als Kontrast in einem einzigen Kapitel (Beweisstücke-Hover). Keine hellen Kapitel; die Seite bleibt dunkel bis zum Kontakt, der in Pink `#FB003F` explodiert.
+
+### Raster und Layout
+Ein Zentrum. Kompositionen wie Altäre: Objekt in der Mitte, Schrift darüber oder darunter, Beschriftung an den Rändern. 8-Spalten-Raster für Textseiten, Außenrand 64 px (Desktop) / 24 px (Handy). Negativraum ist Dunkelheit: mindestens 50 % jedes Bildschirms bleibt schwarz. Keine Linien, keine Rahmen; Trennung nur durch Licht. Bilder stehen frei auf Ink, nie in Kästen.
+
+### Material und Licht
+- **Das Glas:** ein Objekt aus rosa Glas, Farbe `#FB003F` mit Transmission, Dicke, Dispersion (Farbsäume), IOR 1,45, auf Ink. Es bricht, was hinter ihm liegt: Schrift, Film, Licht. Wechselt die Form pro Kapitel (Kugel → Buchstabe → Fläche → Scherbe).
+- **Licht:** ein Spot, warm, von oben links; ein Rim in Rosé von hinten; ein Kerzenflackern (Koralle) am unteren Rand in ruhigen Kapiteln. Körnung über allem, 6 %.
+- **Polierte Flächen:** der Boden als dunkler Spiegel (nur Desktop), in dem das Glas sich spiegelt.
+
+### Fotografie-Richtung
+Farbe, warm, dunkel. Makro und Nähe. Cocktails, Gläser, Hände, Stoff, Haut, Licht auf Metall. Food und Räume wie in euren Postern. Menschen im Halbschatten, ein Auge im Licht. Das Porträt von Pia-Alice in Farbe, mit dem Pink des Plakats als einzigem gesättigten Ton. Neue Produktion: eine Makro-Strecke Glas und Licht, zehn Bilder; Film 16:9 1080p mit langsamer Fahrt auf ein Objekt.
+
+### 3D-Artdirektion
+- Das Glasobjekt als einziges 3D-Element, eine Transmissions-Pass pro Frame, Auflösung 1024 (Desktop), 512 (Handy).
+- Die Banditin zeichnet sich: die Linie der Illustration wird als Lichtspur gezogen, die sich im Glas bricht.
+- Dein Name in Bodoni: der Name steht hinter dem Glas und wird beim Tippen durch es hindurch gebrochen und verzerrt, bis man die Maus bewegt und er klar wird.
+- Handy: Glas ohne Transmission (lackiertes Rosé mit Clearcoat), Spiegelboden entfällt; alte Geräte: Film des Glases (Loop) als Hintergrund.
+
+### Bewegungsprinzipien
+- Kamera: eine Annäherung. Die Seite beginnt weit weg und kommt über die Kapitel immer näher an das Glas heran, bis das Glas im letzten Kapitel das Bild füllt und pink wird: Kontakt.
+- Easing: sehr langsam, Cinema. Dolly in 1,5 bis 3 Sekunden, Scroll-Scrub mit 1 Sekunde Nachlauf.
+- Licht bewegt sich, nicht Objekte: Hover ist ein Lichtwechsel.
+- Übergänge: Dunkelheit. Ein Kapitel wird schwarz, das nächste leuchtet auf. Kein Scrollen über Kanten.
+- Reduced motion: Glas als Standbild, Licht statisch, Körnung bleibt.
+
+### Desktop-Startseite (Komposition)
+Schwarz. Mitte: das Glasobjekt als Kugel, 40 % der Höhe, auf dem Spiegelboden. Dahinter, in 12 vw kursiv, „Brav war gestern.", die Mitte des Satzes bricht sich im Glas. Oben Masthead klein, Creme 60 %. Unten links die Rockerin-Zeile in Creme, unten rechts „Drei Fragen →" in Rosé. Kerzenlicht in Koralle am unteren Bildrand.
+
+### Handy-Interpretation
+Glas kleiner, oberes Drittel. Headline darunter, 18 vw kursiv, zwei Zeilen, das zweite Wort hinter dem Glas. Lichtwechsel per Gyroskop statt Maus. Spiegelboden weg. Die Annäherung bleibt, aber in drei Stufen statt stufenlos.
+
+---
+
+## Konzept C · The Living Magazine
+
+**Ein Satz.** Die Seite ist eine Ausgabe eines Modemagazins, das lebt: Die Seiten blättern sich beim Scrollen, Bilder atmen, Überschriften setzen sich vor deinen Augen, und die Figur auf dem Cover zeichnet sich selbst.
+
+### Moodboard-Richtung
+Unabhängige Modemagazine, nicht Vogue selbst: große Ränder, riesige Serifen, Fotos, die über den Falz laufen, Bildunterschriften in Versalien, Seitenzahlen. Papier als Material: Creme, Korn, Druckkante. Schwarzweißstrecken neben einer einzigen Farbstrecke in Pink. Das Cover als Ereignis.
+
+### Typografie-System
+- **Masthead:** die Wortmarke BANDITA, 8 bis 10 vw, Creme-Hintergrund, Hairlines darüber und darunter wie ein Impressum.
+- **Display:** Bodoni Moda 500 aufrecht für Titel, kursiv für Zwischenzeilen. Titel 9 bis 13 vw, zwei bis drei Zeilen, linksbündig, Zeilenabstand 0,88.
+- **Text:** Inter 400, 16 px, zweispaltig ab 1024 px, Zeilenabstand 1,65, Initial in Bodoni 4 em am Kapitelanfang.
+- **Bildunterschriften:** Inter 500, 10 px, Versalien, Sperrung 0,3 em, Ink 50 %.
+- **Seitenzahlen und Kapitelnummern:** Bodoni Moda, Kapitelfarbe.
+
+### Farbverteilung
+Creme 65 % · Ink 25 % · Pink 6 % · Kapitelfarben 4 %. Jedes Kapitel hat eine Farbe aus dem Guide als Nummer und Hairline: 01 Pink, 02 Koralle, 03 Gelb, 04 Teal, 05 Rosé, 06 Pink. Eine einzige Strecke pro Ausgabe ist vollflächig farbig (Beweisstücke auf Ink, Kontakt auf Pink). Papier bleibt Papier.
+
+### Raster und Layout
+Magazin-Raster: 12 Spalten, aber die Bilder springen über den Falz: 7 + 5, 8 + 4, nie 6 + 6. Außenrand 48 px wie ein Beschnitt. Weißraum als Luxus: Doppelseiten, auf denen nur ein Satz steht. Bildunterschriften unter jedem Bild, Seitenzahlen unten außen. Keine Karten; Bilder haben Papierkante (1 px Ink 10 %), keinen Radius, keinen Schatten.
+
+### Material und Licht
+- **Papier:** Creme mit Korn (4 %), eine kaum sichtbare Vignette an den Rändern wie bei einer aufgeschlagenen Seite. Beim Blättern wirft die Seite einen weichen Schatten auf die nächste.
+- **Das Band:** die Seidenbahn in Pink als einziges 3D-Objekt, lose zwischen den Seiten, wie ein Lesezeichen. Seide, Sheen Rosé, kein Glas.
+- **Licht:** flach, Tageslicht, Atelierfenster. Keine Spots. In der Ink-Strecke (Beweisstücke) kippt es zu Galerielicht.
+
+### Fotografie-Richtung
+Editorial: Schwarzweiß mit Korn für Set und Leute, Farbe nur für die Cocktail-Strecke und ein Titelbild. Menschen in Bewegung, am Set, bei der Arbeit, nie posierend. Bildunterschriften nennen, was man sieht, nichts anderes. Neue Produktion: eine Titelstrecke (ein Motiv, fünf Varianten) und eine Set-Strecke (Dreh, Schnitt, Studio), zwölf Bilder.
+
+### 3D-Artdirektion
+- Die Seiten selbst: beim Kapitelwechsel blättert eine Seite in 3D um (Plane mit Biegung, Schatten), 600 ms, scrollgetrieben; danach flach.
+- Das Band als Lesezeichen durch alle Seiten, reagiert auf den Zeiger.
+- Die Banditin zeichnet sich: auf dem Cover, Linie für Linie, in Pink auf Creme, zwei Sekunden, dann steht sie neben dem Masthead.
+- Dein Name in Bodoni: wird als Cover-Titel gesetzt, mit Masthead und Datum, wie die Ausgabe, die Bandita über dich machen würde.
+- Handy: Blättern als vertikaler Seitenwurf (CSS), Band als 2D-Pfad; alte Geräte: ohne Blättern, mit Fades.
+
+### Bewegungsprinzipien
+- Scroll-Choreografie: Lesen. Die Kamera bleibt vor der Seite, die Seite bewegt sich. Parallaxe zwischen Bild und Bildunterschrift, 20 bis 60 px.
+- Überschriften setzen sich aus Partikeln (Druckstaub) zusammen, einmal pro Kapitel.
+- Übergänge: Blättern. Jeder Kapitelwechsel ist eine Seite, die sich umlegt, mit Schatten.
+- Easing: Papier. Kurz und bestimmt, 500 bis 700 ms, Expo-out.
+- Hover auf Bildern: ein Lichtwechsel von Schwarzweiß zu Farbe, kein Zoom.
+- Reduced motion: keine Blätter-Animation, Partikel entfallen, Fades bleiben.
+
+### Desktop-Startseite (Komposition)
+Masthead oben, Hairlines, BANDITA in 9 vw. Darunter die Cover-Komposition: links das Titelbild über den Falz (Spalten 1 bis 7, bis zum unteren Rand), rechts auf Creme der Titel „Brav war gestern." in 11 vw, drei Zeilen, dazu „Nr. 01 · Wien · 2026" in Versalien, und die Rockerin-Zeile als Untertitel. Die Banditin zeichnet sich rechts unten neben dem Titel. Der Link „Drei Fragen →" als Zeile unter dem Untertitel.
+
+### Handy-Interpretation
+Masthead kleiner, Titelbild Vollbreite oben (55 % Höhe), Titel darunter in 16 vw, drei Zeilen, Banditin klein neben der Ausgabennummer. Blättern wird zum vertikalen Seitenwurf. Zweispaltiger Text wird einspaltig mit Initial.
+
+---
+
+## Vergleich und Empfehlung
+
+| | A Sculptural Couture | B The Art of Desire | C The Living Magazine |
+|---|---|---|---|
+| Gefühl | Atelier, Skulptur, Weiß | Galerie um Mitternacht, Glas, Verlangen | Modemagazin, Papier, Lesen |
+| Grundton | Creme | Ink | Creme |
+| 3D-Objekt | Seidenskulptur, Formwechsel | rosa Glas, Annäherung | Seiten blättern, Band als Lesezeichen |
+| Nähe zu euren Postern | mittel | sehr hoch | mittel |
+| Nähe zur Strategie „Gräfin + Rockerin" | Gräfin stark | beide stark | Rockerin stark |
+| Stufe 1 in acht Wochen machbar | ja, mit vorgerenderten Formen | ja, Glas ohne Spiegel | ja, Blättern als CSS |
+| Materialbedarf neu | Stoffstrecke | Makro-Strecke, Film 16:9 | Titelstrecke, Set-Strecke |
+| Risiko | Skulptur wirkt ohne perfekte Seide billig | Dunkel durchgehend kann schwer werden | zu nah an der v2-Erkundung |
+
+**Empfehlung, nicht Entscheidung:** B. Es ist das Konzept, das aus euren eigenen Bildern kommt (die Cocktail-Poster sind B), das Gräfin und Rockerin gleich stark trägt, und das mit einem einzigen Objekt auskommt. Sein Risiko, die Schwere der Dunkelheit, löst die Kontakt-Explosion in Pink und die Körnung, die aus Schwarz Film macht. A ist das eleganteste und das teuerste in der Produktion. C ist das sicherste und das, was ihr schon fast hattet.

@@ -1,0 +1,47 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Konzept A · Sculptural Couture</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#FCF6EC;--pink:#FB003F;--ink:#1A1216;--rose:#FF5C9E;--drose:#9E3050}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--creme);color:var(--ink);font-family:Inter,sans-serif;overflow:hidden;position:relative}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.mast{position:absolute;left:40px;top:28px;font-family:'Bodoni Moda',serif;font-size:2.4vw;letter-spacing:.06em;color:var(--pink)}
+.mast small{display:block;font-family:Inter;font-size:.55vw;letter-spacing:1.1em;color:var(--drose);margin-top:.2em;padding-left:.2em}
+.meta{position:absolute;right:40px;top:34px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(26,18,22,.6)}
+.meta b{font-family:'Bodoni Moda',serif;font-weight:400;font-size:16px;letter-spacing:0;color:var(--drose);text-transform:none;margin-right:16px}
+.rule{position:absolute;left:40px;right:40px;top:72px;height:1px;background:rgba(26,18,22,.15)}
+/* sculpture: a folded silk band suggested with layered, lit shapes */
+.sculpt{position:absolute;right:-6vw;top:8vh;width:58vw;height:92vh}
+.fold{position:absolute;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;filter:drop-shadow(0 40px 60px rgba(26,18,22,.18))}
+.f1{left:8%;top:6%;width:52%;height:78%;background:linear-gradient(160deg,#ff6b96 0%,#FB003F 35%,#b8002e 70%,#FB003F 100%);transform:rotate(-18deg) skewY(-8deg)}
+.f2{left:30%;top:18%;width:40%;height:62%;background:linear-gradient(200deg,#FFB3CC 0%,#FB003F 30%,#8f0025 65%,#FF5C9E 100%);transform:rotate(22deg) skewX(12deg);mix-blend-mode:multiply;opacity:.95}
+.f3{left:20%;top:40%;width:44%;height:40%;background:linear-gradient(90deg,#ff7aa6,#FB003F 40%,#c40032 80%,#ff5c9e);transform:rotate(-6deg) scaleY(.6);opacity:.92}
+.hl{position:absolute;left:34%;top:12%;width:8%;height:50%;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0));transform:rotate(-18deg);filter:blur(10px)}
+.shadow{position:absolute;left:12%;bottom:0;width:60%;height:5%;background:radial-gradient(50% 50% at 50% 50%,rgba(26,18,22,.28),transparent 70%)}
+.title{position:absolute;left:40px;bottom:14vh;font-family:'Bodoni Moda',serif;font-weight:500;font-size:13.5vw;line-height:.82;letter-spacing:-.03em}
+.title em{font-style:italic;font-weight:400;display:block}
+.sub{position:absolute;left:40px;bottom:8vh;font-family:'Bodoni Moda',serif;font-style:italic;font-size:1.9vw;color:var(--pink)}
+.cta{position:absolute;left:40px;bottom:4vh;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.cta span{margin-left:40px;color:rgba(26,18,22,.5)}
+.line{position:absolute;right:40px;bottom:4vh;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(26,18,22,.45)}
+@media (max-width:600px){
+ .mast{font-size:9vw;left:20px;top:18px}.mast small{font-size:2vw}
+ .meta{left:20px;right:20px;top:78px;font-size:8px}.meta b{font-size:12px;margin-right:10px}.rule{left:20px;right:20px;top:100px}
+ .sculpt{right:-20vw;top:14vh;width:150vw;height:44vh}
+ .title{position:static;font-size:19vw;margin:60vh 20px 0;line-height:.86}
+ .sub{position:static;font-size:4.6vw;margin:14px 20px 0;max-width:86vw;line-height:1.3}
+ .cta{position:static;margin:18px 20px 0}.cta span{display:block;margin:10px 0 0}.line{display:none}
+}
+</style></head><body>
+<div class="grain"></div>
+<div class="mast">BANDITA<small>MARKETING AGENCY</small></div>
+<div class="meta"><b>01</b>Titel · Sculptural Couture</div>
+<div class="rule"></div>
+<div class="sculpt"><div class="fold f1"></div><div class="fold f2"></div><div class="fold f3"></div><div class="hl"></div><div class="shadow"></div></div>
+<h1 class="title">Brav war<em>gestern.</em></h1>
+<p class="sub">Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werden wollen.</p>
+<div class="cta">Drei Fragen → <span>Beweisstücke ansehen ↓</span></div>
+<div class="line">Aus Wien. Für überall.</div>
+</body></html>
