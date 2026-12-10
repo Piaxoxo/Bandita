@@ -1,0 +1,44 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Konzept A · Sculptural Couture · wild</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#FCF6EC;--pink:#FB003F;--ink:#1A1216;--rose:#FF5C9E;--drose:#9E3050;--teal:#5FC9BC}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--creme);color:var(--ink);font-family:Inter,sans-serif;overflow:hidden;position:relative}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* a wall of type, cut by the frame */
+.wall{position:absolute;left:-3vw;top:-6vh;font-family:'Bodoni Moda',serif;font-weight:500;font-size:46vw;line-height:.74;letter-spacing:-.06em;color:var(--ink);white-space:nowrap}
+.wall span{display:block}
+.wall .p{color:var(--pink);font-style:italic;font-weight:400;margin-left:18vw}
+/* the silk crosses the type: one band, folded, foreground */
+.silk{position:absolute;left:-10vw;top:38vh;width:130vw;height:34vh;transform:rotate(-14deg);
+ background:linear-gradient(180deg,#ff8fb4 0%,#FB003F 22%,#a30030 55%,#FB003F 80%,#ff6b96 100%);
+ border-radius:50% 50% 50% 50%/100% 100% 100% 100%;filter:drop-shadow(0 50px 70px rgba(26,18,22,.3))}
+.silk:before{content:"";position:absolute;left:12%;top:12%;width:70%;height:20%;border-radius:50%;background:rgba(255,255,255,.45);filter:blur(16px);transform:rotate(-2deg)}
+.silk2{position:absolute;left:30vw;top:20vh;width:90vw;height:18vh;transform:rotate(22deg);background:linear-gradient(180deg,#FF5C9E,#FB003F 50%,#8f0025);border-radius:50%/100%;mix-blend-mode:multiply;opacity:.9}
+/* photograph as a cut-in, hard edge, small, b/w */
+.cut{position:absolute;right:6vw;top:10vh;width:22vw;height:30vw;overflow:hidden;outline:1px solid rgba(26,18,22,.3);outline-offset:8px}
+.cut img{width:100%;height:100%;object-fit:cover;object-position:center 15%;filter:grayscale(1) contrast(1.15)}
+.cut .cap{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--creme);background:linear-gradient(to top,rgba(26,18,22,.6),transparent)}
+.mast{position:absolute;left:40px;top:28px;font-family:'Bodoni Moda',serif;font-size:1.4vw;letter-spacing:.14em;color:var(--pink)}
+.num{position:absolute;right:40px;bottom:5vh;font-family:'Bodoni Moda',serif;font-size:6vw;color:var(--teal);line-height:1;text-align:right}
+.num small{display:block;font-family:Inter;font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:rgba(26,18,22,.5);margin-top:4px}
+.sub{position:absolute;left:40px;bottom:12vh;max-width:28vw;font-family:'Bodoni Moda',serif;font-style:italic;font-size:1.6vw;line-height:1.3;color:var(--ink)}
+.cta{position:absolute;left:40px;bottom:5vh;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+@media (max-width:600px){
+ .wall{font-size:62vw;top:2vh;left:-4vw;line-height:.78}.wall .p{margin-left:6vw}
+ .silk{top:44vh;height:22vh;width:170vw;left:-30vw;transform:rotate(-20deg)}.silk2{display:none}
+ .cut{right:20px;top:60vh;width:36vw;height:46vw}
+ .sub{left:20px;bottom:17vh;max-width:60vw;font-size:4.6vw}.cta{left:20px;bottom:8vh}.num{right:20px;bottom:7vh;font-size:12vw}.mast{left:20px;font-size:5vw}
+}
+</style></head><body>
+<div class="mast">BANDITA</div>
+<div class="wall"><span>Brav</span><span class="p">war</span><span>gestern.</span></div>
+<div class="silk2"></div><div class="silk"></div>
+<div class="cut"><img src="file:///home/user/Bandita/public/about/team/pia-alice.jpg" alt=""><div class="cap">Die Banditin · Wien</div></div>
+<p class="sub">Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werden wollen.</p>
+<div class="cta">Drei Fragen →</div>
+<div class="num">01<small>Sculptural Couture</small></div>
+<div class="grain"></div>
+</body></html>

@@ -1,0 +1,50 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Konzept B · The Art of Desire · wild</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#FCF6EC;--pink:#FB003F;--ink:#1A1216;--rose:#FF5C9E;--coral:#FF8A5B;--gelb:#FFC23D}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--ink);color:var(--creme);font-family:Inter,sans-serif;overflow:hidden;position:relative}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.09;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(80% 70% at 60% 40%,transparent 35%,rgba(0,0,0,.8) 100%)}
+/* the glass: huge, cut by the frame, bottom right */
+.glass{position:absolute;right:-18vw;bottom:-30vh;width:95vh;height:95vh;border-radius:50%;
+ background:radial-gradient(circle at 34% 30%,rgba(255,255,255,.6) 0,rgba(255,179,204,.4) 8%,rgba(251,0,63,.65) 38%,rgba(110,0,28,.9) 72%,rgba(40,0,10,1) 100%);
+ box-shadow:inset -60px -80px 140px rgba(0,0,0,.6),inset 50px 40px 110px rgba(255,120,160,.35),0 0 160px rgba(251,0,63,.35)}
+.glass:after{content:"";position:absolute;left:17%;top:11%;width:24%;height:13%;border-radius:50%;background:rgba(255,255,255,.8);filter:blur(10px);transform:rotate(-25deg)}
+/* photography: the glass refracts a cocktail */
+.photo{position:absolute;right:-18vw;bottom:-30vh;width:95vh;height:95vh;border-radius:50%;overflow:hidden;opacity:.85;mix-blend-mode:screen}
+.photo img{position:absolute;left:50%;top:50%;width:70%;transform:translate(-50%,-48%) scaleX(1.3) rotate(-8deg);filter:saturate(1.2) contrast(1.1)}
+/* typography: breaks the frame, two scales, one diagonal */
+.big{position:absolute;left:-2vw;top:4vh;font-family:'Bodoni Moda',serif;font-style:italic;font-weight:500;font-size:34vw;line-height:.78;letter-spacing:-.05em;color:var(--creme);white-space:nowrap}
+.big i{font-style:normal;color:var(--pink)}
+.mid{position:absolute;left:5vw;top:52vh;font-family:'Bodoni Moda',serif;font-weight:400;font-size:9vw;line-height:.9;letter-spacing:-.02em;color:var(--creme)}
+.mid em{font-style:italic;color:var(--rose)}
+.vert{position:absolute;left:40px;bottom:40px;transform-origin:left bottom;transform:rotate(-90deg) translateY(100%);font-size:10px;letter-spacing:.5em;text-transform:uppercase;color:rgba(252,246,236,.5);white-space:nowrap}
+.mast{position:absolute;right:40px;top:30px;font-family:'Bodoni Moda',serif;font-size:1.3vw;letter-spacing:.16em;color:rgba(252,246,236,.7)}
+.num{position:absolute;right:40px;top:9vh;font-family:'Bodoni Moda',serif;font-size:5vw;color:var(--gelb);line-height:1}
+.num small{display:block;font-family:Inter;font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:rgba(252,246,236,.5);margin-top:6px}
+.sub{position:absolute;left:5vw;bottom:14vh;max-width:30vw;font-family:'Bodoni Moda',serif;font-size:1.4vw;line-height:1.35;color:rgba(252,246,236,.8)}
+.cta{position:absolute;left:5vw;bottom:6vh;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.candle{position:absolute;left:-10vw;bottom:-10vh;width:60vw;height:50vh;background:radial-gradient(50% 60% at 30% 100%,rgba(255,138,91,.35),transparent 70%)}
+@media (max-width:600px){
+ .big{font-size:60vw;top:9vh;left:-4vw;line-height:.8}
+ .glass,.photo{right:-40vw;bottom:-18vh;width:110vw;height:110vw}
+ .mid{top:auto;bottom:30vh;left:20px;font-size:17vw}
+ .sub{left:20px;bottom:16vh;max-width:80vw;font-size:4.2vw}.cta{left:20px;bottom:8vh}
+ .mast{left:20px;right:auto;top:18px;font-size:5vw}.num{right:20px;top:14px;font-size:9vw}.vert{display:none}
+}
+</style></head><body>
+<div class="candle"></div>
+<div class="mast">BANDITA</div>
+<div class="num">01<small>Titel</small></div>
+<div class="big">Brav<i>.</i></div>
+<div class="glass"></div>
+<div class="photo"><img src="file:///home/user/Bandita/public/cocktails/pumpkin.webp" alt=""></div>
+<div class="mid">war <em>gestern.</em></div>
+<p class="sub">Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werden wollen.</p>
+<div class="cta">Drei Fragen →</div>
+<div class="vert">The Art of Desire · Aus Wien. Für überall.</div>
+<div class="vig"></div><div class="grain"></div>
+</body></html>
