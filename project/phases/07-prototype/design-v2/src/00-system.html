@@ -1,0 +1,68 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>00 System</title><link rel="stylesheet" href="tokens.css">
+<style>
+body{overflow:auto}
+.sheet{padding:48px var(--gutter) 60px;display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;row-gap:36px}
+h1{grid-column:1/-1;font-size:var(--d3)}
+h2{font-size:10px;letter-spacing:.3em;text-transform:uppercase;opacity:.55;margin-bottom:14px;font-weight:500}
+.b{grid-column:span 6}
+.type p{display:flex;align-items:baseline;gap:18px;border-top:1px solid rgba(26,18,22,.12);padding:10px 0}
+.type p small{font-size:9px;letter-spacing:.2em;text-transform:uppercase;opacity:.5;min-width:150px}
+.sw{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+.sw div{aspect-ratio:1;border-radius:4px;position:relative}
+.sw div span{position:absolute;left:6px;bottom:5px;font-size:7.5px;letter-spacing:.1em;text-transform:uppercase}
+.btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.motion li{font-size:13px;line-height:1.7;list-style:none;border-top:1px solid rgba(26,18,22,.12);padding:8px 0}
+.motion li b{font-weight:500}
+.objs{display:flex;gap:10px;align-items:center}.objs img{width:12%;}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:12px;line-height:1.6}
+.cmp div{border-top:1px solid rgba(26,18,22,.12);padding:8px 0}
+.cmp b{display:block;font-size:9px;letter-spacing:.2em;text-transform:uppercase;opacity:.5;margin-bottom:4px;font-weight:500}
+</style></head><body class="tone-creme">
+<div class="sheet">
+  <h1 class="display">Design v2 · System. Kleiner, dichter, feiner.</h1>
+  <div class="b type"><h2>Schriftskala (Desktop 1440)</h2>
+    <p><small>Display 1 · 7,4 vw · 106 px</small><span class="display d1">Brav war gestern.</span></p>
+    <p><small>Display 2 · 4,6 vw · 66 px</small><span class="display d2">Vier Dinge. Eine Handschrift.</span></p>
+    <p><small>Display 3 · 2,9 vw · 42 px</small><span class="display d3">Websites, die man weitererzählt.</span></p>
+    <p><small>Zeile · 1,32 vw · 19 px</small><span class="editorial">Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werden wollen.</span></p>
+    <p><small>Text · 15–16 px Inter</small><span style="font-size:15px;max-width:48ch">Eine Kreativagentur aus Wien, geführt von einer Strategin, die beide Seiten des Tisches kennt.</span></p>
+    <p><small>Label · 10 px · 0,3 em</small><span class="label">Beweisstück 03 · Web</span></p>
+  </div>
+  <div class="b"><h2>Vergleich zum ersten Prototyp</h2>
+    <div class="cmp">
+      <div><b>Headline Titel</b>18 vw → 7,4 vw. Zwei Zeilen, nie zerschnitten.</div>
+      <div><b>Dichte</b>Jeder Bildschirm hat Headline, Zeile, Text und ein konkretes Element: Foto, Liste, Formular, Website.</div>
+      <div><b>Hintergründe</b>Film-Stills und Fotos aus eigenen Drehs, farbige Lichtflecken, Körnung. Keine leeren Flächen.</div>
+      <div><b>3D-Objekte</b>Keine prozeduralen Formen als Hauptdarsteller. Glänzende Objekte in Rosé als Begleiter, Medaillon aus Tripo, Stiletto gestrichen (F-026).</div>
+      <div><b>Bewegung</b>Smooth-Scroll, lange Easings (0,8–1,4 s), Objekte schweben und folgen dem Zeiger, Kapitel wechseln waagrecht.</div>
+      <div><b>Ton</b>Creme als Grundton (wie die Live-Seite), Ink für Film-Kapitel, Pink einmal: Kontakt.</div>
+    </div>
+  </div>
+  <div class="b"><h2>Farben (Brand Guide, unverändert)</h2>
+    <div class="sw">
+      <div style="background:#FCF6EC;border:1px solid rgba(26,18,22,.12)"><span>Creme</span></div>
+      <div style="background:#FB003F;color:#fff"><span>Pink</span></div>
+      <div style="background:#1A1216;color:#fff"><span>Ink</span></div>
+      <div style="background:#FF8A5B"><span>Koralle</span></div>
+      <div style="background:#FFC23D"><span>Gelb</span></div>
+      <div style="background:#5FC9BC"><span>Teal</span></div>
+      <div style="background:#FF5C9E"><span>Rosé</span></div>
+      <div style="background:#9E3050;color:#fff"><span>Dunkelrosé</span></div>
+    </div>
+    <h2 style="margin-top:28px">Knöpfe und Links</h2>
+    <div class="btns"><span class="btn btn-pink">Drei Fragen →</span><span class="btn btn-ink">Tag buchen →</span><span class="btn btn-ghost">Vorheriges</span><span class="arrow">Beweisstücke ansehen ↓</span></div>
+  </div>
+  <div class="b"><h2>Begleiter in Rosé (Platzhalter-Renders; im Web Echtzeit-3D)</h2>
+    <div class="objs"><img src="objects/knot.png" alt=""><img src="objects/sphere.png" alt=""><img src="objects/ring.png" alt=""><img src="objects/drop.png" alt=""><img src="objects/cube.png" alt=""><img src="objects/medaillon-porzellan.png" alt="" style="width:18%"><img src="objects/medaillon-glas.png" alt="" style="width:18%;background:#1A1216;border-radius:8px"></div>
+    <h2 style="margin-top:28px">Bewegungssprache</h2>
+    <ul class="motion">
+      <li><b>Scroll:</b> weich (Lenis), Kapitel kippen leicht im Raum beim Vorbeiziehen, Headlines steigen zeilenweise durch eine Maske.</li>
+      <li><b>Objekte:</b> schweben langsam (6–10 s Schleife), weichen dem Zeiger aus, drehen sich beim Scrollen ein paar Grad.</li>
+      <li><b>Wechsel:</b> waagrecht und schräg (Schaustück), Farbe der ganzen Seite in 0,9 s, Name läuft als Band weiter.</li>
+      <li><b>Bilder:</b> Schwarzweiß → Farbe beim Hover, kein Zoom. Licht wandert mit dem Zeiger.</li>
+      <li><b>Reduziert:</b> alles steht, Überblendungen bleiben, Headlines bleiben Text.</li>
+    </ul>
+  </div>
+</div>
+</body></html>

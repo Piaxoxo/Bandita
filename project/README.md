@@ -12,7 +12,7 @@ Kompletter Relaunch von bandita.agency in zehn Phasen. Jede Phase endet mit eine
 | 4 | Kreativdirektion | abgeschlossen | 10.12.2026, „ja machen wir“ (D-018) |
 | 5 | Website-Architektur | parallel zu Phase 6 (D-020) | offen |
 | 6 | Asset-Produktion | in Arbeit, läuft mit Phase 7 | offen |
-| 7 | Design-Prototyp | **in Arbeit** (D-021): Startseite als interaktiver Prototyp in `07-Website/`; geschützte Vercel-Vorschau (D-022) | offen, Bildschirm für Bildschirm |
+| 7 | Design-Prototyp | **Neustart** (D-023, 11.12.2026): interaktiver Prototyp `07-Website/` abgelehnt und eingefroren; neues Design zuerst als statische Screens in `phases/07-prototype/design-v2/` | offen, Bildschirm für Bildschirm |
 | 8 | Entwicklung | wartet | – |
 | 9 | Qualitätssicherung | wartet | – |
 | 10 | Launch | wartet | – |

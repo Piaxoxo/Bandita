@@ -1,0 +1,67 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>03 Schaustück Die Bar</title><link rel="stylesheet" href="tokens.css">
+<style>
+/* world "Chai": the whole chapter takes the cocktail's colour; the next world slides in on a slant */
+.world{position:absolute;inset:0;background:radial-gradient(120% 90% at 30% 20%,#B97A3C 0%,#6E3F1B 38%,#2A160A 78%,#160B05 100%)}
+.world .spot{position:absolute;left:38%;top:50%;width:46vw;height:46vw;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,194,61,.45) 0%,rgba(255,138,91,.18) 40%,transparent 70%);filter:blur(30px)}
+.next{position:absolute;top:0;bottom:0;right:0;width:9vw;clip-path:polygon(38% 0,100% 0,100% 100%,0 100%);background:radial-gradient(120% 90% at 30% 20%,#3A2347 0%,#1a1020 60%,#0B080E 100%)}
+.next .lbl{position:absolute;right:16px;top:50%;transform:rotate(-90deg) translateX(50%);transform-origin:right center;font-size:9px;letter-spacing:.4em;text-transform:uppercase;color:rgba(252,246,236,.55);white-space:nowrap}
+.ticker{position:absolute;left:0;right:0;top:12vh;white-space:nowrap;font-size:clamp(90px,14vw,220px);line-height:1;color:rgba(252,246,236,.92);font-weight:500;letter-spacing:-.02em;z-index:2;pointer-events:none}
+.ticker span{display:inline-block;padding-left:4vw}
+.ticker .ghost{color:transparent;-webkit-text-stroke:1px rgba(252,246,236,.35)}
+.glass{position:absolute;left:50%;bottom:0;transform:translateX(-60%);height:78vh;z-index:3;filter:drop-shadow(0 40px 60px rgba(0,0,0,.5))}
+.glass img{height:100%;width:auto;display:block}
+.head{position:absolute;left:var(--gutter);bottom:17vh;z-index:5;max-width:30vw}
+.head h2{margin-top:1.2vh}
+.head p{margin-top:1.6vh;font-size:14px;line-height:1.6;color:rgba(252,246,236,.8);max-width:36ch}
+.card{position:absolute;right:13vw;bottom:9vh;z-index:5;width:24vw;color:var(--creme)}
+.card .nr{font-family:"Bodoni Moda",serif;font-size:14px;letter-spacing:.2em;color:var(--gelb)}
+.card h3{font-size:var(--d3);line-height:1;margin-top:1vh}
+.card p{font-size:13.5px;line-height:1.6;opacity:.8;margin-top:1.2vh}
+.ctrl{position:absolute;left:var(--gutter);bottom:7vh;z-index:6;display:flex;align-items:center;gap:18px}
+.ctrl .ar{width:44px;height:44px;border-radius:50%;border:1px solid rgba(252,246,236,.5);display:grid;place-items:center;font-size:14px;color:var(--creme)}
+.tabs{display:flex;gap:18px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(252,246,236,.55)}
+.tabs b{color:var(--creme);font-weight:500;border-bottom:1px solid var(--gelb);padding-bottom:4px}
+.ing{position:absolute;z-index:4;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFD98A,#C7812A 60%,#7A4714);box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.ing.a{width:7vw;height:7vw;left:30vw;top:30vh;transform:rotate(-20deg)}
+.ing.b{width:4vw;height:4vw;left:63vw;top:26vh}
+.ing.c{width:3vw;height:3vw;left:24vw;bottom:24vh}
+.note{position:absolute;right:var(--gutter);bottom:24px;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(252,246,236,.55);z-index:6;text-align:right}
+@media (max-width:600px){
+  .next{width:8vw}
+  .ticker{top:11vh;font-size:30vw}
+  .glass{height:50vh;transform:translateX(-54%)}
+  .head{max-width:80vw;bottom:auto;top:28vh}
+  .head p{display:none}
+  .card{left:var(--gutter);right:auto;width:70vw;bottom:15vh}
+  .card h3{font-size:9vw}
+  .card p{font-size:13px}
+  .ctrl{bottom:6vh}.tabs{display:none}
+  .ing.a{width:16vw;height:16vw;left:70vw;top:32vh}.ing.b{width:9vw;height:9vw;left:14vw;top:44vh}.ing.c{display:none}
+  .note{display:none}
+}
+</style></head><body>
+<section class="screen tone-ink">
+  <div class="world"><div class="spot"></div></div>
+  <div class="next"><span class="lbl">Onyx →</span></div>
+  <nav class="nav"><span class="wm">BANDITA<small>Kreativagentur · Wien</small></span>
+    <span class="items"><span>Leistungen</span><span>Beweisstücke</span><span>Das Haus</span><span>Der erste Tag</span></span>
+    <span class="lang">DE / EN</span><span class="cta">Drei Fragen →</span></nav>
+  <div class="ticker display"><span>Chai</span><span class="ghost">Onyx</span><span class="ghost">Pumpkin</span></div>
+  <div class="ing a"></div><div class="ing b"></div><div class="ing c"></div>
+  <div class="glass"><img src="/public/cocktails/chai.webp" alt=""></div>
+  <div class="head">
+    <p class="label" style="color:var(--gelb)">03 · Schaustück</p>
+    <h2 class="display d3">So sieht eine Bar aus, wenn wir sie bauen.</h2>
+    <p>Kein Kunde, kein erfundener Name: vier Cocktails, eine Website. Jeder Wechsel färbt die ganze Seite um, der Name läuft weiter, die Zutaten fliegen herein.</p>
+  </div>
+  <div class="card">
+    <span class="nr">01 / 04</span>
+    <h3 class="display">Chai</h3>
+    <p>Gold, Zimt, warmes Licht. Die Welt des ersten Cocktails. Pfeil, Wischen oder Taste wechseln zu Onyx.</p>
+  </div>
+  <div class="ctrl"><span class="ar">←</span><span class="ar">→</span><div class="tabs"><b>Chai</b><span>Onyx</span><span>Pumpkin</span><span>Truffle</span></div></div>
+  <div class="note">Bilder der Cocktails: KI-generiert, gekennzeichnet · Zutaten: Platzhalter</div>
+  <div class="grain"></div><div class="vig"></div>
+</section>
+</body></html>

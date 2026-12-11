@@ -1,0 +1,55 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>06 Das Haus</title><link rel="stylesheet" href="tokens.css">
+<style>
+.film{background-image:url(/public/about/team/pia-alice.jpg);background-position:50% 20%;filter:grayscale(1) contrast(1.1) brightness(.75);left:52vw;width:48vw;right:auto}
+.filmgrade{position:absolute;left:52vw;right:0;top:0;bottom:0;background:linear-gradient(90deg,var(--ink) 0%,rgba(26,18,22,.35) 30%,rgba(26,18,22,.1) 60%,rgba(26,18,22,.6) 100%),linear-gradient(0deg,var(--ink) 0%,transparent 35%)}
+.key{position:absolute;left:52vw;right:0;top:0;bottom:0;background:radial-gradient(60% 50% at 70% 35%,rgba(251,0,63,.28),transparent 70%);mix-blend-mode:screen}
+.wrap{position:absolute;left:var(--gutter);top:12vh;bottom:9vh;width:50vw;z-index:10;display:flex;flex-direction:column;justify-content:center}
+.wrap h2{margin-top:1vh}
+.wrap .rock{margin-top:1.6vh;color:var(--rose)}
+.wrap .quote{margin-top:3.4vh;font-size:clamp(20px,1.9vw,30px);line-height:1.3;font-family:"Bodoni Moda",serif;font-variation-settings:"opsz" 48;font-weight:400;max-width:30ch;color:rgba(252,246,236,.92)}
+.wrap .quote em{color:var(--pink);font-style:italic}
+.wrap p.copy{margin-top:2.6vh;color:rgba(252,246,236,.72);font-size:14.5px;max-width:48ch}
+.team{margin-top:3.6vh;display:flex;gap:14px}
+.team figure{width:7.2vw}
+.team .ph{width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:#222}
+.team img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.team figcaption{margin-top:8px;font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;line-height:1.6;color:rgba(252,246,236,.6)}
+.team figcaption b{display:block;color:var(--creme);font-weight:500}
+.cta{margin-top:3vh}
+.meta{position:absolute;left:54vw;bottom:24px;font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:rgba(252,246,236,.5);z-index:12}
+@media (max-width:600px){
+  .film{left:0;width:100vw;background-position:50% 18%;filter:grayscale(1) contrast(1.1) brightness(.6)}
+  .filmgrade{left:0;background:linear-gradient(0deg,var(--ink) 0%,var(--ink) 38%,rgba(26,18,22,.55) 60%,rgba(26,18,22,.2) 100%)}
+  .key{left:0}
+  .wrap{width:auto;right:var(--gutter);top:auto;bottom:7vh;justify-content:flex-end}
+  .wrap .quote{font-size:18px;max-width:none}
+  .wrap p.copy{display:none}
+  .team{margin-top:2.4vh;gap:10px}.team figure{width:17vw}.team figcaption{font-size:7.5px}
+  .meta{display:none}
+}
+</style></head><body>
+<section class="screen tone-ink">
+  <div class="film"></div><div class="filmgrade"></div><div class="key"></div>
+  <nav class="nav"><span class="wm">BANDITA<small>Kreativagentur · Wien</small></span>
+    <span class="items"><span>Leistungen</span><span>Beweisstücke</span><span style="color:var(--rose)">Das Haus</span><span>Der erste Tag</span></span>
+    <span class="lang">DE / EN</span><span class="cta">Drei Fragen →</span></nav>
+  <div class="wrap">
+    <p class="label muted">06 · Das Haus</p>
+    <h2 class="display d2">Ein Haus für Aufmerksamkeit.</h2>
+    <p class="rock editorial">Aus Wien. Für überall.</p>
+    <p class="quote">Mein Vater hat mich nie bei meinem Namen genannt. Für ihn war ich <em>die Banditin.</em> Das ist geblieben.</p>
+    <p class="copy">Bandita ist eine Kreativagentur aus Wien, geführt von Pia-Alice Stelzl, und zugleich ein Kollektiv: Film, Foto, Musik, Code, KI, Leute, die vor Bandita schon Namen hatten. Dritte Generation Film und Werbung, und trotzdem erst am Anfang.</p>
+    <div class="team">
+      <figure><div class="ph"><img src="/public/about/team/pia-alice.jpg" alt=""></div><figcaption><b>Pia-Alice Stelzl</b>Gründerin · Strategie · Web</figcaption></figure>
+      <figure><div class="ph"><img src="/public/about/team/dino.jpg" alt=""></div><figcaption><b>Dino Stelzl</b>Film</figcaption></figure>
+      <figure><div class="ph"><img src="/public/about/team/niddl.jpg" alt=""></div><figcaption><b>Anita „N!DDL“ Stelzl</b>Musik</figcaption></figure>
+      <figure><div class="ph"><img src="/public/about/team/michael-lehner.jpg" alt=""></div><figcaption><b>Michael Lehner</b>Fotografie</figcaption></figure>
+    </div>
+    <div class="cta"><span class="arrow" style="color:var(--creme)">Mit Pia-Alice reden →</span></div>
+  </div>
+  <div class="meta">Porträt: Schwarzweiß, Pink als Licht · Hover: Farbe</div>
+  <div class="mark"><span class="n">06</span><small>Ink · Glas</small></div>
+  <div class="grain"></div>
+</section>
+</body></html>

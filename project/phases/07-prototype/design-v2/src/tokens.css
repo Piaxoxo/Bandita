@@ -1,0 +1,81 @@
+/* BANDITA V2 · Design v2 · shared tokens for the static screens.
+   Comps only (no website code). Fonts are the self-hosted files of 07-Website. */
+@font-face{font-family:"Bodoni Moda";font-style:normal;font-weight:400 900;font-display:block;src:url("/07-Website/public/fonts/bodoni-moda-400-900-normal-latin.woff2") format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-style:italic;font-weight:400 900;font-display:block;src:url("/07-Website/public/fonts/bodoni-moda-400-900-italic-latin.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:block;src:url("/07-Website/public/fonts/inter-variable-latin.woff2") format("woff2")}
+
+:root{
+  --creme:#FCF6EC;--pink:#FB003F;--ink:#1A1216;--coral:#FF8A5B;--gelb:#FFC23D;--teal:#5FC9BC;--rose:#FF5C9E;--drose:#9E3050;
+  --gutter:clamp(20px,3.4vw,56px);
+  /* type scale, smaller than the first prototype (18/12/8/5 vw → 7.4/4.6/2.9/1.9 vw) */
+  --d1:clamp(44px,7.4vw,112px);--d2:clamp(34px,4.6vw,70px);--d3:clamp(26px,2.9vw,44px);--d4:clamp(20px,1.9vw,28px);
+  --line:clamp(17px,1.32vw,21px);--text:16px;--label:10px;
+  --ease:cubic-bezier(.19,1,.22,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%}
+body{font-family:Inter,system-ui,sans-serif;font-size:var(--text);line-height:1.6;color:var(--ink);background:var(--creme);-webkit-font-smoothing:antialiased;overflow:hidden}
+.screen{position:relative;width:100vw;height:100vh;overflow:hidden}
+.tone-ink{background:var(--ink);color:var(--creme)}
+.tone-creme{background:var(--creme);color:var(--ink)}
+.tone-pink{background:var(--pink);color:var(--creme)}
+
+/* typography */
+.display{font-family:"Bodoni Moda",serif;font-weight:500;font-variation-settings:"opsz" 96;letter-spacing:-.02em;line-height:.92}
+.d1{font-size:var(--d1)}.d2{font-size:var(--d2)}.d3{font-size:var(--d3);line-height:1.05}.d4{font-size:var(--d4);line-height:1.2}
+.editorial{font-family:"Bodoni Moda",serif;font-weight:400;font-variation-settings:"opsz" 24;font-size:var(--line);line-height:1.42;letter-spacing:0}
+.label{font-size:var(--label);letter-spacing:.3em;text-transform:uppercase;font-weight:500}
+.muted{opacity:.62}
+.pink{color:var(--pink)}.rose{color:var(--rose)}.teal{color:var(--teal)}.coral{color:var(--coral)}.gelb{color:var(--gelb)}
+em.it{font-style:italic;font-weight:400}
+.num{font-family:"Bodoni Moda",serif;font-weight:400;font-variation-settings:"opsz" 96;line-height:1}
+p.copy{max-width:52ch;font-size:15px;line-height:1.65}
+
+/* nav */
+.nav{position:absolute;left:var(--gutter);right:var(--gutter);top:22px;display:flex;align-items:center;flex-wrap:nowrap;white-space:nowrap;gap:28px;z-index:20;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase}
+.nav .wm{font-family:"Bodoni Moda",serif;font-weight:500;font-size:17px;letter-spacing:.2em;text-transform:none}
+.nav .wm small{display:block;font-family:Inter;font-size:6.5px;letter-spacing:.34em;opacity:.7;margin-top:1px;text-transform:uppercase}
+.nav .items{display:flex;gap:26px;margin-left:auto}
+.nav .lang{opacity:.55}
+.nav .cta{border:1px solid currentColor;border-radius:999px;padding:9px 16px;letter-spacing:.24em}
+.tone-ink .nav .cta,.tone-pink .nav .cta{border-color:rgba(252,246,236,.55)}
+
+/* buttons / links */
+.btn{display:inline-flex;align-items:center;gap:12px;border-radius:999px;padding:14px 22px;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;line-height:1}
+.btn-pink{background:var(--pink);color:var(--creme)}
+.btn-ink{background:var(--ink);color:var(--creme)}
+.btn-ghost{border:1px solid currentColor}
+.btn-creme{background:var(--creme);color:var(--ink)}
+.arrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;border-bottom:1px solid currentColor;padding-bottom:5px}
+
+/* chapter mark bottom right */
+.mark{position:absolute;right:var(--gutter);bottom:24px;text-align:right;z-index:20}
+.mark .n{font-family:"Bodoni Moda",serif;font-size:30px;line-height:1}
+.mark small{display:block;font-size:9px;letter-spacing:.34em;text-transform:uppercase;opacity:.55;margin-top:6px}
+.vert{position:absolute;left:var(--gutter);bottom:24px;transform-origin:left bottom;transform:rotate(-90deg) translateY(100%);font-size:9px;letter-spacing:.42em;text-transform:uppercase;opacity:.5;white-space:nowrap;z-index:20}
+
+/* film + light */
+.film{position:absolute;inset:0;background-size:cover;background-position:center}
+.grade{position:absolute;inset:0;pointer-events:none}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.07;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(90% 80% at 50% 45%,transparent 45%,rgba(0,0,0,.55) 100%)}
+.light{position:absolute;border-radius:50%;filter:blur(60px);pointer-events:none}
+
+/* glossy objects (renders, placeholders for real-time 3D) */
+.obj{position:absolute;pointer-events:none;filter:drop-shadow(0 30px 40px rgba(26,18,22,.18))}
+.obj img{width:100%;height:auto;display:block}
+
+/* hairline + grid helpers */
+.hr{height:1px;background:currentColor;opacity:.14}
+.row{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
+
+/* mobile */
+@media (max-width:600px){
+  :root{--d1:15.5vw;--d2:11vw;--d3:8vw;--d4:5.6vw;--line:17px}
+  .nav{top:16px;gap:14px;font-size:9px}
+  .nav .items{display:none}
+  .nav .cta{padding:8px 12px;margin-left:auto}
+  .vert{display:none}
+  .mark{bottom:14px}.mark .n{font-size:22px}
+  p.copy{font-size:14px}
+}

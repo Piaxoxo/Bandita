@@ -1,0 +1,83 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04 Beweisstücke</title><link rel="stylesheet" href="tokens.css">
+<style>
+.hall{position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 110%,rgba(255,138,91,.22) 0%,transparent 60%),radial-gradient(50% 40% at 20% 10%,rgba(255,92,158,.14) 0%,transparent 60%),var(--ink)}
+.floor{position:absolute;left:0;right:0;bottom:0;height:34vh;background:linear-gradient(180deg,transparent,rgba(255,255,255,.04));border-top:1px solid rgba(252,246,236,.06)}
+.head{position:absolute;left:var(--gutter);right:var(--gutter);top:11vh;z-index:5;display:flex;justify-content:space-between;align-items:flex-end;gap:4vw}
+.head h2{margin-top:1vh}
+.head p.copy{max-width:40ch;font-size:14px;color:rgba(252,246,236,.75)}
+.stage{position:absolute;left:0;right:0;top:27vh;height:50vh;perspective:1600px;z-index:4}
+.card{position:absolute;left:50%;top:50%;width:19vw;aspect-ratio:4/5;transform-style:preserve-3d;border-radius:14px;overflow:hidden;background:#111;box-shadow:0 40px 80px rgba(0,0,0,.5);border:1px solid rgba(255,214,226,.25)}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(255,255,255,.22),transparent 40%,rgba(255,92,158,.12) 100%)}
+.card.side{filter:brightness(.7) saturate(.85)}
+.card.side img{filter:blur(.6px)}
+.card.c0{transform:translate(-50%,-50%) translateX(-56vw) rotateY(44deg) scale(.72);opacity:.5}
+.card.c1{transform:translate(-50%,-50%) translateX(-31vw) rotateY(34deg) scale(.86)}
+.card.c3{transform:translate(-50%,-50%) translateX(31vw) rotateY(-34deg) scale(.86)}
+.card.c4{transform:translate(-50%,-50%) translateX(56vw) rotateY(-44deg) scale(.72);opacity:.5}
+.card.mid{transform:translate(-50%,-50%) scale(1.02);width:40vw;aspect-ratio:16/10;border-radius:12px;background:#0a0a0a;border-color:rgba(255,214,226,.4)}
+.card.mid::after{display:none}
+.chrome{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#141414;border-bottom:1px solid rgba(252,246,236,.1)}
+.chrome i{width:7px;height:7px;border-radius:50%;background:rgba(252,246,236,.22)}
+.chrome .url{margin-left:8px;flex:1;background:rgba(0,0,0,.6);border:1px solid rgba(252,246,236,.1);border-radius:3px;padding:4px 10px;font-size:9px;color:rgba(252,246,236,.5)}
+.chrome .url b{color:var(--rose);font-weight:500}
+.chrome .tg{font-size:7.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(252,246,236,.5)}
+.chrome .tg b{color:var(--creme);font-weight:500;background:rgba(252,246,236,.15);padding:3px 6px;border-radius:2px;margin-right:4px}
+.card.mid .site{position:relative;height:calc(100% - 34px)}
+.card.mid .site img{object-position:top}
+.card.mid .chip{position:absolute;right:12px;bottom:12px;font-size:8px;letter-spacing:.2em;text-transform:uppercase;background:rgba(0,0,0,.65);color:rgba(252,246,236,.8);padding:7px 10px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(255,61,154,.5)}
+.cap{position:absolute;left:var(--gutter);right:var(--gutter);bottom:7vh;z-index:6;display:grid;grid-template-columns:2fr 7fr 3fr;align-items:center;gap:3vw}
+.cap .ars{display:flex;gap:10px}
+.cap .ar{width:44px;height:44px;border-radius:50%;border:1px solid rgba(252,246,236,.45);display:grid;place-items:center;font-size:14px}
+.cap .mid{text-align:center}
+.cap .mid h3{font-size:var(--d3);line-height:1;margin-top:.6vh}
+.cap .mid .label{color:rgba(252,246,236,.6)}
+.cap .mid .ed{margin-top:.8vh;color:rgba(252,246,236,.7);font-size:15px}
+.cap .right{display:flex;justify-content:flex-end;align-items:center;gap:18px}
+.dots{display:flex;gap:6px}.dots i{width:5px;height:5px;border-radius:50%;background:rgba(252,246,236,.25)}.dots i.on{background:var(--pink)}
+.index{position:absolute;left:var(--gutter);right:var(--gutter);bottom:22px;z-index:6;font-size:8.5px;letter-spacing:.26em;text-transform:uppercase;color:rgba(252,246,236,.4);display:flex;gap:16px;flex-wrap:wrap}
+.index b{color:rgba(252,246,236,.85);font-weight:500}
+@media (max-width:600px){
+  .head{display:block;top:10vh}.head p.copy{display:none}
+  .stage{top:24vh;height:46vh;perspective:900px}
+  .card{width:44vw}
+  .card.c0,.card.c4{display:none}
+  .card.c1{transform:translate(-50%,-50%) translateX(-40vw) rotateY(34deg) scale(.8)}
+  .card.c3{transform:translate(-50%,-50%) translateX(40vw) rotateY(-34deg) scale(.8)}
+  .card.mid{width:80vw;aspect-ratio:4/5}
+  .chrome .tg{display:none}
+  .cap{display:block;bottom:9vh}
+  .cap .ars{display:none}.cap .mid{text-align:left}.cap .mid h3{font-size:8vw}.cap .mid .ed{font-size:14px}
+  .cap .right{justify-content:flex-start;margin-top:1.4vh}
+  .index{display:none}
+}
+</style></head><body>
+<section class="screen tone-ink">
+  <div class="hall"></div><div class="floor"></div>
+  <nav class="nav"><span class="wm">BANDITA<small>Kreativagentur · Wien</small></span>
+    <span class="items"><span>Leistungen</span><span style="color:var(--rose)">Beweisstücke</span><span>Das Haus</span><span>Der erste Tag</span></span>
+    <span class="lang">DE / EN</span><span class="cta">Drei Fragen →</span></nav>
+  <div class="head">
+    <div><p class="label muted">04 · Beweisstücke</p><h2 class="display d2">Was wir mitgenommen haben.</h2></div>
+    <p class="copy">Keine Bilderwand. Jedes Projekt ist ein Beweisstück mit Nummer, Kunde, Aufgabe und dem, was danach anders war. Websites stehen hier echt und klickbar.</p>
+  </div>
+  <div class="stage">
+    <div class="card side c0"><img src="/public/portfolio/plein/01.jpg" alt=""></div>
+    <div class="card side c1"><img src="/public/portfolio/plein/03.jpg" alt=""></div>
+    <div class="card mid">
+      <div class="chrome"><i></i><i></i><i></i><span class="url">https://<b>befree-hostel.com</b></span><span class="tg"><b>Desktop</b>Mobil · Vollbild</span></div>
+      <div class="site"><img src="/public/portfolio/befree/01.jpg" alt=""><span class="chip">Klicken zum Bedienen</span></div>
+    </div>
+    <div class="card side c3"><img src="/public/portfolio/innsider/01.jpg" alt=""></div>
+    <div class="card side c4"><img src="/public/portfolio/hotel/01.jpg" alt=""></div>
+  </div>
+  <div class="cap">
+    <div class="ars"><span class="ar">←</span><span class="ar">→</span></div>
+    <div class="mid"><p class="label">Beweisstück 03 · Web</p><h3 class="display">Be Free</h3><p class="ed editorial">Hostel-Website · Wien · die Website, echt und klickbar</p></div>
+    <div class="right"><div class="dots"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="arrow">Deins? →</span></div>
+  </div>
+  <div class="index"><span>01 Andre Leherb</span><span>02 Philipp Plein</span><b>03 Be Free</b><span>04 Inn|Sider</span><span>05 Hotel &amp; Restaurant</span><span>06 Kern</span><span>07 Reise-Filme</span><span>08 Wiener Bar</span><span>09 Besser Reisen</span><span>10 ANTISLOP+</span></div>
+  <div class="grain"></div><div class="vig"></div>
+</section>
+</body></html>

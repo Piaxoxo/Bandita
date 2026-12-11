@@ -1,0 +1,54 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>05 Haltung</title><link rel="stylesheet" href="tokens.css">
+<style>
+.wrap{position:absolute;left:var(--gutter);right:var(--gutter);top:12vh;bottom:9vh;z-index:10;display:grid;grid-template-columns:7fr 5fr;column-gap:4vw}
+.man{display:flex;flex-direction:column;justify-content:center}
+.man .lines{margin-top:2.4vh;display:flex;flex-direction:column;gap:1.1vh}
+.man .lines p{font-size:clamp(18px,1.55vw,24px);line-height:1.28;font-family:"Bodoni Moda",serif;font-variation-settings:"opsz" 48;font-weight:400;max-width:34ch}
+.man .lines p:nth-child(odd){padding-left:5vw}
+.man .motto{margin-top:3.6vh;font-size:var(--d3);line-height:1.02;color:var(--pink);font-style:italic;font-weight:400;max-width:22ch}
+.man .cta{margin-top:3vh}
+.ill{position:relative;display:flex;align-items:center;justify-content:flex-end}
+.ill img{width:84%;max-height:70vh;object-fit:contain}
+.ill .tag{position:absolute;left:0;bottom:0;font-size:9px;letter-spacing:.3em;text-transform:uppercase;opacity:.5;max-width:18ch;line-height:1.8}
+.obj.sphere{width:11vw;left:44vw;top:6vh;opacity:.95}
+.band{position:absolute;left:-5vw;right:-5vw;top:58vh;height:4.5vw;transform:rotate(-7deg);background:linear-gradient(90deg,#FB003F,#FF5C9E 50%,#FB003F);opacity:.9;z-index:3;box-shadow:0 20px 40px rgba(251,0,63,.2)}
+.band::after{content:"";position:absolute;left:0;right:0;top:30%;height:14%;background:rgba(255,255,255,.35);filter:blur(2px)}
+@media (max-width:600px){
+  .wrap{display:block;top:11vh}
+  .man .lines p{font-size:17px;max-width:none}
+  .man .lines p:nth-child(odd){padding-left:6vw}
+  .man .motto{font-size:7.4vw;margin-top:2.6vh}
+  .ill{position:absolute;right:-8vw;bottom:-4vh;width:62vw;opacity:.55}
+  .ill .tag{display:none}
+  .obj.sphere{width:26vw;left:auto;right:-6vw;top:8vh}
+  .band{top:auto;bottom:12vh;height:9vw}
+}
+</style></head><body>
+<section class="screen tone-creme">
+  <nav class="nav"><span class="wm">BANDITA<small>Kreativagentur · Wien</small></span>
+    <span class="items"><span>Leistungen</span><span>Beweisstücke</span><span>Das Haus</span><span>Der erste Tag</span></span>
+    <span class="lang">DE / EN</span><span class="cta">Drei Fragen →</span></nav>
+  <div class="obj sphere"><img src="objects/sphere.png" alt=""></div>
+  <div class="band"></div>
+  <div class="wrap">
+    <div class="man">
+      <p class="label muted">05 · Haltung</p>
+      <h2 class="display d2" style="margin-top:1vh">Brav war gestern.</h2>
+      <div class="lines">
+        <p>Wir glauben nicht an Durchschnitt, aber das sagt jeder. Also sagen wir, was wir tun.</p>
+        <p>Wir lernen dich kennen, bevor wir dich gestalten.</p>
+        <p>Wir haben Ideen wie Blitze, und wir trauen keinem, bevor er sich bewiesen hat.</p>
+        <p>Wir drehen mit Kinokameras, weil man den Unterschied sieht.</p>
+        <p>Wir sind drei Generationen Film und Werbung, und wir sind trotzdem erst am Anfang.</p>
+        <p>Wir stehlen Aufmerksamkeit. Und geben sie dir zurück.</p>
+      </div>
+      <p class="motto display">We don't think outside the box. We redesign the fucking box.</p>
+      <div class="cta"><span class="arrow">Einverstanden? Drei Fragen →</span></div>
+    </div>
+    <div class="ill"><img src="objects/banditin-linie.png" alt=""><span class="tag">Die Banditin · Illustration aus dem Brand Guide · zeichnet sich beim Scrollen als Linie</span></div>
+  </div>
+  <div class="vert">Haltung · Creme · Seide</div>
+  <div class="mark"><span class="n">05</span><small>Zeilen im Takt des Scrollens</small></div>
+</section>
+</body></html>

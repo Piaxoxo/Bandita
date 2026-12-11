@@ -1,0 +1,63 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>08 Drei Fragen</title><link rel="stylesheet" href="tokens.css">
+<style>
+.bg{position:absolute;inset:0;background:radial-gradient(60% 50% at 70% 40%,rgba(251,0,63,.22),transparent 70%),radial-gradient(40% 40% at 20% 90%,rgba(255,138,91,.14),transparent 70%),var(--ink)}
+.wrap{position:absolute;left:var(--gutter);right:var(--gutter);top:12vh;bottom:9vh;z-index:10;display:grid;grid-template-columns:5fr 7fr;column-gap:5vw}
+.l h2{margin-top:1vh}
+.l .rock{margin-top:1.6vh;color:var(--rose)}
+.l p.copy{margin-top:2.4vh;color:rgba(252,246,236,.72);font-size:14.5px}
+.q{margin-top:3.2vh;display:flex;flex-direction:column;gap:2.2vh}
+.q .f{border-bottom:1px solid rgba(252,246,236,.25);padding-bottom:10px}
+.q .f .lab{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(252,246,236,.55)}
+.q .f .val{margin-top:6px;font-family:"Bodoni Moda",serif;font-size:20px;color:var(--creme)}
+.q .f .val i{display:inline-block;width:1px;height:20px;background:var(--pink);vertical-align:-3px;margin-left:2px}
+.q .f .val.ph{color:rgba(252,246,236,.35)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chips span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(252,246,236,.3);border-radius:999px;padding:7px 12px;color:rgba(252,246,236,.75)}
+.chips span.on{background:var(--pink);border-color:var(--pink);color:var(--creme)}
+.q .cta{margin-top:1vh;display:flex;gap:16px;align-items:center}
+.q .cta small{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:rgba(252,246,236,.45)}
+.glass{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(255,214,226,.25);background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02) 50%,rgba(251,0,63,.08));box-shadow:0 40px 100px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;backdrop-filter:blur(10px)}
+.glass .name{font-size:clamp(60px,8vw,140px);line-height:1;color:var(--creme);text-shadow:0 0 40px rgba(251,0,63,.6),0 0 2px rgba(251,0,63,.9);letter-spacing:-.02em}
+.glass .name i{font-style:normal;color:rgba(252,246,236,.28)}
+.glass .hint{position:absolute;left:28px;bottom:22px;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(252,246,236,.55)}
+.glass .hint b{color:var(--rose);font-weight:500}
+.glass .refl{position:absolute;left:-20%;top:-40%;width:60%;height:180%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.08),transparent);transform:rotate(12deg)}
+.glass .beam{position:absolute;right:-10%;top:-20%;width:40%;height:140%;background:linear-gradient(100deg,transparent,rgba(251,0,63,.25),transparent);transform:rotate(14deg);filter:blur(10px)}
+@media (max-width:600px){
+  .wrap{display:block;top:11vh}
+  .l p.copy{display:none}
+  .glass{margin-top:2.4vh;height:26vh;border-radius:12px}
+  .glass .name{font-size:14vw}.glass .hint{left:14px;bottom:12px}
+  .q{margin-top:2.4vh;gap:1.6vh}
+  .chips span{padding:6px 10px;font-size:9px}
+}
+</style></head><body>
+<section class="screen tone-ink">
+  <div class="bg"></div>
+  <nav class="nav"><span class="wm">BANDITA<small>Kreativagentur · Wien</small></span>
+    <span class="items"><span>Leistungen</span><span>Beweisstücke</span><span>Das Haus</span><span>Der erste Tag</span></span>
+    <span class="lang">DE / EN</span><span class="cta" style="background:var(--pink);border-color:var(--pink)">Drei Fragen →</span></nav>
+  <div class="wrap">
+    <div class="l">
+      <p class="label muted">08 · Drei Fragen</p>
+      <h2 class="display d2">Drei Fragen.</h2>
+      <p class="rock editorial">Dann reden wir. Dreißig Minuten, online, kostenlos.</p>
+      <p class="copy">Kein Formular mit zehn Feldern. Drei Fragen, und am Ende ein Termin mit Pia-Alice.</p>
+      <div class="q">
+        <div class="f"><div class="lab">1 · Wie heißt deine Marke?</div><div class="val">Deine Marke<i></i></div></div>
+        <div class="f"><div class="lab">2 · Was soll man an dir bemerken?</div><div class="chips"><span>Mehr Gäste</span><span class="on">Mehr Anfragen</span><span>Direktbuchungen</span><span class="on">Eine Marke, die man erkennt</span><span>Content, den man teilt</span><span>Weiß ich noch nicht</span></div></div>
+        <div class="f"><div class="lab">3 · Wann hast du dreißig Minuten?</div><div class="val ph">Termin wählen</div></div>
+        <div class="cta"><span class="btn btn-pink">Termin, dann reden wir →</span><small>Kein Newsletter, keine Weitergabe</small></div>
+      </div>
+    </div>
+    <div class="glass"><div class="refl"></div><div class="beam"></div>
+      <div class="name display">Deine<i>Marke</i></div>
+      <div class="hint">So würde sie bei uns beginnen · <b>Name hinter Glas, Pink beleuchtet</b></div>
+    </div>
+  </div>
+  <div class="vert">Drei Fragen · Ink · Glas</div>
+  <div class="mark"><span class="n">08</span><small>Tippen: Name erscheint</small></div>
+  <div class="grain"></div><div class="vig"></div>
+</section>
+</body></html>

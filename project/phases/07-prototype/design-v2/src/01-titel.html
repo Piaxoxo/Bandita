@@ -1,0 +1,51 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>01 Titel</title><link rel="stylesheet" href="tokens.css">
+<style>
+.film{background-image:url(/public/editorial/set-rig.jpg);background-position:62% 50%;filter:saturate(.85) contrast(1.05)}
+.grade{background:linear-gradient(90deg,rgba(26,18,22,.96) 0%,rgba(26,18,22,.78) 38%,rgba(26,18,22,.35) 70%,rgba(26,18,22,.55) 100%),linear-gradient(0deg,rgba(26,18,22,.9) 0%,transparent 40%)}
+.l1{width:46vw;height:46vw;left:48vw;top:-6vw;background:rgba(255,92,158,.22)}
+.l2{width:30vw;height:30vw;left:-8vw;bottom:-10vw;background:rgba(255,138,91,.16)}
+.hero{position:absolute;left:var(--gutter);bottom:10vh;z-index:10;max-width:62vw}
+.kicker{display:flex;gap:14px;align-items:center;margin-bottom:2.6vh;opacity:.8}
+.kicker i{display:inline-block;width:28px;height:1px;background:var(--rose)}
+h1{font-size:var(--d1);line-height:.9}
+h1 .w2{display:block;color:var(--pink);font-style:italic;font-weight:400;padding-left:.06em}
+.sub{margin-top:3.2vh;max-width:40ch;font-size:var(--line);color:rgba(252,246,236,.86)}
+.ctas{display:flex;gap:18px;align-items:center;margin-top:3.4vh}
+.ctas .arrow{color:rgba(252,246,236,.75);border-color:rgba(252,246,236,.4)}
+.med{position:absolute;right:4vw;top:50%;transform:translateY(-52%);width:40vw;z-index:5;filter:drop-shadow(0 0 60px rgba(251,0,63,.25))}
+.med img{width:100%;display:block;mix-blend-mode:screen;opacity:.95}
+.scan{position:absolute;inset:0;pointer-events:none;opacity:.05;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,92,158,.9) 3px 4px)}
+.strip{position:absolute;right:var(--gutter);bottom:24px;display:flex;gap:22px;align-items:center;z-index:12;font-size:9px;letter-spacing:.32em;text-transform:uppercase;opacity:.6}
+.strip b{font-weight:500;color:var(--gelb);opacity:1}
+.scroll{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:1px;height:46px;background:linear-gradient(180deg,rgba(252,246,236,.6),transparent);z-index:12}
+@media (max-width:600px){
+  .film{background-position:70% 50%}
+  .grade{background:linear-gradient(0deg,rgba(26,18,22,.98) 0%,rgba(26,18,22,.86) 45%,rgba(26,18,22,.3) 100%)}
+  .hero{max-width:none;right:var(--gutter);bottom:9vh}
+  h1{font-size:var(--d1)}
+  .sub{font-size:16px;margin-top:2.4vh;max-width:none}
+  .ctas{margin-top:2.6vh;gap:14px}
+  .med{width:72vw;right:-14vw;top:13vh;transform:none;opacity:.9}
+  .strip{display:none}.scroll{display:none}
+}
+</style></head><body>
+<section class="screen tone-ink">
+  <div class="film"></div><div class="grade"></div>
+  <div class="light l1"></div><div class="light l2"></div>
+  <nav class="nav"><span class="wm">BANDITA<small>Kreativagentur · Wien</small></span>
+    <span class="items"><span>Leistungen</span><span>Beweisstücke</span><span>Das Haus</span><span>Der erste Tag</span></span>
+    <span class="lang">DE / EN</span><span class="cta">Drei Fragen →</span></nav>
+  <div class="med"><img src="objects/medaillon-glas.png" alt=""></div>
+  <div class="scan"></div>
+  <div class="hero">
+    <div class="kicker label"><i></i>Marke · Web · Film &amp; Bild · Social</div>
+    <h1 class="display">Brav war<span class="w2">gestern.</span></h1>
+    <p class="sub editorial">Bandita stiehlt Aufmerksamkeit für Marken, die nicht vergessen werden wollen.</p>
+    <div class="ctas"><span class="btn btn-pink">Drei Fragen →</span><span class="arrow">Beweisstücke ansehen ↓</span></div>
+  </div>
+  <div class="scroll"></div>
+  <div class="strip"><span>Film: eigener Dreh, Set-Still</span><span>·</span><span>Medaillon: Tripo, Glas</span><span>·</span><b>01</b></div>
+  <div class="grain"></div><div class="vig"></div>
+</section>
+</body></html>

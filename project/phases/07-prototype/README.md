@@ -94,10 +94,21 @@ Offen: Richtungsentscheidung (siehe `decisions.md` O-004) vor jedem weiteren Umb
 - Weiches Scrollen (Lenis) für die ganze Seite; ScrollTrigger und die gepinnten Kapitel laufen unverändert, reduzierte Bewegung und Stufe C bleiben nativ.
 - Die fliegenden Objekte sind Platzhalter aus Grundformen (Kugel, Knoten, Ring, Tropfen) in Glanzmaterial. Die Kundin hat angeboten, Zutaten-Modelle mit Tripo zu erzeugen (F-026); dafür ist ein Slot je Cocktail vorgesehen (GLB, Draco-komprimiert, unter 1 MB, Y-up, Ursprung in der Mitte).
 
+## Zweite Rückmeldung und Neustart, 11.12.2026 (D-023)
+
+Wortlaut: „es gefällt mir noch immer nicht … und vor allem du hast die ganzen Websites beim Portfolio vergessen“ und „nein nein nein weil mir gefällt die ganze Seite nicht“. Auf die Rückfrage mit drei Varianten: **„Prototyp komplett neu denken“**; Störfaktoren: Größe und Typografie, 3D-Objekte, Farben und Hintergründe, Bewegung und Effekte (alle vier).
+
+Konsequenz:
+
+- `07-Website/` ist **eingefroren**. Kein Weiterbau, keine Gestaltungsänderung; die Vercel-Vorschau bleibt als Referenz stehen. Die unfertige Portfolio-Erweiterung (Websites in den Beweisstücken) wurde zurückgesetzt, bevor sie committet war; die dafür kopierten Portfolio-Dateien liegen unversioniert in `07-Website/public/portfolio/` und werden erst mit dem neuen Bau gebraucht.
+- Das neue Design entsteht zuerst als **statische Screens**: `design-v2/README.md`, Screens in `design-v2/screens/`, Quellen in `design-v2/src/`. Neun Bildschirme Desktop und Handy plus ein Systemblatt. Freigabe je Bildschirm in der Tabelle dort.
+- Die Freigabetabelle oben (Prototyp) ist damit hinfällig; sie bleibt als Protokoll stehen.
+
 ## Offene Fragen
 
-- F-025 Richtung nach der Rückmeldung vom 11.12.2026: Prototyp in Richtung Live-Seite korrigieren (Typo kleiner, Smooth-Scroll, schwebende Objekte, Film im Hero) oder die Live-Seite als Basis weiterentwickeln? Entscheidung der Kundin (O-004).
-- F-026 Stiletto: modelliertes 3D-Modell (3D-Artist oder lizenziertes Modell) oder Objekt verwerfen.
+- F-025 erledigt durch D-023.
+- F-026 Stiletto: **gestrichen** im Design v2 (kein modelliertes Objekt, keine Couture-Qualität erreichbar ohne Modell). Signatur-Objekt ist das Medaillon; Begleiter in Rosé. Tripo-Objekte von Pia-Alice (Cocktailglas, Filmklappe, Zutaten) werden eingeplant.
+- F-027 Freigabe der Screens in `design-v2/` Bildschirm für Bildschirm; zwei neue Textstellen (drei Schritte „Der erste Tag“, Teaser im Schaustück) brauchen Freigabe.
 - F-023 Freigabe der Startseite Bildschirm für Bildschirm (Tabelle oben). Stand 11.12.: nicht freigegeben.
 - F-024 Reihenfolge der weiteren Seiten nach Freigabe: Leistungen, Beweisstücke, Das Haus, Der erste Tag, Drei Fragen, Impressum, Datenschutz, EN.
 - F-019 Stiletto-Form (Proof of Concept) bestätigen oder Blender-Feinmodell beauftragen.

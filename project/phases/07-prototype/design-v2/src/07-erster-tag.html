@@ -1,0 +1,54 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>07 Der erste Tag</title><link rel="stylesheet" href="tokens.css">
+<style>
+.wrap{position:absolute;left:var(--gutter);right:var(--gutter);top:12vh;bottom:10vh;z-index:10;display:grid;grid-template-columns:5fr 7fr;column-gap:5vw;align-items:center}
+.l h2{margin-top:1vh}
+.l .price{margin-top:3vh;display:flex;align-items:baseline;gap:14px}
+.l .price .big{font-size:var(--d1);line-height:.9;color:var(--pink)}
+.l .price small{font-size:10px;letter-spacing:.3em;text-transform:uppercase;opacity:.6;line-height:1.7}
+.l p.copy{margin-top:2.6vh}
+.l .cta{margin-top:3vh;display:flex;gap:18px;align-items:center}
+.steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;align-items:stretch}
+.step{position:relative;padding:3vh 0 0;border-top:1px solid rgba(26,18,22,.18);min-height:36vh}
+.step .n{font-size:44px;color:var(--drose)}
+.step h3{font-size:var(--d4);line-height:1.15;margin-top:1.6vh;font-weight:500}
+.step p{margin-top:1.2vh;font-size:13.5px;line-height:1.6;opacity:.75}
+.photo{position:absolute;right:0;bottom:0;width:30vw;height:34vh;overflow:hidden;z-index:2}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:saturate(.9)}
+.photo span{position:absolute;left:14px;bottom:12px;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(252,246,236,.85)}
+.obj.ring{width:10vw;left:44vw;bottom:5vh;transform:rotate(30deg)}
+.wrap{align-items:start;top:14vh}
+@media (max-width:600px){
+  .wrap{display:block;top:11vh;bottom:auto}
+  .l .price .big{font-size:18vw}
+  .l p.copy{max-width:none;font-size:14px}
+  .steps{display:block;margin-top:2.6vh}
+  .step{min-height:0;padding:1.6vh 0;display:grid;grid-template-columns:40px 1fr;column-gap:12px}
+  .step .n{font-size:22px}.step h3{margin-top:0;font-size:16px}.step p{grid-column:2;margin-top:4px;font-size:12.5px}
+  .photo{display:none}
+  .obj.ring{width:34vw;right:-12vw;top:4vh}
+}
+</style></head><body>
+<section class="screen tone-creme">
+  <nav class="nav"><span class="wm">BANDITA<small>Kreativagentur · Wien</small></span>
+    <span class="items"><span>Leistungen</span><span>Beweisstücke</span><span>Das Haus</span><span style="color:var(--pink)">Der erste Tag</span></span>
+    <span class="lang">DE / EN</span><span class="cta">Drei Fragen →</span></nav>
+  <div class="obj ring"><img src="objects/ring.png" alt=""></div>
+  <div class="wrap">
+    <div class="l">
+      <p class="label muted">07 · Der erste Tag</p>
+      <h2 class="display d2">Ein Tag mit<br><span style="white-space:nowrap">Pia-Alice.</span></h2>
+      <div class="price"><span class="num big">800</span><small>Euro<br>zur Hälfte anrechenbar</small></div>
+      <p class="copy">Danach weißt du, was deine Marke braucht. Ein Tag mit der Gründerin, danach ein Papier: Positionierung, Wunschkunde, Richtungen, Empfehlung. Zur Hälfte anrechenbar auf dein Projekt.</p>
+      <div class="cta"><span class="btn btn-ink">Tag buchen, 800 Euro →</span><span class="arrow">Erst drei Fragen</span></div>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="num n">1</span><h3 class="display">Wer kauft bei dir, und warum?</h3><p>Der Vormittag gehört dir: Ausgangslage, Wunschkunde, das Ziel in deinen Worten. Keine Idee, bevor wir dich kennen.</p></div>
+      <div class="step"><span class="num n">2</span><h3 class="display">Der Blitz. Und die Prüfung.</h3><p>Am Nachmittag Richtungen: Bild, Satz, Idee. Dann die Frage, ob sie hält. Was nicht besteht, bleibt in der Schublade.</p></div>
+      <div class="step"><span class="num n">3</span><h3 class="display">Ein Papier, das du am Telefon sagen kannst.</h3><p>Positionierung in einem Satz, Wunschkunde beschrieben, Empfehlung: Workshop, Projekt, oder du brauchst uns nicht.</p></div>
+    </div>
+  </div>
+  <div class="photo"><img src="/public/about/pia-vineyard.jpg" alt=""><span>Pia-Alice · vor Ort</span></div>
+  <div class="vert">Der erste Tag · Creme · Seide</div>
+</section>
+</body></html>

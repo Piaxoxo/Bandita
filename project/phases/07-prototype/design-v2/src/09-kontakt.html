@@ -1,0 +1,63 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>09 Kontakt</title><link rel="stylesheet" href="tokens.css">
+<style>
+.burst{position:absolute;inset:0;background:radial-gradient(50% 45% at 65% 45%,rgba(255,255,255,.22),transparent 70%),radial-gradient(70% 60% at 20% 100%,rgba(158,48,80,.5),transparent 70%)}
+.wrap{position:absolute;left:var(--gutter);right:var(--gutter);top:13vh;bottom:11vh;z-index:10;display:grid;grid-template-columns:6fr 6fr;column-gap:6vw}
+.l h2{margin-top:1vh}
+.l .rock{margin-top:1.6vh;color:rgba(252,246,236,.85)}
+.l .mail{margin-top:3.4vh;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.l .mail .addr{font-family:"Bodoni Moda",serif;font-size:var(--d4);letter-spacing:.01em}
+.l .mail .copy{font-size:9px;letter-spacing:.26em;text-transform:uppercase;border:1px solid rgba(252,246,236,.6);border-radius:999px;padding:7px 12px}
+.l .lines{margin-top:2.4vh;font-size:13.5px;line-height:1.8;color:rgba(252,246,236,.85)}
+.l .lines b{font-weight:500;color:var(--creme)}
+.l .social{margin-top:2.6vh;display:flex;gap:18px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(252,246,236,.8)}
+.form{display:flex;flex-direction:column;justify-content:center;gap:2.4vh}
+.form .f{border-bottom:1px solid rgba(252,246,236,.45);padding-bottom:10px}
+.form .f .lab{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(252,246,236,.7)}
+.form .f .val{margin-top:6px;font-family:"Bodoni Moda",serif;font-size:18px;color:rgba(252,246,236,.5)}
+.form .send{display:flex;align-items:center;gap:18px;margin-top:1vh}
+.form .send small{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:rgba(252,246,236,.6);max-width:30ch;line-height:1.7}
+.foot{position:absolute;left:var(--gutter);right:var(--gutter);bottom:22px;z-index:12;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(252,246,236,.7)}
+.foot span+span{margin-left:20px}
+.obj.cube{width:11vw;right:8vw;top:6vh;transform:rotate(-10deg);opacity:.95}
+.obj.drop{width:7vw;left:46vw;bottom:14vh;transform:rotate(30deg)}
+.spark{position:absolute;border-radius:50%;background:var(--creme);opacity:.8}
+@media (max-width:600px){
+  .wrap{display:block;top:11vh}
+  .l .mail .addr{font-size:19px}
+  .l .lines{font-size:12.5px}
+  .form{margin-top:3vh;gap:1.8vh}
+  .form .send small{display:none}
+  .foot{display:block;line-height:2}
+  .foot span+span{margin-left:12px}
+  .obj.cube{width:26vw;right:-6vw;top:7vh}.obj.drop{display:none}
+}
+</style></head><body>
+<section class="screen tone-pink">
+  <div class="burst"></div>
+  <nav class="nav"><span class="wm">BANDITA<small>Kreativagentur · Wien</small></span>
+    <span class="items"><span>Leistungen</span><span>Beweisstücke</span><span>Das Haus</span><span>Der erste Tag</span></span>
+    <span class="lang">DE / EN</span><span class="cta">Drei Fragen →</span></nav>
+  <div class="obj cube"><img src="objects/cube.png" alt=""></div>
+  <div class="obj drop"><img src="objects/drop.png" alt=""></div>
+  <span class="spark" style="left:62%;top:22%;width:5px;height:5px"></span><span class="spark" style="left:71%;top:60%;width:3px;height:3px"></span><span class="spark" style="left:40%;top:70%;width:4px;height:4px"></span><span class="spark" style="left:85%;top:38%;width:3px;height:3px"></span>
+  <div class="wrap">
+    <div class="l">
+      <p class="label" style="opacity:.8">Kontakt</p>
+      <h2 class="display d2">Bandita · Wien</h2>
+      <p class="rock editorial">Man bemerkt dich. Oder man vergisst dich. Wir sorgen für Ersteres.</p>
+      <div class="mail"><span class="addr">office@bandita.agency</span><span class="copy">Kopieren</span></div>
+      <div class="lines"><b>Antwort innerhalb eines Werktags.</b><br>Wenn niemand abhebt, drehen wir gerade. Wir rufen zurück.<br>Öffnungszeiten: keine. Wir arbeiten, wenn die Idee kommt.</div>
+      <div class="social"><span>Instagram</span><span>Facebook</span><span>LinkedIn</span></div>
+    </div>
+    <div class="form">
+      <div class="f"><div class="lab">Dein Name</div><div class="val">Vor- und Nachname</div></div>
+      <div class="f"><div class="lab">Deine E-Mail</div><div class="val">Damit die Antwort ankommt</div></div>
+      <div class="f"><div class="lab">Worum geht es?</div><div class="val">Zwei Sätze reichen</div></div>
+      <div class="send"><span class="btn btn-creme">Senden →</span><small>Wir speichern deine Angaben für dieses Gespräch und für nichts anderes. Kein Mailprogramm öffnet sich.</small></div>
+    </div>
+  </div>
+  <div class="foot"><div><span>Manifest</span><span>Impressum</span><span>Datenschutz</span><span>Barrierefreiheit</span><span>EN</span></div><div>© Bandita · Wien</div></div>
+  <div class="grain"></div>
+</section>
+</body></html>

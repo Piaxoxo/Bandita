@@ -1,0 +1,58 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>02 Leistungen</title><link rel="stylesheet" href="tokens.css">
+<style>
+.wrap{position:absolute;left:var(--gutter);right:var(--gutter);top:12vh;bottom:9vh;display:grid;grid-template-columns:5fr 7fr;column-gap:5vw;z-index:10}
+.left h2{margin-top:1.4vh}
+.left .rock{margin-top:1.6vh;color:var(--drose)}
+.left p.copy{margin-top:3vh}
+.left .photo{position:relative;margin-top:3.6vh;width:min(26vw,360px);aspect-ratio:4/3;overflow:hidden;background:#111}
+.left .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.left .photo .key{position:absolute;left:0;bottom:0;right:0;height:2px;background:var(--pink)}
+.left .photo figcaption{position:absolute;left:12px;bottom:12px;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(252,246,236,.8)}
+.list{display:flex;flex-direction:column;justify-content:center}
+.item{display:grid;grid-template-columns:64px 1fr auto;align-items:baseline;column-gap:22px;padding:2.6vh 0;border-top:1px solid rgba(26,18,22,.14)}
+.item:last-child{border-bottom:1px solid rgba(26,18,22,.14)}
+.item .n{font-size:28px;color:var(--drose)}
+.item h3{font-size:var(--d3);line-height:1.02;font-weight:500}
+.item .g{display:block;font-size:var(--line);font-family:"Bodoni Moda",serif;font-style:italic;font-weight:400;font-variation-settings:"opsz" 24;opacity:.7;margin-top:.6vh;letter-spacing:0}
+.item .price{font-size:10px;letter-spacing:.28em;text-transform:uppercase;opacity:.55;white-space:nowrap;align-self:center;text-align:right;line-height:1.7}
+.item .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:10px;vertical-align:middle;transform:translateY(-1px)}
+.obj.knot{width:16vw;right:-6vw;top:13vh;transform:rotate(12deg)}
+.obj.drop{width:9vw;left:36vw;bottom:5vh;transform:rotate(-20deg)}
+.obj.ring{width:12vw;right:22vw;bottom:-5vw;opacity:.95}
+@media (max-width:600px){
+  .wrap{display:block;top:11vh;bottom:auto}
+  .left .photo{display:none}
+  .left p.copy{margin-top:2vh;max-width:none}
+  .list{margin-top:3vh}
+  .item{grid-template-columns:34px 1fr;padding:1.8vh 0}
+  .item .n{font-size:18px}.item .price{display:none}
+  .item h3{font-size:6.4vw}.item .g{font-size:14px;margin-top:3px}
+  .obj.knot{width:40vw;right:-16vw;top:7vh}.obj.drop{display:none}.obj.ring{width:30vw;right:-8vw;bottom:-8vw}
+}
+</style></head><body>
+<section class="screen tone-creme">
+  <nav class="nav"><span class="wm">BANDITA<small>Kreativagentur · Wien</small></span>
+    <span class="items"><span style="color:var(--pink)">Leistungen</span><span>Beweisstücke</span><span>Das Haus</span><span>Der erste Tag</span></span>
+    <span class="lang">DE / EN</span><span class="cta">Drei Fragen →</span></nav>
+  <div class="obj knot"><img src="objects/knot.png" alt=""></div>
+  <div class="obj drop"><img src="objects/drop.png" alt=""></div>
+  <div class="obj ring"><img src="objects/ring.png" alt=""></div>
+  <div class="wrap">
+    <div class="left">
+      <p class="label muted">02 · Leistungen</p>
+      <h2 class="display d2">Vier Dinge.<br>Eine Handschrift.</h2>
+      <p class="rock editorial">Marke, Web, Film &amp; Bild, Social. Mehr brauchst du nicht, weniger reicht nicht.</p>
+      <p class="copy">Wir verkaufen keine Pakete und keine Stunden. Wir verkaufen vier Dinge, die zusammengehören, und du kannst mit jedem davon anfangen. Am Anfang steht fast immer ein Gespräch über dich, nicht über uns. Daraus wird eine Marke, eine Website, ein Film, ein Social-Kanal, oder alles zusammen, in einer Handschrift.</p>
+      <figure class="photo"><img src="/public/editorial/set-dreh.jpg" alt=""><span class="key"></span><figcaption>Am Set · eigener Dreh</figcaption></figure>
+    </div>
+    <div class="list">
+      <div class="item"><span class="num n">01</span><div><h3 class="display"><span class="dot" style="background:var(--pink)"></span>Marke<span class="g">Erst der Mensch. Dann die Marke.</span></h3></div><span class="price">Der erste Tag<br>800 Euro</span></div>
+      <div class="item"><span class="num n">02</span><div><h3 class="display"><span class="dot" style="background:var(--teal)"></span>Web<span class="g">Websites, die man weitererzählt.</span></h3></div><span class="price">Preis auf Anfrage<br>unverbindlich</span></div>
+      <div class="item"><span class="num n">03</span><div><h3 class="display"><span class="dot" style="background:var(--coral)"></span>Film &amp; Bild<span class="g">Gedreht wie Kino. Weil man es sieht.</span></h3></div><span class="price">Preis auf Anfrage<br>unverbindlich</span></div>
+      <div class="item"><span class="num n">04</span><div><h3 class="display"><span class="dot" style="background:var(--gelb)"></span>Social<span class="g">Der Daumen hält an.</span></h3></div><span class="price">ab 890 Euro<br>im Monat</span></div>
+    </div>
+  </div>
+  <div class="mark"><span class="n">02</span><small>Hover: Band färbt sich</small></div>
+</section>
+</body></html>
