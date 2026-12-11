@@ -12,6 +12,7 @@ import House from "@/components/chapters/House";
 import FirstDay from "@/components/chapters/FirstDay";
 import Questions from "@/components/chapters/Questions";
 import Contact from "@/components/chapters/Contact";
+import SmoothScroll from "@/components/SmoothScroll";
 import { ScrollTrigger } from "@/lib/gsap";
 
 const SceneCanvas = dynamic(() => import("@/components/scene/SceneCanvas"), { ssr: false });
@@ -32,6 +33,7 @@ export default function Home() {
   }, []);
   return (
     <div ref={root} className="relative">
+      <SmoothScroll />
       <Nav />
       <main>
         <Title />

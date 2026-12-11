@@ -183,6 +183,63 @@ body {
   .grain::before { opacity: 0.04; }
 }
 
+/* Schaustück "Die Bar": one world per cocktail. Soft colour fields drift slowly,
+   a light shaft crosses; the world wipes in on a slant when the cocktail changes. */
+.world { will-change: clip-path; overflow: hidden; }
+.world .blob {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, var(--c) 0%, transparent 72%);
+  mix-blend-mode: screen;
+  opacity: 0.7;
+  will-change: transform;
+  animation: blob-drift 18s ease-in-out infinite alternate;
+}
+.world .b1 { width: 70vmax; height: 70vmax; left: -22vmax; top: -28vmax; }
+.world .b2 { width: 56vmax; height: 56vmax; right: -16vmax; bottom: -22vmax; animation-duration: 23s; animation-delay: -8s; }
+.world .b3 { width: 42vmax; height: 42vmax; left: 28vw; bottom: -14vmax; opacity: 0.5; animation-duration: 15s; animation-delay: -4s; }
+.world .shaft {
+  position: absolute;
+  inset: -20% -10%;
+  background: linear-gradient(115deg, transparent 36%, rgb(255 255 255 / 0.06) 47%, rgb(255 255 255 / 0.13) 50%, rgb(255 255 255 / 0.05) 54%, transparent 64%);
+  mix-blend-mode: screen;
+  animation: shaft-drift 26s ease-in-out infinite alternate;
+}
+@keyframes blob-drift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(6vw, 5vh, 0) scale(1.14); }
+}
+@keyframes shaft-drift {
+  from { transform: translateX(-6%); }
+  to { transform: translateX(6%); }
+}
+.ticker-idle { animation: ticker-idle 9s ease-in-out infinite alternate; }
+@keyframes ticker-idle {
+  from { transform: translateX(-1.2%); }
+  to { transform: translateX(1.2%); }
+}
+.bar-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 1.1rem;
+  transition: background 0.3s var(--ease-editorial), color 0.3s var(--ease-editorial), transform 0.3s var(--ease-editorial);
+}
+.bar-arrow:hover,
+.bar-arrow:focus-visible { background: rgb(252 246 236 / 0.12); transform: scale(1.06); }
+@media (prefers-reduced-motion: reduce) {
+  .world .blob, .world .shaft, .ticker-idle { animation: none; }
+}
+
+/* Lenis: inertia scroll on native scrolling (see components/SmoothScroll.tsx) */
+html.lenis { scroll-behavior: auto; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
 /* Masked line reveal (typography through a mask, Phase 4). */
 .reveal {
   overflow: hidden;
