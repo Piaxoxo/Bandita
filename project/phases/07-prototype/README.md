@@ -25,7 +25,8 @@ npm run dev        # http://localhost:3007/
 Eigenes Vercel-Projekt `bandita-v2-prototyp` (Team „bandita“, Root `07-Website`, baut aus Branch `v2`). Alle URLs sind mit Vercel Authentication geschützt; sichtbar nur nach Login ins Team. Nicht öffentlich.
 
 - Branch-URL (stabil, zeigt immer den letzten erfolgreichen Build von `v2`): https://bandita-v2-prototyp-git-v2-bandita.vercel.app
-- Stand 10.12.2026: Projekt angelegt, erster Build noch offen. Vercel hat das Tageslimit für Deployments im Free-Plan gemeldet („try again in 24 hours“); der Build wird nach Ablauf angestoßen.
+- Stand 11.12.2026: erster Build fertig (Commit f58fb8b). Jeder Push auf `v2` baut neu. Hinweis: Der Free-Plan erlaubt 100 Deployments pro Tag im ganzen Team; ist das Limit erreicht, bleibt der letzte Build stehen.
+- Die Schriften sind seit diesem Build selbst gehostet (`07-Website/public/fonts`, SIL Open Font License), weil Vercels Build-Maschinen Bodoni Moda nicht von Google laden konnten.
 - Die Vercel-Vorschau des Live-Projekts (`bandita-git-v2-bandita.vercel.app`) zeigt weiterhin die ältere Erkundung, nicht diesen Prototyp.
 
 ## Was der Prototyp zeigt (Reihenfolge der Umsetzung aus dem Briefing)
