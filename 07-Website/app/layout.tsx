@@ -1,17 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Bodoni_Moda, Inter } from "next/font/google";
 import "./globals.css";
 import { de } from "@/content/de";
 import { TierProvider } from "@/lib/tier";
 
-const display = Bodoni_Moda({
-  subsets: ["latin", "latin-ext"],
-  style: ["normal", "italic"],
-  axes: ["opsz"],
-  variable: "--font-display",
-  display: "swap",
-});
-const sans = Inter({ subsets: ["latin", "latin-ext"], weight: ["400", "500"], variable: "--font-sans", display: "swap" });
+// Fonts are self-hosted and declared in globals.css (@font-face), so the build
+// never calls Google Fonts; next/font/google failed on Vercel's build machines.
 
 export const metadata: Metadata = {
   title: de.meta.title,
@@ -22,7 +15,11 @@ export const viewport: Viewport = { themeColor: "#1A1216", width: "device-width"
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="de" className={`${display.variable} ${sans.variable}`}>
+    <html lang="de">
+      <head>
+        <link rel="preload" href="/fonts/bodoni-moda-400-900-normal-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      </head>
       <body>
         <TierProvider>{children}</TierProvider>
       </body>
