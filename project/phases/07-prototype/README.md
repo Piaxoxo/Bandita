@@ -88,6 +88,12 @@ Einschätzung: Das Urteil trifft drei Dinge. (1) Der Stiletto ist die Code-Grund
 
 Offen: Richtungsentscheidung (siehe `decisions.md` O-004) vor jedem weiteren Umbau.
 
+**Erste Antwort, 11.12.2026 (Commit db0c776), unabhängig von der Richtungsentscheidung, weil in jeder Variante nötig:**
+
+- Schaustück „Die Bar“ nach dem Kiwiously-Vorbild neu gebaut: Wechsel per Klick, Pfeil, Pfeiltaste oder Wischen (und von selbst alle 5 s, bis jemand eingreift). Die Welt des nächsten Cocktails schiebt sich schräg herein, der Name läuft seitlich weiter, das Glas schwingt aus und ein, glänzende Objekte in der Farbe des Cocktails fliegen durch die Buchstaben und bleiben schwebend (Zeiger-Parallaxe). Je Cocktail eine eigene Welt aus Farbfeldern und Lichtschacht. Screenshots: `screenshots/schaustueck-v2-desktop.jpg`, `schaustueck-v2-mobile.jpg`.
+- Weiches Scrollen (Lenis) für die ganze Seite; ScrollTrigger und die gepinnten Kapitel laufen unverändert, reduzierte Bewegung und Stufe C bleiben nativ.
+- Die fliegenden Objekte sind Platzhalter aus Grundformen (Kugel, Knoten, Ring, Tropfen) in Glanzmaterial. Die Kundin hat angeboten, Zutaten-Modelle mit Tripo zu erzeugen (F-026); dafür ist ein Slot je Cocktail vorgesehen (GLB, Draco-komprimiert, unter 1 MB, Y-up, Ursprung in der Mitte).
+
 ## Offene Fragen
 
 - F-025 Richtung nach der Rückmeldung vom 11.12.2026: Prototyp in Richtung Live-Seite korrigieren (Typo kleiner, Smooth-Scroll, schwebende Objekte, Film im Hero) oder die Live-Seite als Basis weiterentwickeln? Entscheidung der Kundin (O-004).
