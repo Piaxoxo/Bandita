@@ -100,7 +100,7 @@ Wortlaut: „es gefällt mir noch immer nicht … und vor allem du hast die ganz
 
 Konsequenz:
 
-- `07-Website/` ist **eingefroren**. Kein Weiterbau, keine Gestaltungsänderung; die Vercel-Vorschau bleibt als Referenz stehen. Die unfertige Portfolio-Erweiterung (Websites in den Beweisstücken) wurde zurückgesetzt, bevor sie committet war; die dafür kopierten Portfolio-Dateien liegen unversioniert in `07-Website/public/portfolio/` und werden erst mit dem neuen Bau gebraucht.
+- `07-Website/` ist **eingefroren**. Kein Weiterbau, keine Gestaltungsänderung; die Vercel-Vorschau bleibt als Referenz stehen. Die unfertige Portfolio-Erweiterung (Websites in den Beweisstücken) wurde zurückgesetzt, bevor sie committet war; die dafür kopierten Portfolio-Dateien wurden wieder entfernt (Originale liegen in `public/portfolio/`) und werden erst mit dem neuen Bau gebraucht.
 - Das neue Design entsteht zuerst als **statische Screens**: `design-v2/README.md`, Screens in `design-v2/screens/`, Quellen in `design-v2/src/`. Neun Bildschirme Desktop und Handy plus ein Systemblatt. Freigabe je Bildschirm in der Tabelle dort.
 - Die Freigabetabelle oben (Prototyp) ist damit hinfällig; sie bleibt als Protokoll stehen.
 
