@@ -70,9 +70,29 @@ Eigenes Vercel-Projekt `bandita-v2-prototyp` (Team „bandita“, Root `07-Websi
 | 07 | Drei Fragen, Name hinter Glas | `desktop-drei-fragen.jpg`, `mobile-drei-fragen.jpg` | [ ] |
 | 08 | Kontakt mit Explosion | `desktop-kontakt.jpg`, `mobile-kontakt.jpg` | [ ] |
 
+## Rückmeldung der Kundin, 11.12.2026 (Vercel-Vorschau)
+
+Wortlaut: „die seite gefällt mir gar nicht der schuh ist billig die effekte nicht flüssig“ und „ich finde die alte seite sieht besser aus, hier ist alles so groß und keine guten effekte“.
+
+**Stand: Prototyp nicht freigegeben, kein Bildschirm.** Vergleich mit der Live-Seite (Code von `main`, lokal gebaut, `screenshots/vergleich-live-seite-a/b.jpg`):
+
+| | Live-Seite (main) | Prototyp (07-Website) |
+|---|---|---|
+| Hero | Film (Cocktail-Dreh) hinter der Headline, Buchstaben steigen einzeln auf, Headline 10,5 vw | Dunkle Fläche, Headline 18 vw, prozeduraler Stiletto, Medaillon |
+| Bewegung | Lenis-Smooth-Scroll, ScrollFlight (Kapitel kippen im Raum), Partikel, Lichtschächte, Kaustiken, Post-FX, magnetische Buttons, eigener Cursor | GSAP-Scrub ohne Smooth-Scroll, drei 3D-Szenen mit Scroll-Kopplung, kein Cursor, keine Partikel |
+| 3D-Objekte | Rosa Torusknoten, Cocktailgläser, Kinokamera schweben zwischen den Kapiteln (weich, glänzend) | Stiletto (Grundform), Seidenband, Glaskarten, Name hinter Glas, Explosion |
+| Typografie | Groß, aber mit Luft; Abschnitte dicht mit Text, Karten, Angeboten | Sehr groß, wenig je Bildschirm, Editorial-Rhythmus |
+| Ton | Creme-Grundton, Rosa-Objekte, dunkle Film-Kapitel | Ink-Grundton, Creme- und Pink-Kapitel |
+
+Einschätzung: Das Urteil trifft drei Dinge. (1) Der Stiletto ist die Code-Grundform aus dem PoC (F-019) und wirkt billig; ohne modelliertes Objekt darf er nicht auf die Seite. (2) Die Bewegung ist nicht flüssig, weil Smooth-Scroll fehlt und Glas mit Lichtbrechung je Frame teuer ist. (3) Die Typografie ist zu groß und die Seite zu leer; die Kundin schätzt die dichte, glänzende Welt der Live-Seite (Film, schwebende rosa Objekte, Partikel, weiche Bewegung).
+
+Offen: Richtungsentscheidung (siehe `decisions.md` O-004) vor jedem weiteren Umbau.
+
 ## Offene Fragen
 
-- F-023 Freigabe der Startseite Bildschirm für Bildschirm (Tabelle oben). Was soll anders werden?
+- F-025 Richtung nach der Rückmeldung vom 11.12.2026: Prototyp in Richtung Live-Seite korrigieren (Typo kleiner, Smooth-Scroll, schwebende Objekte, Film im Hero) oder die Live-Seite als Basis weiterentwickeln? Entscheidung der Kundin (O-004).
+- F-026 Stiletto: modelliertes 3D-Modell (3D-Artist oder lizenziertes Modell) oder Objekt verwerfen.
+- F-023 Freigabe der Startseite Bildschirm für Bildschirm (Tabelle oben). Stand 11.12.: nicht freigegeben.
 - F-024 Reihenfolge der weiteren Seiten nach Freigabe: Leistungen, Beweisstücke, Das Haus, Der erste Tag, Drei Fragen, Impressum, Datenschutz, EN.
 - F-019 Stiletto-Form (Proof of Concept) bestätigen oder Blender-Feinmodell beauftragen.
 - F-017 Material des Medaillons: Glas-Hologramm (wie im Prototyp) oder Porzellan.
