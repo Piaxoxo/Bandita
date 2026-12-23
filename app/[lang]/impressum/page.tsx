@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
-const OWNER = "Pia-Alice Stelzl";
+const OWNER = "Pia-Alice Sekulic";
 const ADDRESS = ["Königseggasse 5/6", "1060 Wien", "Österreich"];
 
 const T = {
