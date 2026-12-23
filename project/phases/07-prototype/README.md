@@ -109,6 +109,7 @@ Konsequenz:
 - F-025 erledigt durch D-023.
 - F-026 Stiletto: **gestrichen** im Design v2 (kein modelliertes Objekt, keine Couture-Qualität erreichbar ohne Modell). Signatur-Objekt ist das Medaillon; Begleiter in Rosé. Tripo-Objekte von Pia-Alice (Cocktailglas, Filmklappe, Zutaten) werden eingeplant.
 - F-027 Freigabe der Screens in `design-v2/` Bildschirm für Bildschirm; zwei neue Textstellen (drei Schritte „Der erste Tag“, Teaser im Schaustück) brauchen Freigabe.
+- F-028 Name der Inhaberin (D-024, 23.12.2026): Im Live-Impressum steht jetzt „Pia-Alice Sekulic“. Offen ist, ob der Name auch sonst geändert wird: Datenschutzerklärung und JSON-LD der Live-Seite, Teamnennung in den Live-Wörterbüchern, Phase-3-Texte, Screen 06 „Das Haus“ und 07 „Der erste Tag“ im Design v2. Bis zur Antwort bleibt überall „Pia-Alice Stelzl“.
 - F-023 Freigabe der Startseite Bildschirm für Bildschirm (Tabelle oben). Stand 11.12.: nicht freigegeben.
 - F-024 Reihenfolge der weiteren Seiten nach Freigabe: Leistungen, Beweisstücke, Das Haus, Der erste Tag, Drei Fragen, Impressum, Datenschutz, EN.
 - F-019 Stiletto-Form (Proof of Concept) bestätigen oder Blender-Feinmodell beauftragen.
